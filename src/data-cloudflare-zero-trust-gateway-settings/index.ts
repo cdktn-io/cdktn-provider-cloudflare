@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_gateway_settings
+// https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_gateway_settings
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,7 +15,7 @@ export interface DataCloudflareZeroTrustGatewaySettingsConfig extends cdktn.Terr
   /**
   * Specify the Cloudflare account identifier.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_gateway_settings#account_id DataCloudflareZeroTrustGatewaySettings#account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_gateway_settings#account_id DataCloudflareZeroTrustGatewaySettings#account_id}
   */
   readonly accountId?: string;
 }
@@ -857,6 +857,194 @@ export class DataCloudflareZeroTrustGatewaySettingsSettingsProtocolDetectionOutp
     return this.getBooleanAttribute('enabled');
   }
 }
+export interface DataCloudflareZeroTrustGatewaySettingsSettingsRegionsCertificate {
+}
+
+export function dataCloudflareZeroTrustGatewaySettingsSettingsRegionsCertificateToTerraform(struct?: DataCloudflareZeroTrustGatewaySettingsSettingsRegionsCertificate): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataCloudflareZeroTrustGatewaySettingsSettingsRegionsCertificateToHclTerraform(struct?: DataCloudflareZeroTrustGatewaySettingsSettingsRegionsCertificate): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataCloudflareZeroTrustGatewaySettingsSettingsRegionsCertificateOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataCloudflareZeroTrustGatewaySettingsSettingsRegionsCertificate | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataCloudflareZeroTrustGatewaySettingsSettingsRegionsCertificate | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // id - computed: true, optional: false, required: false
+  public get id() {
+    return this.getStringAttribute('id');
+  }
+}
+export interface DataCloudflareZeroTrustGatewaySettingsSettingsRegionsTlsDecrypt {
+}
+
+export function dataCloudflareZeroTrustGatewaySettingsSettingsRegionsTlsDecryptToTerraform(struct?: DataCloudflareZeroTrustGatewaySettingsSettingsRegionsTlsDecrypt): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataCloudflareZeroTrustGatewaySettingsSettingsRegionsTlsDecryptToHclTerraform(struct?: DataCloudflareZeroTrustGatewaySettingsSettingsRegionsTlsDecrypt): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataCloudflareZeroTrustGatewaySettingsSettingsRegionsTlsDecryptOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataCloudflareZeroTrustGatewaySettingsSettingsRegionsTlsDecrypt | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataCloudflareZeroTrustGatewaySettingsSettingsRegionsTlsDecrypt | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // enabled - computed: true, optional: false, required: false
+  public get enabled() {
+    return this.getBooleanAttribute('enabled');
+  }
+}
+export interface DataCloudflareZeroTrustGatewaySettingsSettingsRegions {
+}
+
+export function dataCloudflareZeroTrustGatewaySettingsSettingsRegionsToTerraform(struct?: DataCloudflareZeroTrustGatewaySettingsSettingsRegions): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataCloudflareZeroTrustGatewaySettingsSettingsRegionsToHclTerraform(struct?: DataCloudflareZeroTrustGatewaySettingsSettingsRegions): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataCloudflareZeroTrustGatewaySettingsSettingsRegionsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectKey the key of this item in the map
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectKey: string) {
+    super(terraformResource, terraformAttribute, false, complexObjectKey);
+  }
+
+  public get internalValue(): DataCloudflareZeroTrustGatewaySettingsSettingsRegions | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataCloudflareZeroTrustGatewaySettingsSettingsRegions | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // certificate - computed: true, optional: false, required: false
+  private _certificate = new DataCloudflareZeroTrustGatewaySettingsSettingsRegionsCertificateOutputReference(this, "certificate");
+  public get certificate() {
+    return this._certificate;
+  }
+
+  // tls_decrypt - computed: true, optional: false, required: false
+  private _tlsDecrypt = new DataCloudflareZeroTrustGatewaySettingsSettingsRegionsTlsDecryptOutputReference(this, "tls_decrypt");
+  public get tlsDecrypt() {
+    return this._tlsDecrypt;
+  }
+}
+
+export class DataCloudflareZeroTrustGatewaySettingsSettingsRegionsMap extends cdktn.ComplexMap {
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute);
+  }
+
+  /**
+  * @param key the key of the item to return
+  */
+  public get(key: string): DataCloudflareZeroTrustGatewaySettingsSettingsRegionsOutputReference {
+    return new DataCloudflareZeroTrustGatewaySettingsSettingsRegionsOutputReference(this.terraformResource, this.terraformAttribute, key);
+  }
+}
 export interface DataCloudflareZeroTrustGatewaySettingsSettingsSandbox {
 }
 
@@ -1096,6 +1284,12 @@ export class DataCloudflareZeroTrustGatewaySettingsSettingsOutputReference exten
     return this._protocolDetection;
   }
 
+  // regions - computed: true, optional: false, required: false
+  private _regions = new DataCloudflareZeroTrustGatewaySettingsSettingsRegionsMap(this, "regions");
+  public get regions() {
+    return this._regions;
+  }
+
   // sandbox - computed: true, optional: false, required: false
   private _sandbox = new DataCloudflareZeroTrustGatewaySettingsSettingsSandboxOutputReference(this, "sandbox");
   public get sandbox() {
@@ -1110,7 +1304,7 @@ export class DataCloudflareZeroTrustGatewaySettingsSettingsOutputReference exten
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_gateway_settings cloudflare_zero_trust_gateway_settings}
+* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_gateway_settings cloudflare_zero_trust_gateway_settings}
 */
 export class DataCloudflareZeroTrustGatewaySettings extends cdktn.TerraformDataSource {
 
@@ -1126,7 +1320,7 @@ export class DataCloudflareZeroTrustGatewaySettings extends cdktn.TerraformDataS
   * Generates CDKTN code for importing a DataCloudflareZeroTrustGatewaySettings resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataCloudflareZeroTrustGatewaySettings to import
-  * @param importFromId The id of the existing DataCloudflareZeroTrustGatewaySettings that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_gateway_settings#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataCloudflareZeroTrustGatewaySettings that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_gateway_settings#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataCloudflareZeroTrustGatewaySettings to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1138,7 +1332,7 @@ export class DataCloudflareZeroTrustGatewaySettings extends cdktn.TerraformDataS
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_gateway_settings cloudflare_zero_trust_gateway_settings} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_gateway_settings cloudflare_zero_trust_gateway_settings} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1149,7 +1343,7 @@ export class DataCloudflareZeroTrustGatewaySettings extends cdktn.TerraformDataS
       terraformResourceType: 'cloudflare_zero_trust_gateway_settings',
       terraformGeneratorMetadata: {
         providerName: 'cloudflare',
-        providerVersion: '5.29.0',
+        providerVersion: '5.30.0',
         providerVersionConstraint: '~> 5.0'
       },
       provider: config.provider,

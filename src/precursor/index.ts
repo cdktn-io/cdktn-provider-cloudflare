@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/precursor
+// https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/precursor
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -18,26 +18,26 @@ export interface PrecursorConfig extends cdktn.TerraformMetaArguments {
   * allows detections to affect bot scores.
   * Available values: "off", "monitor", "arm".
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/precursor#mode Precursor#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/precursor#mode Precursor#mode}
   */
   readonly mode?: string;
   /**
   * The ordered list of Precursor rules for the zone.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/precursor#rules Precursor#rules}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/precursor#rules Precursor#rules}
   */
   readonly rules?: PrecursorRules[] | cdktn.IResolvable;
   /**
   * Whether Precursor shows an interstitial when it takes action on a
   * request.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/precursor#show_interstitial Precursor#show_interstitial}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/precursor#show_interstitial Precursor#show_interstitial}
   */
   readonly showInterstitial?: boolean | cdktn.IResolvable;
   /**
   * Identifier.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/precursor#zone_id Precursor#zone_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/precursor#zone_id Precursor#zone_id}
   */
   readonly zoneId: string;
 }
@@ -45,26 +45,26 @@ export interface PrecursorRules {
   /**
   * An informative description of the rule.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/precursor#description Precursor#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/precursor#description Precursor#description}
   */
   readonly description?: string;
   /**
   * Whether the rule is active.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/precursor#enabled Precursor#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/precursor#enabled Precursor#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
   /**
   * The filter expression that determines which requests the rule matches.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/precursor#expression Precursor#expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/precursor#expression Precursor#expression}
   */
   readonly expression: string;
   /**
   * Whether Precursor shows an interstitial when it takes action on a
   * request.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/precursor#show_interstitial Precursor#show_interstitial}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/precursor#show_interstitial Precursor#show_interstitial}
   */
   readonly showInterstitial: boolean | cdktn.IResolvable;
 }
@@ -266,7 +266,7 @@ export class PrecursorRulesList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/precursor cloudflare_precursor}
+* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/precursor cloudflare_precursor}
 */
 export class Precursor extends cdktn.TerraformResource {
 
@@ -282,7 +282,7 @@ export class Precursor extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a Precursor resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the Precursor to import
-  * @param importFromId The id of the existing Precursor that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/precursor#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing Precursor that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/precursor#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the Precursor to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -294,7 +294,7 @@ export class Precursor extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/precursor cloudflare_precursor} Resource
+  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/precursor cloudflare_precursor} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -305,7 +305,7 @@ export class Precursor extends cdktn.TerraformResource {
       terraformResourceType: 'cloudflare_precursor',
       terraformGeneratorMetadata: {
         providerName: 'cloudflare',
-        providerVersion: '5.29.0',
+        providerVersion: '5.30.0',
         providerVersionConstraint: '~> 5.0'
       },
       provider: config.provider,

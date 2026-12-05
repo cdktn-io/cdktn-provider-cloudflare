@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/workers
+// https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/workers
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,29 +15,93 @@ export interface DataCloudflareWorkersConfig extends cdktn.TerraformMetaArgument
   /**
   * Identifier.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/workers#account_id DataCloudflareWorkers#account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/workers#account_id DataCloudflareWorkers#account_id}
   */
   readonly accountId?: string;
   /**
   * Max items to fetch, default: 1000
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/workers#max_items DataCloudflareWorkers#max_items}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/workers#max_items DataCloudflareWorkers#max_items}
   */
   readonly maxItems?: number;
   /**
   * Sort direction.
   * Available values: "asc", "desc".
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/workers#order DataCloudflareWorkers#order}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/workers#order DataCloudflareWorkers#order}
   */
   readonly order?: string;
   /**
   * Property to sort results by.
   * Available values: "deployed_on", "updated_on", "created_on", "name".
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/workers#order_by DataCloudflareWorkers#order_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/workers#order_by DataCloudflareWorkers#order_by}
   */
   readonly orderBy?: string;
+}
+export interface DataCloudflareWorkersResultObservabilityAgents {
+}
+
+export function dataCloudflareWorkersResultObservabilityAgentsToTerraform(struct?: DataCloudflareWorkersResultObservabilityAgents): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataCloudflareWorkersResultObservabilityAgentsToHclTerraform(struct?: DataCloudflareWorkersResultObservabilityAgents): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataCloudflareWorkersResultObservabilityAgentsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataCloudflareWorkersResultObservabilityAgents | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataCloudflareWorkersResultObservabilityAgents | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // enabled - computed: true, optional: false, required: false
+  public get enabled() {
+    return this.getBooleanAttribute('enabled');
+  }
+
+  // head_sampling_rate - computed: true, optional: false, required: false
+  public get headSamplingRate() {
+    return this.getNumberAttribute('head_sampling_rate');
+  }
+
+  // persist - computed: true, optional: false, required: false
+  public get persist() {
+    return this.getBooleanAttribute('persist');
+  }
 }
 export interface DataCloudflareWorkersResultObservabilityIssues {
 }
@@ -290,6 +354,12 @@ export class DataCloudflareWorkersResultObservabilityOutputReference extends cdk
     }
   }
 
+  // agents - computed: true, optional: false, required: false
+  private _agents = new DataCloudflareWorkersResultObservabilityAgentsOutputReference(this, "agents");
+  public get agents() {
+    return this._agents;
+  }
+
   // enabled - computed: true, optional: false, required: false
   public get enabled() {
     return this.getBooleanAttribute('enabled');
@@ -512,6 +582,70 @@ export class DataCloudflareWorkersResultPreviewsBaseConfigLimitsOutputReference 
   // subrequests - computed: true, optional: false, required: false
   public get subrequests() {
     return this.getNumberAttribute('subrequests');
+  }
+}
+export interface DataCloudflareWorkersResultPreviewsBaseConfigObservabilityAgents {
+}
+
+export function dataCloudflareWorkersResultPreviewsBaseConfigObservabilityAgentsToTerraform(struct?: DataCloudflareWorkersResultPreviewsBaseConfigObservabilityAgents): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+  }
+}
+
+
+export function dataCloudflareWorkersResultPreviewsBaseConfigObservabilityAgentsToHclTerraform(struct?: DataCloudflareWorkersResultPreviewsBaseConfigObservabilityAgents): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+  };
+  return attrs;
+}
+
+export class DataCloudflareWorkersResultPreviewsBaseConfigObservabilityAgentsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): DataCloudflareWorkersResultPreviewsBaseConfigObservabilityAgents | undefined {
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: DataCloudflareWorkersResultPreviewsBaseConfigObservabilityAgents | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+    }
+  }
+
+  // enabled - computed: true, optional: false, required: false
+  public get enabled() {
+    return this.getBooleanAttribute('enabled');
+  }
+
+  // head_sampling_rate - computed: true, optional: false, required: false
+  public get headSamplingRate() {
+    return this.getNumberAttribute('head_sampling_rate');
+  }
+
+  // persist - computed: true, optional: false, required: false
+  public get persist() {
+    return this.getBooleanAttribute('persist');
   }
 }
 export interface DataCloudflareWorkersResultPreviewsBaseConfigObservabilityIssues {
@@ -763,6 +897,12 @@ export class DataCloudflareWorkersResultPreviewsBaseConfigObservabilityOutputRef
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
     }
+  }
+
+  // agents - computed: true, optional: false, required: false
+  private _agents = new DataCloudflareWorkersResultPreviewsBaseConfigObservabilityAgentsOutputReference(this, "agents");
+  public get agents() {
+    return this._agents;
   }
 
   // enabled - computed: true, optional: false, required: false
@@ -1923,7 +2063,7 @@ export class DataCloudflareWorkersResultList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/workers cloudflare_workers}
+* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/workers cloudflare_workers}
 */
 export class DataCloudflareWorkers extends cdktn.TerraformDataSource {
 
@@ -1939,7 +2079,7 @@ export class DataCloudflareWorkers extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataCloudflareWorkers resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataCloudflareWorkers to import
-  * @param importFromId The id of the existing DataCloudflareWorkers that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/workers#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataCloudflareWorkers that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/workers#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataCloudflareWorkers to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1951,7 +2091,7 @@ export class DataCloudflareWorkers extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/workers cloudflare_workers} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/workers cloudflare_workers} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1962,7 +2102,7 @@ export class DataCloudflareWorkers extends cdktn.TerraformDataSource {
       terraformResourceType: 'cloudflare_workers',
       terraformGeneratorMetadata: {
         providerName: 'cloudflare',
-        providerVersion: '5.29.0',
+        providerVersion: '5.30.0',
         providerVersionConstraint: '~> 5.0'
       },
       provider: config.provider,
