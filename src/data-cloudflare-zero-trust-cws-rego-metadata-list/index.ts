@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_metadata_list
+// https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,39 +15,39 @@ export interface DataCloudflareZeroTrustCwsRegoMetadataListConfig extends cdktn.
   /**
   * Cloudflare account ID (32-character hexadecimal string)
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_metadata_list#account_id DataCloudflareZeroTrustCwsRegoMetadataList#account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#account_id DataCloudflareZeroTrustCwsRegoMetadataList#account_id}
   */
   readonly accountId: string;
   /**
   * Sort direction (default: asc)
   * Available values: "asc", "desc".
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_metadata_list#direction DataCloudflareZeroTrustCwsRegoMetadataList#direction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#direction DataCloudflareZeroTrustCwsRegoMetadataList#direction}
   */
   readonly direction?: string;
   /**
   * Filter by import path (case-sensitive literal substring match)
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_metadata_list#import_path DataCloudflareZeroTrustCwsRegoMetadataList#import_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#import_path DataCloudflareZeroTrustCwsRegoMetadataList#import_path}
   */
   readonly importPath?: string;
   /**
   * Max items to fetch, default: 1000
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_metadata_list#max_items DataCloudflareZeroTrustCwsRegoMetadataList#max_items}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#max_items DataCloudflareZeroTrustCwsRegoMetadataList#max_items}
   */
   readonly maxItems?: number;
   /**
   * Filter by rego metadata name (case-insensitive substring match)
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_metadata_list#name DataCloudflareZeroTrustCwsRegoMetadataList#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#name DataCloudflareZeroTrustCwsRegoMetadataList#name}
   */
   readonly name?: string;
   /**
   * Field to order results by (default: created_at)
   * Available values: "name", "created_at", "updated_at".
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_metadata_list#order DataCloudflareZeroTrustCwsRegoMetadataList#order}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#order DataCloudflareZeroTrustCwsRegoMetadataList#order}
   */
   readonly order?: string;
 }
@@ -153,7 +153,7 @@ export class DataCloudflareZeroTrustCwsRegoMetadataListResultList extends cdktn.
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_metadata_list cloudflare_zero_trust_cws_rego_metadata_list}
+* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list cloudflare_zero_trust_cws_rego_metadata_list}
 */
 export class DataCloudflareZeroTrustCwsRegoMetadataList extends cdktn.TerraformDataSource {
 
@@ -169,7 +169,7 @@ export class DataCloudflareZeroTrustCwsRegoMetadataList extends cdktn.TerraformD
   * Generates CDKTN code for importing a DataCloudflareZeroTrustCwsRegoMetadataList resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataCloudflareZeroTrustCwsRegoMetadataList to import
-  * @param importFromId The id of the existing DataCloudflareZeroTrustCwsRegoMetadataList that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_metadata_list#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataCloudflareZeroTrustCwsRegoMetadataList that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataCloudflareZeroTrustCwsRegoMetadataList to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -181,7 +181,7 @@ export class DataCloudflareZeroTrustCwsRegoMetadataList extends cdktn.TerraformD
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_cws_rego_metadata_list cloudflare_zero_trust_cws_rego_metadata_list} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list cloudflare_zero_trust_cws_rego_metadata_list} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -192,7 +192,7 @@ export class DataCloudflareZeroTrustCwsRegoMetadataList extends cdktn.TerraformD
       terraformResourceType: 'cloudflare_zero_trust_cws_rego_metadata_list',
       terraformGeneratorMetadata: {
         providerName: 'cloudflare',
-        providerVersion: '5.29.0',
+        providerVersion: '5.30.0',
         providerVersionConstraint: '~> 5.0'
       },
       provider: config.provider,
