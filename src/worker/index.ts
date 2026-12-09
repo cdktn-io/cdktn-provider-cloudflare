@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker
+// https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,63 +15,229 @@ export interface WorkerConfig extends cdktn.TerraformMetaArguments {
   /**
   * Identifier.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#account_id Worker#account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#account_id Worker#account_id}
   */
   readonly accountId: string;
   /**
   * If true, delete the Worker even when other Workers still reference it. Service bindings in those Workers may be left broken. Durable Object namespaces implemented by the deleted Worker are deleted even if other Workers reference them.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#force Worker#force}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#force Worker#force}
   */
   readonly force?: boolean | cdktn.IResolvable;
   /**
   * Whether logpush is enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#logpush Worker#logpush}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#logpush Worker#logpush}
   */
   readonly logpush?: boolean | cdktn.IResolvable;
   /**
   * Name of the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#name Worker#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#name Worker#name}
   */
   readonly name: string;
   /**
   * Observability settings for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#observability Worker#observability}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#observability Worker#observability}
   */
   readonly observability?: WorkerObservability;
   /**
   * Template configuration used when creating new Previews for this Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#previews_base_config Worker#previews_base_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#previews_base_config Worker#previews_base_config}
   */
   readonly previewsBaseConfig?: WorkerPreviewsBaseConfig;
   /**
   * Subdomain settings for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#subdomain Worker#subdomain}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#subdomain Worker#subdomain}
   */
   readonly subdomain?: WorkerSubdomain;
   /**
   * Tags associated with the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#tags Worker#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#tags Worker#tags}
   */
   readonly tags?: string[];
   /**
   * Other Workers that should consume logs from the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#tail_consumers Worker#tail_consumers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#tail_consumers Worker#tail_consumers}
   */
   readonly tailConsumers?: WorkerTailConsumers[] | cdktn.IResolvable;
+}
+export interface WorkerObservabilityAgents {
+  /**
+  * Whether Agents observability is enabled for the Worker.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#enabled Worker#enabled}
+  */
+  readonly enabled?: boolean | cdktn.IResolvable;
+  /**
+  * The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#head_sampling_rate Worker#head_sampling_rate}
+  */
+  readonly headSamplingRate?: number;
+  /**
+  * Whether Agents observability data is persisted for the Worker.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#persist Worker#persist}
+  */
+  readonly persist?: boolean | cdktn.IResolvable;
+}
+
+export function workerObservabilityAgentsToTerraform(struct?: WorkerObservabilityAgents | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    enabled: cdktn.booleanToTerraform(struct!.enabled),
+    head_sampling_rate: cdktn.numberToTerraform(struct!.headSamplingRate),
+    persist: cdktn.booleanToTerraform(struct!.persist),
+  }
+}
+
+
+export function workerObservabilityAgentsToHclTerraform(struct?: WorkerObservabilityAgents | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    enabled: {
+      value: cdktn.booleanToHclTerraform(struct!.enabled),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    head_sampling_rate: {
+      value: cdktn.numberToHclTerraform(struct!.headSamplingRate),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    persist: {
+      value: cdktn.booleanToHclTerraform(struct!.persist),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class WorkerObservabilityAgentsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): WorkerObservabilityAgents | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._enabled !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.enabled = this._enabled;
+    }
+    if (this._headSamplingRate !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.headSamplingRate = this._headSamplingRate;
+    }
+    if (this._persist !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.persist = this._persist;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: WorkerObservabilityAgents | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._enabled = undefined;
+      this._headSamplingRate = undefined;
+      this._persist = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._enabled = value.enabled;
+      this._headSamplingRate = value.headSamplingRate;
+      this._persist = value.persist;
+    }
+  }
+
+  // enabled - computed: true, optional: true, required: false
+  private _enabled?: boolean | cdktn.IResolvable; 
+  public get enabled() {
+    return this.getBooleanAttribute('enabled');
+  }
+  public set enabled(value: boolean | cdktn.IResolvable) {
+    this._enabled = value;
+  }
+  public resetEnabled() {
+    this._enabled = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get enabledInput() {
+    return this._enabled;
+  }
+
+  // head_sampling_rate - computed: true, optional: true, required: false
+  private _headSamplingRate?: number; 
+  public get headSamplingRate() {
+    return this.getNumberAttribute('head_sampling_rate');
+  }
+  public set headSamplingRate(value: number) {
+    this._headSamplingRate = value;
+  }
+  public resetHeadSamplingRate() {
+    this._headSamplingRate = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get headSamplingRateInput() {
+    return this._headSamplingRate;
+  }
+
+  // persist - computed: true, optional: true, required: false
+  private _persist?: boolean | cdktn.IResolvable; 
+  public get persist() {
+    return this.getBooleanAttribute('persist');
+  }
+  public set persist(value: boolean | cdktn.IResolvable) {
+    this._persist = value;
+  }
+  public resetPersist() {
+    this._persist = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get persistInput() {
+    return this._persist;
+  }
 }
 export interface WorkerObservabilityIssues {
   /**
   * Whether real-time Issues are enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#enabled Worker#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#enabled Worker#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
 }
@@ -167,31 +333,31 @@ export interface WorkerObservabilityLogs {
   /**
   * A list of destinations where logs will be exported to.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#destinations Worker#destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#destinations Worker#destinations}
   */
   readonly destinations?: string[];
   /**
   * Whether logs are enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#enabled Worker#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#enabled Worker#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
   /**
   * The sampling rate for logs. From 0 to 1 (1 = 100%, 0.1 = 10%).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#head_sampling_rate Worker#head_sampling_rate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#head_sampling_rate Worker#head_sampling_rate}
   */
   readonly headSamplingRate?: number;
   /**
   * Whether [invocation logs](https://developers.cloudflare.com/workers/observability/logs/workers-logs/#invocation-logs) are enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#invocation_logs Worker#invocation_logs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#invocation_logs Worker#invocation_logs}
   */
   readonly invocationLogs?: boolean | cdktn.IResolvable;
   /**
   * Whether log persistence is enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#persist Worker#persist}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#persist Worker#persist}
   */
   readonly persist?: boolean | cdktn.IResolvable;
 }
@@ -403,32 +569,32 @@ export interface WorkerObservabilityTraces {
   /**
   * A list of destinations where traces will be exported to.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#destinations Worker#destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#destinations Worker#destinations}
   */
   readonly destinations?: string[];
   /**
   * Whether traces are enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#enabled Worker#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#enabled Worker#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
   /**
   * The sampling rate for traces. From 0 to 1 (1 = 100%, 0.1 = 10%).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#head_sampling_rate Worker#head_sampling_rate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#head_sampling_rate Worker#head_sampling_rate}
   */
   readonly headSamplingRate?: number;
   /**
   * Whether trace persistence is enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#persist Worker#persist}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#persist Worker#persist}
   */
   readonly persist?: boolean | cdktn.IResolvable;
   /**
   * Controls how inbound trace context (traceparent/tracestate) headers on incoming requests are handled. "authenticated" (default) honors inbound trace context only when accompanied by a valid trace auth token. "accept" unconditionally accepts inbound trace context. Requires the trace propagation feature to be enabled.
   * Available values: "authenticated", "accept".
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#propagation_policy Worker#propagation_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#propagation_policy Worker#propagation_policy}
   */
   readonly propagationPolicy?: string;
 }
@@ -638,33 +804,45 @@ export class WorkerObservabilityTracesOutputReference extends cdktn.ComplexObjec
 }
 export interface WorkerObservability {
   /**
+  * Agents observability settings for the Worker.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#agents Worker#agents}
+  */
+  readonly agents?: WorkerObservabilityAgents;
+  /**
   * Whether observability is enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#enabled Worker#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#enabled Worker#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
   /**
   * The sampling rate for observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#head_sampling_rate Worker#head_sampling_rate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#head_sampling_rate Worker#head_sampling_rate}
   */
   readonly headSamplingRate?: number;
   /**
   * Real-time Issues settings for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#issues Worker#issues}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#issues Worker#issues}
   */
   readonly issues?: WorkerObservabilityIssues;
   /**
   * Log settings for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#logs Worker#logs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#logs Worker#logs}
   */
   readonly logs?: WorkerObservabilityLogs;
   /**
+  * Whether query strings are removed from request URLs in logs and traces.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#redact_query_string Worker#redact_query_string}
+  */
+  readonly redactQueryString?: boolean | cdktn.IResolvable;
+  /**
   * Trace settings for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#traces Worker#traces}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#traces Worker#traces}
   */
   readonly traces?: WorkerObservabilityTraces;
 }
@@ -675,10 +853,12 @@ export function workerObservabilityToTerraform(struct?: WorkerObservability | cd
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
+    agents: workerObservabilityAgentsToTerraform(struct!.agents),
     enabled: cdktn.booleanToTerraform(struct!.enabled),
     head_sampling_rate: cdktn.numberToTerraform(struct!.headSamplingRate),
     issues: workerObservabilityIssuesToTerraform(struct!.issues),
     logs: workerObservabilityLogsToTerraform(struct!.logs),
+    redact_query_string: cdktn.booleanToTerraform(struct!.redactQueryString),
     traces: workerObservabilityTracesToTerraform(struct!.traces),
   }
 }
@@ -690,6 +870,12 @@ export function workerObservabilityToHclTerraform(struct?: WorkerObservability |
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   const attrs = {
+    agents: {
+      value: workerObservabilityAgentsToHclTerraform(struct!.agents),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "WorkerObservabilityAgents",
+    },
     enabled: {
       value: cdktn.booleanToHclTerraform(struct!.enabled),
       isBlock: false,
@@ -713,6 +899,12 @@ export function workerObservabilityToHclTerraform(struct?: WorkerObservability |
       isBlock: true,
       type: "struct",
       storageClassType: "WorkerObservabilityLogs",
+    },
+    redact_query_string: {
+      value: cdktn.booleanToHclTerraform(struct!.redactQueryString),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
     },
     traces: {
       value: workerObservabilityTracesToHclTerraform(struct!.traces),
@@ -744,6 +936,10 @@ export class WorkerObservabilityOutputReference extends cdktn.ComplexObject {
     }
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
+    if (this._agents?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.agents = this._agents?.internalValue;
+    }
     if (this._enabled !== undefined) {
       hasAnyValues = true;
       internalValueResult.enabled = this._enabled;
@@ -760,6 +956,10 @@ export class WorkerObservabilityOutputReference extends cdktn.ComplexObject {
       hasAnyValues = true;
       internalValueResult.logs = this._logs?.internalValue;
     }
+    if (this._redactQueryString !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.redactQueryString = this._redactQueryString;
+    }
     if (this._traces?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.traces = this._traces?.internalValue;
@@ -771,10 +971,12 @@ export class WorkerObservabilityOutputReference extends cdktn.ComplexObject {
     if (value === undefined) {
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
+      this._agents.internalValue = undefined;
       this._enabled = undefined;
       this._headSamplingRate = undefined;
       this._issues.internalValue = undefined;
       this._logs.internalValue = undefined;
+      this._redactQueryString = undefined;
       this._traces.internalValue = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
@@ -784,12 +986,30 @@ export class WorkerObservabilityOutputReference extends cdktn.ComplexObject {
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
+      this._agents.internalValue = value.agents;
       this._enabled = value.enabled;
       this._headSamplingRate = value.headSamplingRate;
       this._issues.internalValue = value.issues;
       this._logs.internalValue = value.logs;
+      this._redactQueryString = value.redactQueryString;
       this._traces.internalValue = value.traces;
     }
+  }
+
+  // agents - computed: true, optional: true, required: false
+  private _agents = new WorkerObservabilityAgentsOutputReference(this, "agents");
+  public get agents() {
+    return this._agents;
+  }
+  public putAgents(value: WorkerObservabilityAgents) {
+    this._agents.internalValue = value;
+  }
+  public resetAgents() {
+    this._agents.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get agentsInput() {
+    return this._agents.internalValue;
   }
 
   // enabled - computed: true, optional: true, required: false
@@ -856,6 +1076,22 @@ export class WorkerObservabilityOutputReference extends cdktn.ComplexObject {
     return this._logs.internalValue;
   }
 
+  // redact_query_string - computed: true, optional: true, required: false
+  private _redactQueryString?: boolean | cdktn.IResolvable; 
+  public get redactQueryString() {
+    return this.getBooleanAttribute('redact_query_string');
+  }
+  public set redactQueryString(value: boolean | cdktn.IResolvable) {
+    this._redactQueryString = value;
+  }
+  public resetRedactQueryString() {
+    this._redactQueryString = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get redactQueryStringInput() {
+    return this._redactQueryString;
+  }
+
   // traces - computed: true, optional: true, required: false
   private _traces = new WorkerObservabilityTracesOutputReference(this, "traces");
   public get traces() {
@@ -879,13 +1115,13 @@ export interface WorkerPreviewsBaseConfigCacheOptions {
   * while caching is off, so the preference survives turning
   * caching off and back on.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#cross_version_cache Worker#cross_version_cache}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#cross_version_cache Worker#cross_version_cache}
   */
   readonly crossVersionCache?: boolean | cdktn.IResolvable;
   /**
   * Whether caching is enabled for this Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#enabled Worker#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#enabled Worker#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
 }
@@ -1010,7 +1246,7 @@ export interface WorkerPreviewsBaseConfigEnv {
   /**
   * The kind of resource that the binding provides.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#type Worker#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#type Worker#type}
   */
   readonly type: string;
 }
@@ -1123,13 +1359,13 @@ export interface WorkerPreviewsBaseConfigLimits {
   /**
   * The amount of CPU time this Worker can use in milliseconds.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#cpu_ms Worker#cpu_ms}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#cpu_ms Worker#cpu_ms}
   */
   readonly cpuMs?: number;
   /**
   * The number of subrequests this Worker can make per request.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#subrequests Worker#subrequests}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#subrequests Worker#subrequests}
   */
   readonly subrequests?: number;
 }
@@ -1250,11 +1486,177 @@ export class WorkerPreviewsBaseConfigLimitsOutputReference extends cdktn.Complex
     return this._subrequests;
   }
 }
+export interface WorkerPreviewsBaseConfigObservabilityAgents {
+  /**
+  * Whether Agents observability is enabled for the Worker.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#enabled Worker#enabled}
+  */
+  readonly enabled?: boolean | cdktn.IResolvable;
+  /**
+  * The sampling rate for Agents observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#head_sampling_rate Worker#head_sampling_rate}
+  */
+  readonly headSamplingRate?: number;
+  /**
+  * Whether Agents observability data is persisted for the Worker.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#persist Worker#persist}
+  */
+  readonly persist?: boolean | cdktn.IResolvable;
+}
+
+export function workerPreviewsBaseConfigObservabilityAgentsToTerraform(struct?: WorkerPreviewsBaseConfigObservabilityAgents | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    enabled: cdktn.booleanToTerraform(struct!.enabled),
+    head_sampling_rate: cdktn.numberToTerraform(struct!.headSamplingRate),
+    persist: cdktn.booleanToTerraform(struct!.persist),
+  }
+}
+
+
+export function workerPreviewsBaseConfigObservabilityAgentsToHclTerraform(struct?: WorkerPreviewsBaseConfigObservabilityAgents | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    enabled: {
+      value: cdktn.booleanToHclTerraform(struct!.enabled),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    head_sampling_rate: {
+      value: cdktn.numberToHclTerraform(struct!.headSamplingRate),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    persist: {
+      value: cdktn.booleanToHclTerraform(struct!.persist),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class WorkerPreviewsBaseConfigObservabilityAgentsOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
+    super(terraformResource, terraformAttribute, false);
+  }
+
+  public get internalValue(): WorkerPreviewsBaseConfigObservabilityAgents | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._enabled !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.enabled = this._enabled;
+    }
+    if (this._headSamplingRate !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.headSamplingRate = this._headSamplingRate;
+    }
+    if (this._persist !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.persist = this._persist;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: WorkerPreviewsBaseConfigObservabilityAgents | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._enabled = undefined;
+      this._headSamplingRate = undefined;
+      this._persist = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._enabled = value.enabled;
+      this._headSamplingRate = value.headSamplingRate;
+      this._persist = value.persist;
+    }
+  }
+
+  // enabled - computed: true, optional: true, required: false
+  private _enabled?: boolean | cdktn.IResolvable; 
+  public get enabled() {
+    return this.getBooleanAttribute('enabled');
+  }
+  public set enabled(value: boolean | cdktn.IResolvable) {
+    this._enabled = value;
+  }
+  public resetEnabled() {
+    this._enabled = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get enabledInput() {
+    return this._enabled;
+  }
+
+  // head_sampling_rate - computed: true, optional: true, required: false
+  private _headSamplingRate?: number; 
+  public get headSamplingRate() {
+    return this.getNumberAttribute('head_sampling_rate');
+  }
+  public set headSamplingRate(value: number) {
+    this._headSamplingRate = value;
+  }
+  public resetHeadSamplingRate() {
+    this._headSamplingRate = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get headSamplingRateInput() {
+    return this._headSamplingRate;
+  }
+
+  // persist - computed: true, optional: true, required: false
+  private _persist?: boolean | cdktn.IResolvable; 
+  public get persist() {
+    return this.getBooleanAttribute('persist');
+  }
+  public set persist(value: boolean | cdktn.IResolvable) {
+    this._persist = value;
+  }
+  public resetPersist() {
+    this._persist = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get persistInput() {
+    return this._persist;
+  }
+}
 export interface WorkerPreviewsBaseConfigObservabilityIssues {
   /**
   * Whether real-time Issues are enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#enabled Worker#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#enabled Worker#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
 }
@@ -1350,31 +1752,31 @@ export interface WorkerPreviewsBaseConfigObservabilityLogs {
   /**
   * A list of destinations where logs will be exported to.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#destinations Worker#destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#destinations Worker#destinations}
   */
   readonly destinations?: string[];
   /**
   * Whether logs are enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#enabled Worker#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#enabled Worker#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
   /**
   * The sampling rate for logs. From 0 to 1 (1 = 100%, 0.1 = 10%).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#head_sampling_rate Worker#head_sampling_rate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#head_sampling_rate Worker#head_sampling_rate}
   */
   readonly headSamplingRate?: number;
   /**
   * Whether [invocation logs](https://developers.cloudflare.com/workers/observability/logs/workers-logs/#invocation-logs) are enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#invocation_logs Worker#invocation_logs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#invocation_logs Worker#invocation_logs}
   */
   readonly invocationLogs?: boolean | cdktn.IResolvable;
   /**
   * Whether log persistence is enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#persist Worker#persist}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#persist Worker#persist}
   */
   readonly persist?: boolean | cdktn.IResolvable;
 }
@@ -1586,32 +1988,32 @@ export interface WorkerPreviewsBaseConfigObservabilityTraces {
   /**
   * A list of destinations where traces will be exported to.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#destinations Worker#destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#destinations Worker#destinations}
   */
   readonly destinations?: string[];
   /**
   * Whether traces are enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#enabled Worker#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#enabled Worker#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
   /**
   * The sampling rate for traces. From 0 to 1 (1 = 100%, 0.1 = 10%).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#head_sampling_rate Worker#head_sampling_rate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#head_sampling_rate Worker#head_sampling_rate}
   */
   readonly headSamplingRate?: number;
   /**
   * Whether trace persistence is enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#persist Worker#persist}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#persist Worker#persist}
   */
   readonly persist?: boolean | cdktn.IResolvable;
   /**
   * Controls how inbound trace context (traceparent/tracestate) headers on incoming requests are handled. "authenticated" honors inbound trace context only when accompanied by a valid trace auth token. "accept" unconditionally accepts inbound trace context. Requires the trace propagation feature to be enabled. Returns null when the trace propagation feature is not enabled for the account.
   * Available values: "authenticated", "accept".
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#propagation_policy Worker#propagation_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#propagation_policy Worker#propagation_policy}
   */
   readonly propagationPolicy?: string;
 }
@@ -1821,39 +2223,45 @@ export class WorkerPreviewsBaseConfigObservabilityTracesOutputReference extends 
 }
 export interface WorkerPreviewsBaseConfigObservability {
   /**
+  * Agents observability settings for the Worker.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#agents Worker#agents}
+  */
+  readonly agents?: WorkerPreviewsBaseConfigObservabilityAgents;
+  /**
   * Whether observability is enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#enabled Worker#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#enabled Worker#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
   /**
   * The sampling rate for observability. From 0 to 1 (1 = 100%, 0.1 = 10%).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#head_sampling_rate Worker#head_sampling_rate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#head_sampling_rate Worker#head_sampling_rate}
   */
   readonly headSamplingRate?: number;
   /**
   * Real-time Issues settings for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#issues Worker#issues}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#issues Worker#issues}
   */
   readonly issues?: WorkerPreviewsBaseConfigObservabilityIssues;
   /**
   * Log settings for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#logs Worker#logs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#logs Worker#logs}
   */
   readonly logs?: WorkerPreviewsBaseConfigObservabilityLogs;
   /**
   * Whether query strings are removed from request URLs in logs and traces.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#redact_query_string Worker#redact_query_string}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#redact_query_string Worker#redact_query_string}
   */
   readonly redactQueryString?: boolean | cdktn.IResolvable;
   /**
   * Trace settings for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#traces Worker#traces}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#traces Worker#traces}
   */
   readonly traces?: WorkerPreviewsBaseConfigObservabilityTraces;
 }
@@ -1864,6 +2272,7 @@ export function workerPreviewsBaseConfigObservabilityToTerraform(struct?: Worker
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
+    agents: workerPreviewsBaseConfigObservabilityAgentsToTerraform(struct!.agents),
     enabled: cdktn.booleanToTerraform(struct!.enabled),
     head_sampling_rate: cdktn.numberToTerraform(struct!.headSamplingRate),
     issues: workerPreviewsBaseConfigObservabilityIssuesToTerraform(struct!.issues),
@@ -1880,6 +2289,12 @@ export function workerPreviewsBaseConfigObservabilityToHclTerraform(struct?: Wor
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   const attrs = {
+    agents: {
+      value: workerPreviewsBaseConfigObservabilityAgentsToHclTerraform(struct!.agents),
+      isBlock: true,
+      type: "struct",
+      storageClassType: "WorkerPreviewsBaseConfigObservabilityAgents",
+    },
     enabled: {
       value: cdktn.booleanToHclTerraform(struct!.enabled),
       isBlock: false,
@@ -1940,6 +2355,10 @@ export class WorkerPreviewsBaseConfigObservabilityOutputReference extends cdktn.
     }
     let hasAnyValues = this.isEmptyObject;
     const internalValueResult: any = {};
+    if (this._agents?.internalValue !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.agents = this._agents?.internalValue;
+    }
     if (this._enabled !== undefined) {
       hasAnyValues = true;
       internalValueResult.enabled = this._enabled;
@@ -1971,6 +2390,7 @@ export class WorkerPreviewsBaseConfigObservabilityOutputReference extends cdktn.
     if (value === undefined) {
       this.isEmptyObject = false;
       this.resolvableValue = undefined;
+      this._agents.internalValue = undefined;
       this._enabled = undefined;
       this._headSamplingRate = undefined;
       this._issues.internalValue = undefined;
@@ -1985,6 +2405,7 @@ export class WorkerPreviewsBaseConfigObservabilityOutputReference extends cdktn.
     else {
       this.isEmptyObject = Object.keys(value).length === 0;
       this.resolvableValue = undefined;
+      this._agents.internalValue = value.agents;
       this._enabled = value.enabled;
       this._headSamplingRate = value.headSamplingRate;
       this._issues.internalValue = value.issues;
@@ -1992,6 +2413,22 @@ export class WorkerPreviewsBaseConfigObservabilityOutputReference extends cdktn.
       this._redactQueryString = value.redactQueryString;
       this._traces.internalValue = value.traces;
     }
+  }
+
+  // agents - computed: true, optional: true, required: false
+  private _agents = new WorkerPreviewsBaseConfigObservabilityAgentsOutputReference(this, "agents");
+  public get agents() {
+    return this._agents;
+  }
+  public putAgents(value: WorkerPreviewsBaseConfigObservabilityAgents) {
+    this._agents.internalValue = value;
+  }
+  public resetAgents() {
+    this._agents.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get agentsInput() {
+    return this._agents.internalValue;
   }
 
   // enabled - computed: true, optional: true, required: false
@@ -2094,19 +2531,19 @@ export interface WorkerPreviewsBaseConfigPlacementTarget {
   /**
   * TCP host:port for targeted placement.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#host Worker#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#host Worker#host}
   */
   readonly host?: string;
   /**
   * HTTP hostname for targeted placement.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#hostname Worker#hostname}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#hostname Worker#hostname}
   */
   readonly hostname?: string;
   /**
   * Cloud region in format 'provider:region'.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#region Worker#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#region Worker#region}
   */
   readonly region?: string;
 }
@@ -2282,13 +2719,13 @@ export interface WorkerPreviewsBaseConfigPlacement {
   /**
   * TCP host and port for targeted placement.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#host Worker#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#host Worker#host}
   */
   readonly host?: string;
   /**
   * HTTP hostname for targeted placement.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#hostname Worker#hostname}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#hostname Worker#hostname}
   */
   readonly hostname?: string;
   /**
@@ -2297,19 +2734,19 @@ export interface WorkerPreviewsBaseConfigPlacement {
   * Targeted placement mode.
   * Available values: "smart", "targeted".
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#mode Worker#mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#mode Worker#mode}
   */
   readonly mode?: string;
   /**
   * Cloud region for targeted placement in format 'provider:region'.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#region Worker#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#region Worker#region}
   */
   readonly region?: string;
   /**
   * Array of placement targets (currently limited to single target).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#target Worker#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#target Worker#target}
   */
   readonly target?: WorkerPreviewsBaseConfigPlacementTarget[] | cdktn.IResolvable;
 }
@@ -2521,7 +2958,7 @@ export interface WorkerPreviewsBaseConfigTailConsumers {
   /**
   * Name of the consumer Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#name Worker#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#name Worker#name}
   */
   readonly name: string;
 }
@@ -2636,43 +3073,43 @@ export interface WorkerPreviewsBaseConfig {
   /**
   * Cache options used when creating new Previews.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#cache_options Worker#cache_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#cache_options Worker#cache_options}
   */
   readonly cacheOptions?: WorkerPreviewsBaseConfigCacheOptions;
   /**
   * Bindings used when creating new Previews, keyed by binding name.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#env Worker#env}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#env Worker#env}
   */
   readonly env?: { [key: string]: WorkerPreviewsBaseConfigEnv } | cdktn.IResolvable;
   /**
   * Resource limits enforced at runtime for newly created Previews.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#limits Worker#limits}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#limits Worker#limits}
   */
   readonly limits?: WorkerPreviewsBaseConfigLimits;
   /**
   * Whether logpush is enabled when creating new Previews.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#logpush Worker#logpush}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#logpush Worker#logpush}
   */
   readonly logpush?: boolean | cdktn.IResolvable;
   /**
   * Observability settings used when creating new Previews.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#observability Worker#observability}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#observability Worker#observability}
   */
   readonly observability?: WorkerPreviewsBaseConfigObservability;
   /**
   * Placement configuration used when creating new Previews.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#placement Worker#placement}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#placement Worker#placement}
   */
   readonly placement?: WorkerPreviewsBaseConfigPlacement;
   /**
   * Other Workers that should consume logs from newly created Previews.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#tail_consumers Worker#tail_consumers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#tail_consumers Worker#tail_consumers}
   */
   readonly tailConsumers?: WorkerPreviewsBaseConfigTailConsumers[] | cdktn.IResolvable;
 }
@@ -3461,13 +3898,13 @@ export interface WorkerSubdomain {
   /**
   * Whether the *.workers.dev subdomain is enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#enabled Worker#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#enabled Worker#enabled}
   */
   readonly enabled?: boolean | cdktn.IResolvable;
   /**
   * Whether [preview URLs](https://developers.cloudflare.com/workers/configuration/previews/) are enabled for the Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#previews_enabled Worker#previews_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#previews_enabled Worker#previews_enabled}
   */
   readonly previewsEnabled?: boolean | cdktn.IResolvable;
 }
@@ -3602,7 +4039,7 @@ export interface WorkerTailConsumers {
   /**
   * Name of the consumer Worker.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#name Worker#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#name Worker#name}
   */
   readonly name: string;
 }
@@ -3715,7 +4152,7 @@ export class WorkerTailConsumersList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker cloudflare_worker}
+* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker cloudflare_worker}
 */
 export class Worker extends cdktn.TerraformResource {
 
@@ -3731,7 +4168,7 @@ export class Worker extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a Worker resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the Worker to import
-  * @param importFromId The id of the existing Worker that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing Worker that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the Worker to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -3743,7 +4180,7 @@ export class Worker extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/worker cloudflare_worker} Resource
+  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/worker cloudflare_worker} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -3754,7 +4191,7 @@ export class Worker extends cdktn.TerraformResource {
       terraformResourceType: 'cloudflare_worker',
       terraformGeneratorMetadata: {
         providerName: 'cloudflare',
-        providerVersion: '5.29.0',
+        providerVersion: '5.30.0',
         providerVersionConstraint: '~> 5.0'
       },
       provider: config.provider,

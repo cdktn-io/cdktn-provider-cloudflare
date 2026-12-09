@@ -4,7 +4,7 @@
 
 ### NotificationPolicy <a name="NotificationPolicy" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy cloudflare_notification_policy}.
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy cloudflare_notification_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicy.Initializer"></a>
 
@@ -543,7 +543,7 @@ The construct id used in the generated config for the NotificationPolicy to impo
 
 The id of the existing NotificationPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1075,7 +1075,7 @@ AccountId *string
 
 The account id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#account_id NotificationPolicy#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#account_id NotificationPolicy#account_id}
 
 ---
 
@@ -1089,10 +1089,10 @@ AlertType *string
 
 Refers to which event will trigger a Notification dispatch.
 
-You can use the endpoint to get available alert types which then will give you a list of possible values.
-Available values: "abuse_report_alert", "access_custom_certificate_expiration_type", "advanced_ddos_attack_l4_alert", "advanced_ddos_attack_l7_alert", "advanced_http_alert_error", "bgp_hijack_notification", "billing_usage_alert", "block_notification_block_removed", "block_notification_new_block", "block_notification_review_rejected", "bot_traffic_basic_alert", "brand_protection_alert", "brand_protection_digest", "clickhouse_alert_fw_anomaly", "clickhouse_alert_fw_ent_anomaly", "cloudforce_one_request_notification", "cni_maintenance_notification", "custom_analytics", "custom_bot_detection_alert", "custom_ssl_certificate_event_type", "dedicated_ssl_certificate_event_type", "device_connectivity_anomaly_alert", "dos_attack_l4", "dos_attack_l7", "expiring_service_token_alert", "failing_logpush_job_disabled_alert", "fbm_auto_advertisement", "fbm_dosd_attack", "fbm_volumetric_attack", "health_check_status_notification", "hostname_aop_custom_certificate_expiration_type", "http_alert_edge_error", "http_alert_origin_error", "image_notification", "image_resizing_notification", "incident_alert", "load_balancing_health_alert", "load_balancing_pool_enablement_alert", "logo_match_alert", "magic_tunnel_health_check_event", "magic_wan_tunnel_health", "maintenance_event_notification", "mtls_certificate_store_certificate_expiration_type", "pages_event_alert", "radar_notification", "real_origin_monitoring", "scriptmonitor_alert_new_code_change_detections", "scriptmonitor_alert_new_hosts", "scriptmonitor_alert_new_malicious_hosts", "scriptmonitor_alert_new_malicious_scripts", "scriptmonitor_alert_new_malicious_url", "scriptmonitor_alert_new_max_length_resource_url", "scriptmonitor_alert_new_resources", "secondary_dns_all_primaries_failing", "secondary_dns_primaries_failing", "secondary_dns_warning", "secondary_dns_zone_successfully_updated", "secondary_dns_zone_validation_warning", "security_insights_alert", "sentinel_alert", "stream_live_notifications", "synthetic_test_latency_alert", "synthetic_test_low_availability_alert", "traffic_anomalies_alert", "tunnel_health_event", "tunnel_update_event", "universal_ssl_event_type", "web_analytics_metrics_update", "zone_aop_custom_certificate_expiration_type".
+You can use the endpoint to get available alert types which then will give you a list of possible values. This enum lists every alert type, not the ones a given account can create, since some types depend on entitlements or account type. To get the alert types an account can create, call `GET /accounts/{account_id}/alerting/v3/available_alerts`.
+Available values: "abuse_report_alert", "access_custom_certificate_expiration_type", "advanced_ddos_attack_l4_alert", "advanced_ddos_attack_l7_alert", "advanced_http_alert_error", "attack_lifecycle", "bgp_advertisement_change", "bgp_hijack_notification", "billing_budget_alert", "billing_usage_alert", "block_notification_block_removed", "block_notification_new_block", "block_notification_review_rejected", "bot_traffic_basic_alert", "brand_protection_alert", "brand_protection_digest", "casb_weekly_digest", "clickhouse_alert_fw_anomaly", "clickhouse_alert_fw_ent_anomaly", "closed_port_scan_alert", "cloudforce_one_request_notification", "cmd_managed_defense_notification", "cni_maintenance_notification", "containers_security_alert", "custom_analytics", "custom_bot_detection_alert", "custom_ssl_certificate_event_type", "dedicated_ssl_certificate_event_type", "device_connectivity_anomaly_alert", "dex_device_connectivity_alert", "dex_synthetic_test_availability_alert", "dex_synthetic_test_latency_alert", "dos_attack_l4", "dos_attack_l7", "executive_communications", "expiring_service_token_alert", "failing_logpush_job_disabled_alert", "fbm_auto_advertisement", "fbm_dosd_attack", "fbm_volumetric_attack", "health_check_status_notification", "hostname_aop_custom_certificate_expiration_type", "http_alert_edge_error", "http_alert_origin_error", "image_notification", "image_resizing_notification", "incident_alert", "leaked_service_token_alert", "load_balancing_health_alert", "load_balancing_pool_enablement_alert", "log_explorer_ingest_rate_limit", "log_explorer_scheduled_query_results_alert", "logo_match_alert", "magic_endpoint_healthcheck_alert", "magic_tunnel_health_check_event", "magic_wan_tunnel_health", "maintenance_event_notification", "mtls_certificate_store_certificate_expiration_type", "open_port_scan_alert", "pages_event_alert", "radar_notification", "real_origin_monitoring", "scriptmonitor_alert_new_code_change_detections", "scriptmonitor_alert_new_hosts", "scriptmonitor_alert_new_malicious_hosts", "scriptmonitor_alert_new_malicious_scripts", "scriptmonitor_alert_new_malicious_url", "scriptmonitor_alert_new_max_length_resource_url", "scriptmonitor_alert_new_resources", "secondary_dns_all_primaries_failing", "secondary_dns_primaries_failing", "secondary_dns_warning", "secondary_dns_zone_successfully_updated", "secondary_dns_zone_validation_warning", "security_insights_alert", "sentinel_alert", "stakeout_credential_leak_alert", "stakeout_saved_query_daily_digest_alert", "stakeout_saved_query_immediate_alert", "stream_live_notifications", "synthetic_test_latency_alert", "synthetic_test_low_availability_alert", "traffic_anomalies_alert", "tunnel_health_event", "tunnel_update_event", "universal_ssl_event_type", "web_analytics_metrics_update", "workers_for_platforms_security_alert", "workers_observability_alert", "workers_observability_real_time_issue", "zone_aop_custom_certificate_expiration_type".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#alert_type NotificationPolicy#alert_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#alert_type NotificationPolicy#alert_type}
 
 ---
 
@@ -1108,7 +1108,7 @@ List of IDs that will be used when dispatching a notification.
 
 IDs for email type will be the email address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#mechanisms NotificationPolicy#mechanisms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#mechanisms NotificationPolicy#mechanisms}
 
 ---
 
@@ -1122,7 +1122,7 @@ Name *string
 
 Name of the policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#name NotificationPolicy#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#name NotificationPolicy#name}
 
 ---
 
@@ -1136,7 +1136,7 @@ AlertInterval *string
 
 Optional specification of how often to re-alert from the same incident, not support on all alert types.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#alert_interval NotificationPolicy#alert_interval}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#alert_interval NotificationPolicy#alert_interval}
 
 ---
 
@@ -1150,7 +1150,7 @@ Description *string
 
 Optional description for the Notification policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#description NotificationPolicy#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#description NotificationPolicy#description}
 
 ---
 
@@ -1164,7 +1164,7 @@ Enabled interface{}
 
 Whether or not the Notification policy is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#enabled NotificationPolicy#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#enabled NotificationPolicy#enabled}
 
 ---
 
@@ -1180,7 +1180,7 @@ Optional filters that allow you to be alerted only on a subset of events for tha
 
 This is only available for select alert types. See alert type documentation for more details.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#filters NotificationPolicy#filters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#filters NotificationPolicy#filters}
 
 ---
 
@@ -1198,12 +1198,18 @@ import "github.com/cdktn-io/cdktn-provider-cloudflare-go/cloudflare/v17/notifica
 	AffectedLocations: *[]*string,
 	AirportCode: *[]*string,
 	AlertTriggerPreferences: *[]*string,
+	AlertTriggerPreferencesLongWindow: *[]*string,
+	AlertTriggerPreferencesMinimumThreshold: *[]*string,
+	AlertTriggerPreferencesOperator: *[]*string,
+	AlertTriggerPreferencesShortWindow: *[]*string,
 	AlertTriggerPreferencesValue: *[]*string,
+	CheckId: *[]*string,
 	Enabled: *[]*string,
 	Environment: *[]*string,
 	Event: *[]*string,
 	EventSource: *[]*string,
 	EventType: *[]*string,
+	ExecutionInterval: *[]*string,
 	GroupBy: *[]*string,
 	HealthCheckId: *[]*string,
 	IncidentImpact: *[]*string,
@@ -1220,16 +1226,19 @@ import "github.com/cdktn-io/cdktn-provider-cloudflare-go/cloudflare/v17/notifica
 	Product: *[]*string,
 	ProjectId: *[]*string,
 	Protocol: *[]*string,
+	QueryId: *[]*string,
 	QueryTag: *[]*string,
 	RequestsPerSecond: *[]*string,
 	Selectors: *[]*string,
 	Services: *[]*string,
 	Slo: *[]*string,
+	Source: *[]*string,
 	Status: *[]*string,
 	TargetHostname: *[]*string,
 	TargetIp: *[]*string,
 	TargetZoneName: *[]*string,
 	TokenId: *[]*string,
+	TotalSpendDollars: *[]*string,
 	TrafficExclusions: *[]*string,
 	TunnelId: *[]*string,
 	TunnelName: *[]*string,
@@ -1249,12 +1258,18 @@ import "github.com/cdktn-io/cdktn-provider-cloudflare-go/cloudflare/v17/notifica
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.affectedLocations">AffectedLocations</a></code> | <code>*[]*string</code> | Used for configuring radar_notification. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.airportCode">AirportCode</a></code> | <code>*[]*string</code> | Used for configuring maintenance_event_notification. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.alertTriggerPreferences">AlertTriggerPreferences</a></code> | <code>*[]*string</code> | Usage depends on specific alert type. |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.alertTriggerPreferencesLongWindow">AlertTriggerPreferencesLongWindow</a></code> | <code>*[]*string</code> | Usage depends on specific alert type. |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.alertTriggerPreferencesMinimumThreshold">AlertTriggerPreferencesMinimumThreshold</a></code> | <code>*[]*string</code> | Usage depends on specific alert type. Takes at most one value, a number as a string. |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.alertTriggerPreferencesOperator">AlertTriggerPreferencesOperator</a></code> | <code>*[]*string</code> | Used for configuring custom_analytics, which requires it. |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.alertTriggerPreferencesShortWindow">AlertTriggerPreferencesShortWindow</a></code> | <code>*[]*string</code> | Usage depends on specific alert type. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.alertTriggerPreferencesValue">AlertTriggerPreferencesValue</a></code> | <code>*[]*string</code> | Usage depends on specific alert type. |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.checkId">CheckId</a></code> | <code>*[]*string</code> | Used for configuring magic_endpoint_healthcheck_alert. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.enabled">Enabled</a></code> | <code>*[]*string</code> | Used for configuring load_balancing_pool_enablement_alert. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.environment">Environment</a></code> | <code>*[]*string</code> | Used for configuring pages_event_alert. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.event">Event</a></code> | <code>*[]*string</code> | Used for configuring pages_event_alert. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.eventSource">EventSource</a></code> | <code>*[]*string</code> | Used for configuring load_balancing_health_alert. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.eventType">EventType</a></code> | <code>*[]*string</code> | Usage depends on specific alert type. |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.executionInterval">ExecutionInterval</a></code> | <code>*[]*string</code> | Used for configuring custom_analytics when source is sql_api. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.groupBy">GroupBy</a></code> | <code>*[]*string</code> | Usage depends on specific alert type. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.healthCheckId">HealthCheckId</a></code> | <code>*[]*string</code> | Used for configuring health_check_status_notification. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.incidentImpact">IncidentImpact</a></code> | <code>*[]*string</code> | Used for configuring incident_alert. |
@@ -1271,16 +1286,19 @@ import "github.com/cdktn-io/cdktn-provider-cloudflare-go/cloudflare/v17/notifica
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.product">Product</a></code> | <code>*[]*string</code> | Used for configuring billing_usage_alert. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.projectId">ProjectId</a></code> | <code>*[]*string</code> | Used for configuring pages_event_alert. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.protocol">Protocol</a></code> | <code>*[]*string</code> | Used for configuring advanced_ddos_attack_l4_alert. |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.queryId">QueryId</a></code> | <code>*[]*string</code> | Used for configuring stakeout_saved_query_daily_digest_alert and stakeout_saved_query_immediate_alert, which require it. Takes exactly one value, the saved query ID. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.queryTag">QueryTag</a></code> | <code>*[]*string</code> | Usage depends on specific alert type. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.requestsPerSecond">RequestsPerSecond</a></code> | <code>*[]*string</code> | Used for configuring advanced_ddos_attack_l7_alert. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.selectors">Selectors</a></code> | <code>*[]*string</code> | Usage depends on specific alert type. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.services">Services</a></code> | <code>*[]*string</code> | Used for configuring clickhouse_alert_fw_ent_anomaly. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.slo">Slo</a></code> | <code>*[]*string</code> | Usage depends on specific alert type. |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.source">Source</a></code> | <code>*[]*string</code> | Used for configuring custom_analytics, which requires it. Takes exactly one value, the dataset the alert queries. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.status">Status</a></code> | <code>*[]*string</code> | Used for configuring health_check_status_notification. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.targetHostname">TargetHostname</a></code> | <code>*[]*string</code> | Used for configuring advanced_ddos_attack_l7_alert. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.targetIp">TargetIp</a></code> | <code>*[]*string</code> | Used for configuring advanced_ddos_attack_l4_alert. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.targetZoneName">TargetZoneName</a></code> | <code>*[]*string</code> | Used for configuring advanced_ddos_attack_l7_alert. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.tokenId">TokenId</a></code> | <code>*[]*string</code> | Access service token IDs to include for expiring_service_token_alert. Omit this property to include all current and future service tokens. |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.totalSpendDollars">TotalSpendDollars</a></code> | <code>*[]*string</code> | Used for configuring billing_budget_alert. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.trafficExclusions">TrafficExclusions</a></code> | <code>*[]*string</code> | Used for configuring traffic_anomalies_alert. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.tunnelId">TunnelId</a></code> | <code>*[]*string</code> | Used for configuring tunnel_health_event. |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.tunnelName">TunnelName</a></code> | <code>*[]*string</code> | Usage depends on specific alert type. |
@@ -1300,7 +1318,7 @@ Actions *[]*string
 
 Usage depends on specific alert type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#actions NotificationPolicy#actions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#actions NotificationPolicy#actions}
 
 ---
 
@@ -1314,7 +1332,7 @@ AffectedAsns *[]*string
 
 Used for configuring radar_notification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#affected_asns NotificationPolicy#affected_asns}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#affected_asns NotificationPolicy#affected_asns}
 
 ---
 
@@ -1328,7 +1346,7 @@ AffectedComponents *[]*string
 
 Used for configuring incident_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#affected_components NotificationPolicy#affected_components}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#affected_components NotificationPolicy#affected_components}
 
 ---
 
@@ -1342,7 +1360,7 @@ AffectedLocations *[]*string
 
 Used for configuring radar_notification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#affected_locations NotificationPolicy#affected_locations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#affected_locations NotificationPolicy#affected_locations}
 
 ---
 
@@ -1356,7 +1374,7 @@ AirportCode *[]*string
 
 Used for configuring maintenance_event_notification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#airport_code NotificationPolicy#airport_code}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#airport_code NotificationPolicy#airport_code}
 
 ---
 
@@ -1370,7 +1388,69 @@ AlertTriggerPreferences *[]*string
 
 Usage depends on specific alert type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#alert_trigger_preferences NotificationPolicy#alert_trigger_preferences}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#alert_trigger_preferences NotificationPolicy#alert_trigger_preferences}
+
+---
+
+##### `AlertTriggerPreferencesLongWindow`<sup>Optional</sup> <a name="AlertTriggerPreferencesLongWindow" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.alertTriggerPreferencesLongWindow"></a>
+
+```go
+AlertTriggerPreferencesLongWindow *[]*string
+```
+
+- *Type:* *[]*string
+
+Usage depends on specific alert type.
+
+Takes at most one value, a duration such as `4h`. custom_analytics requires it when alert_trigger_preferences is slo, zscore_spike, zscore_drop or zscore_spike_and_drop. There it must be at most 24h, and for the z-score types at least six times alert_trigger_preferences_short_window.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#alert_trigger_preferences_long_window NotificationPolicy#alert_trigger_preferences_long_window}
+
+---
+
+##### `AlertTriggerPreferencesMinimumThreshold`<sup>Optional</sup> <a name="AlertTriggerPreferencesMinimumThreshold" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.alertTriggerPreferencesMinimumThreshold"></a>
+
+```go
+AlertTriggerPreferencesMinimumThreshold *[]*string
+```
+
+- *Type:* *[]*string
+
+Usage depends on specific alert type. Takes at most one value, a number as a string.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#alert_trigger_preferences_minimum_threshold NotificationPolicy#alert_trigger_preferences_minimum_threshold}
+
+---
+
+##### `AlertTriggerPreferencesOperator`<sup>Optional</sup> <a name="AlertTriggerPreferencesOperator" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.alertTriggerPreferencesOperator"></a>
+
+```go
+AlertTriggerPreferencesOperator *[]*string
+```
+
+- *Type:* *[]*string
+
+Used for configuring custom_analytics, which requires it.
+
+Takes exactly one value, the operator that compares the result with alert_trigger_preferences_value. It must be `<` unless alert_trigger_preferences is threshold.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#alert_trigger_preferences_operator NotificationPolicy#alert_trigger_preferences_operator}
+
+---
+
+##### `AlertTriggerPreferencesShortWindow`<sup>Optional</sup> <a name="AlertTriggerPreferencesShortWindow" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.alertTriggerPreferencesShortWindow"></a>
+
+```go
+AlertTriggerPreferencesShortWindow *[]*string
+```
+
+- *Type:* *[]*string
+
+Usage depends on specific alert type.
+
+Takes at most one value, a duration such as `5m`. custom_analytics requires it, and it must be at least 1m there. queues_lag_alert requires it, at least 5m.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#alert_trigger_preferences_short_window NotificationPolicy#alert_trigger_preferences_short_window}
 
 ---
 
@@ -1384,7 +1464,23 @@ AlertTriggerPreferencesValue *[]*string
 
 Usage depends on specific alert type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#alert_trigger_preferences_value NotificationPolicy#alert_trigger_preferences_value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#alert_trigger_preferences_value NotificationPolicy#alert_trigger_preferences_value}
+
+---
+
+##### `CheckId`<sup>Optional</sup> <a name="CheckId" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.checkId"></a>
+
+```go
+CheckId *[]*string
+```
+
+- *Type:* *[]*string
+
+Used for configuring magic_endpoint_healthcheck_alert.
+
+Takes one or more health check IDs, each a UUID. That alert type requires check_id together with alert_trigger_preferences set to slo, a numeric alert_trigger_preferences_value, and selectors set to failures.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#check_id NotificationPolicy#check_id}
 
 ---
 
@@ -1398,7 +1494,7 @@ Enabled *[]*string
 
 Used for configuring load_balancing_pool_enablement_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#enabled NotificationPolicy#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#enabled NotificationPolicy#enabled}
 
 ---
 
@@ -1412,7 +1508,7 @@ Environment *[]*string
 
 Used for configuring pages_event_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#environment NotificationPolicy#environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#environment NotificationPolicy#environment}
 
 ---
 
@@ -1426,7 +1522,7 @@ Event *[]*string
 
 Used for configuring pages_event_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#event NotificationPolicy#event}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#event NotificationPolicy#event}
 
 ---
 
@@ -1440,7 +1536,7 @@ EventSource *[]*string
 
 Used for configuring load_balancing_health_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#event_source NotificationPolicy#event_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#event_source NotificationPolicy#event_source}
 
 ---
 
@@ -1454,7 +1550,23 @@ EventType *[]*string
 
 Usage depends on specific alert type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#event_type NotificationPolicy#event_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#event_type NotificationPolicy#event_type}
+
+---
+
+##### `ExecutionInterval`<sup>Optional</sup> <a name="ExecutionInterval" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.executionInterval"></a>
+
+```go
+ExecutionInterval *[]*string
+```
+
+- *Type:* *[]*string
+
+Used for configuring custom_analytics when source is sql_api.
+
+Other sources reject it. Takes at most one value, how often the query runs, as a duration in whole seconds such as `5m`. It can't be shorter than the minimum for the query, which is 1m, or 10m for Log Explorer datasets. If it's omitted, the API sets it to that minimum. Removing it from the configuration while nothing else changes keeps the stored value.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#execution_interval NotificationPolicy#execution_interval}
 
 ---
 
@@ -1468,7 +1580,7 @@ GroupBy *[]*string
 
 Usage depends on specific alert type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#group_by NotificationPolicy#group_by}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#group_by NotificationPolicy#group_by}
 
 ---
 
@@ -1482,7 +1594,7 @@ HealthCheckId *[]*string
 
 Used for configuring health_check_status_notification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#health_check_id NotificationPolicy#health_check_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#health_check_id NotificationPolicy#health_check_id}
 
 ---
 
@@ -1496,7 +1608,7 @@ IncidentImpact *[]*string
 
 Used for configuring incident_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#incident_impact NotificationPolicy#incident_impact}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#incident_impact NotificationPolicy#incident_impact}
 
 ---
 
@@ -1510,7 +1622,7 @@ InputId *[]*string
 
 Used for configuring stream_live_notifications.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#input_id NotificationPolicy#input_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#input_id NotificationPolicy#input_id}
 
 ---
 
@@ -1524,7 +1636,7 @@ InsightClass *[]*string
 
 Used for configuring security_insights_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#insight_class NotificationPolicy#insight_class}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#insight_class NotificationPolicy#insight_class}
 
 ---
 
@@ -1538,7 +1650,7 @@ Limit *[]*string
 
 Used for configuring billing_usage_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#limit NotificationPolicy#limit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#limit NotificationPolicy#limit}
 
 ---
 
@@ -1552,7 +1664,7 @@ LogoTag *[]*string
 
 Used for configuring logo_match_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#logo_tag NotificationPolicy#logo_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#logo_tag NotificationPolicy#logo_tag}
 
 ---
 
@@ -1566,7 +1678,7 @@ MegabitsPerSecond *[]*string
 
 Used for configuring advanced_ddos_attack_l4_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#megabits_per_second NotificationPolicy#megabits_per_second}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#megabits_per_second NotificationPolicy#megabits_per_second}
 
 ---
 
@@ -1580,7 +1692,7 @@ NewHealth *[]*string
 
 Used for configuring load_balancing_health_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#new_health NotificationPolicy#new_health}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#new_health NotificationPolicy#new_health}
 
 ---
 
@@ -1594,7 +1706,7 @@ NewStatus *[]*string
 
 Used for configuring tunnel_health_event.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#new_status NotificationPolicy#new_status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#new_status NotificationPolicy#new_status}
 
 ---
 
@@ -1608,7 +1720,7 @@ PacketsPerSecond *[]*string
 
 Used for configuring advanced_ddos_attack_l4_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#packets_per_second NotificationPolicy#packets_per_second}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#packets_per_second NotificationPolicy#packets_per_second}
 
 ---
 
@@ -1622,7 +1734,7 @@ PoolId *[]*string
 
 Usage depends on specific alert type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#pool_id NotificationPolicy#pool_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#pool_id NotificationPolicy#pool_id}
 
 ---
 
@@ -1636,7 +1748,7 @@ PopNames *[]*string
 
 Usage depends on specific alert type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#pop_names NotificationPolicy#pop_names}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#pop_names NotificationPolicy#pop_names}
 
 ---
 
@@ -1650,7 +1762,7 @@ Product *[]*string
 
 Used for configuring billing_usage_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#product NotificationPolicy#product}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#product NotificationPolicy#product}
 
 ---
 
@@ -1664,7 +1776,7 @@ ProjectId *[]*string
 
 Used for configuring pages_event_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#project_id NotificationPolicy#project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#project_id NotificationPolicy#project_id}
 
 ---
 
@@ -1678,7 +1790,21 @@ Protocol *[]*string
 
 Used for configuring advanced_ddos_attack_l4_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#protocol NotificationPolicy#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#protocol NotificationPolicy#protocol}
+
+---
+
+##### `QueryId`<sup>Optional</sup> <a name="QueryId" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.queryId"></a>
+
+```go
+QueryId *[]*string
+```
+
+- *Type:* *[]*string
+
+Used for configuring stakeout_saved_query_daily_digest_alert and stakeout_saved_query_immediate_alert, which require it. Takes exactly one value, the saved query ID.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#query_id NotificationPolicy#query_id}
 
 ---
 
@@ -1692,7 +1818,7 @@ QueryTag *[]*string
 
 Usage depends on specific alert type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#query_tag NotificationPolicy#query_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#query_tag NotificationPolicy#query_tag}
 
 ---
 
@@ -1706,7 +1832,7 @@ RequestsPerSecond *[]*string
 
 Used for configuring advanced_ddos_attack_l7_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#requests_per_second NotificationPolicy#requests_per_second}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#requests_per_second NotificationPolicy#requests_per_second}
 
 ---
 
@@ -1720,7 +1846,7 @@ Selectors *[]*string
 
 Usage depends on specific alert type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#selectors NotificationPolicy#selectors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#selectors NotificationPolicy#selectors}
 
 ---
 
@@ -1734,7 +1860,7 @@ Services *[]*string
 
 Used for configuring clickhouse_alert_fw_ent_anomaly.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#services NotificationPolicy#services}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#services NotificationPolicy#services}
 
 ---
 
@@ -1748,7 +1874,21 @@ Slo *[]*string
 
 Usage depends on specific alert type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#slo NotificationPolicy#slo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#slo NotificationPolicy#slo}
+
+---
+
+##### `Source`<sup>Optional</sup> <a name="Source" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.source"></a>
+
+```go
+Source *[]*string
+```
+
+- *Type:* *[]*string
+
+Used for configuring custom_analytics, which requires it. Takes exactly one value, the dataset the alert queries.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#source NotificationPolicy#source}
 
 ---
 
@@ -1762,7 +1902,7 @@ Status *[]*string
 
 Used for configuring health_check_status_notification.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#status NotificationPolicy#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#status NotificationPolicy#status}
 
 ---
 
@@ -1776,7 +1916,7 @@ TargetHostname *[]*string
 
 Used for configuring advanced_ddos_attack_l7_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#target_hostname NotificationPolicy#target_hostname}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#target_hostname NotificationPolicy#target_hostname}
 
 ---
 
@@ -1790,7 +1930,7 @@ TargetIp *[]*string
 
 Used for configuring advanced_ddos_attack_l4_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#target_ip NotificationPolicy#target_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#target_ip NotificationPolicy#target_ip}
 
 ---
 
@@ -1804,7 +1944,7 @@ TargetZoneName *[]*string
 
 Used for configuring advanced_ddos_attack_l7_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#target_zone_name NotificationPolicy#target_zone_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#target_zone_name NotificationPolicy#target_zone_name}
 
 ---
 
@@ -1818,7 +1958,23 @@ TokenId *[]*string
 
 Access service token IDs to include for expiring_service_token_alert. Omit this property to include all current and future service tokens.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#token_id NotificationPolicy#token_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#token_id NotificationPolicy#token_id}
+
+---
+
+##### `TotalSpendDollars`<sup>Optional</sup> <a name="TotalSpendDollars" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFilters.property.totalSpendDollars"></a>
+
+```go
+TotalSpendDollars *[]*string
+```
+
+- *Type:* *[]*string
+
+Used for configuring billing_budget_alert.
+
+Takes exactly one value, the budget threshold in US dollars, as a string greater than zero.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#total_spend_dollars NotificationPolicy#total_spend_dollars}
 
 ---
 
@@ -1832,7 +1988,7 @@ TrafficExclusions *[]*string
 
 Used for configuring traffic_anomalies_alert.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#traffic_exclusions NotificationPolicy#traffic_exclusions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#traffic_exclusions NotificationPolicy#traffic_exclusions}
 
 ---
 
@@ -1846,7 +2002,7 @@ TunnelId *[]*string
 
 Used for configuring tunnel_health_event.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#tunnel_id NotificationPolicy#tunnel_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#tunnel_id NotificationPolicy#tunnel_id}
 
 ---
 
@@ -1860,7 +2016,7 @@ TunnelName *[]*string
 
 Usage depends on specific alert type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#tunnel_name NotificationPolicy#tunnel_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#tunnel_name NotificationPolicy#tunnel_name}
 
 ---
 
@@ -1874,7 +2030,7 @@ Type *[]*string
 
 Usage depends on specific alert type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#type NotificationPolicy#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#type NotificationPolicy#type}
 
 ---
 
@@ -1888,7 +2044,7 @@ Where *[]*string
 
 Usage depends on specific alert type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#where NotificationPolicy#where}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#where NotificationPolicy#where}
 
 ---
 
@@ -1902,7 +2058,7 @@ Zones *[]*string
 
 Usage depends on specific alert type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#zones NotificationPolicy#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#zones NotificationPolicy#zones}
 
 ---
 
@@ -1924,9 +2080,9 @@ import "github.com/cdktn-io/cdktn-provider-cloudflare-go/cloudflare/v17/notifica
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyMechanisms.property.email">Email</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#email NotificationPolicy#email}. |
-| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyMechanisms.property.pagerduty">Pagerduty</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#pagerduty NotificationPolicy#pagerduty}. |
-| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyMechanisms.property.webhooks">Webhooks</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#webhooks NotificationPolicy#webhooks}. |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyMechanisms.property.email">Email</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#email NotificationPolicy#email}. |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyMechanisms.property.pagerduty">Pagerduty</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#pagerduty NotificationPolicy#pagerduty}. |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyMechanisms.property.webhooks">Webhooks</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#webhooks NotificationPolicy#webhooks}. |
 
 ---
 
@@ -1938,7 +2094,7 @@ Email interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#email NotificationPolicy#email}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#email NotificationPolicy#email}.
 
 ---
 
@@ -1950,7 +2106,7 @@ Pagerduty interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#pagerduty NotificationPolicy#pagerduty}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#pagerduty NotificationPolicy#pagerduty}.
 
 ---
 
@@ -1962,7 +2118,7 @@ Webhooks interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#webhooks NotificationPolicy#webhooks}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#webhooks NotificationPolicy#webhooks}.
 
 ---
 
@@ -1996,7 +2152,7 @@ Id *string
 
 The email address.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#id NotificationPolicy#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#id NotificationPolicy#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2033,7 +2189,7 @@ Id *string
 
 UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#id NotificationPolicy#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#id NotificationPolicy#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2070,7 +2226,7 @@ Id *string
 
 UUID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/notification_policy#id NotificationPolicy#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/notification_policy#id NotificationPolicy#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2135,12 +2291,18 @@ The attribute on the parent resource this class is referencing.
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetAffectedLocations">ResetAffectedLocations</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetAirportCode">ResetAirportCode</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetAlertTriggerPreferences">ResetAlertTriggerPreferences</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetAlertTriggerPreferencesLongWindow">ResetAlertTriggerPreferencesLongWindow</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetAlertTriggerPreferencesMinimumThreshold">ResetAlertTriggerPreferencesMinimumThreshold</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetAlertTriggerPreferencesOperator">ResetAlertTriggerPreferencesOperator</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetAlertTriggerPreferencesShortWindow">ResetAlertTriggerPreferencesShortWindow</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetAlertTriggerPreferencesValue">ResetAlertTriggerPreferencesValue</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetCheckId">ResetCheckId</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetEnabled">ResetEnabled</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetEnvironment">ResetEnvironment</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetEvent">ResetEvent</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetEventSource">ResetEventSource</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetEventType">ResetEventType</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetExecutionInterval">ResetExecutionInterval</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetGroupBy">ResetGroupBy</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetHealthCheckId">ResetHealthCheckId</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetIncidentImpact">ResetIncidentImpact</a></code> | *No description.* |
@@ -2157,16 +2319,19 @@ The attribute on the parent resource this class is referencing.
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetProduct">ResetProduct</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetProjectId">ResetProjectId</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetProtocol">ResetProtocol</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetQueryId">ResetQueryId</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetQueryTag">ResetQueryTag</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetRequestsPerSecond">ResetRequestsPerSecond</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetSelectors">ResetSelectors</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetServices">ResetServices</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetSlo">ResetSlo</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetSource">ResetSource</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetStatus">ResetStatus</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetTargetHostname">ResetTargetHostname</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetTargetIp">ResetTargetIp</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetTargetZoneName">ResetTargetZoneName</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetTokenId">ResetTokenId</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetTotalSpendDollars">ResetTotalSpendDollars</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetTrafficExclusions">ResetTrafficExclusions</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetTunnelId">ResetTunnelId</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetTunnelName">ResetTunnelName</a></code> | *No description.* |
@@ -2362,10 +2527,40 @@ func ResetAirportCode()
 func ResetAlertTriggerPreferences()
 ```
 
+##### `ResetAlertTriggerPreferencesLongWindow` <a name="ResetAlertTriggerPreferencesLongWindow" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetAlertTriggerPreferencesLongWindow"></a>
+
+```go
+func ResetAlertTriggerPreferencesLongWindow()
+```
+
+##### `ResetAlertTriggerPreferencesMinimumThreshold` <a name="ResetAlertTriggerPreferencesMinimumThreshold" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetAlertTriggerPreferencesMinimumThreshold"></a>
+
+```go
+func ResetAlertTriggerPreferencesMinimumThreshold()
+```
+
+##### `ResetAlertTriggerPreferencesOperator` <a name="ResetAlertTriggerPreferencesOperator" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetAlertTriggerPreferencesOperator"></a>
+
+```go
+func ResetAlertTriggerPreferencesOperator()
+```
+
+##### `ResetAlertTriggerPreferencesShortWindow` <a name="ResetAlertTriggerPreferencesShortWindow" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetAlertTriggerPreferencesShortWindow"></a>
+
+```go
+func ResetAlertTriggerPreferencesShortWindow()
+```
+
 ##### `ResetAlertTriggerPreferencesValue` <a name="ResetAlertTriggerPreferencesValue" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetAlertTriggerPreferencesValue"></a>
 
 ```go
 func ResetAlertTriggerPreferencesValue()
+```
+
+##### `ResetCheckId` <a name="ResetCheckId" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetCheckId"></a>
+
+```go
+func ResetCheckId()
 ```
 
 ##### `ResetEnabled` <a name="ResetEnabled" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetEnabled"></a>
@@ -2396,6 +2591,12 @@ func ResetEventSource()
 
 ```go
 func ResetEventType()
+```
+
+##### `ResetExecutionInterval` <a name="ResetExecutionInterval" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetExecutionInterval"></a>
+
+```go
+func ResetExecutionInterval()
 ```
 
 ##### `ResetGroupBy` <a name="ResetGroupBy" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetGroupBy"></a>
@@ -2494,6 +2695,12 @@ func ResetProjectId()
 func ResetProtocol()
 ```
 
+##### `ResetQueryId` <a name="ResetQueryId" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetQueryId"></a>
+
+```go
+func ResetQueryId()
+```
+
 ##### `ResetQueryTag` <a name="ResetQueryTag" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetQueryTag"></a>
 
 ```go
@@ -2524,6 +2731,12 @@ func ResetServices()
 func ResetSlo()
 ```
 
+##### `ResetSource` <a name="ResetSource" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetSource"></a>
+
+```go
+func ResetSource()
+```
+
 ##### `ResetStatus` <a name="ResetStatus" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetStatus"></a>
 
 ```go
@@ -2552,6 +2765,12 @@ func ResetTargetZoneName()
 
 ```go
 func ResetTokenId()
+```
+
+##### `ResetTotalSpendDollars` <a name="ResetTotalSpendDollars" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetTotalSpendDollars"></a>
+
+```go
+func ResetTotalSpendDollars()
 ```
 
 ##### `ResetTrafficExclusions` <a name="ResetTrafficExclusions" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.resetTrafficExclusions"></a>
@@ -2603,12 +2822,18 @@ func ResetZones()
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.affectedLocationsInput">AffectedLocationsInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.airportCodeInput">AirportCodeInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesInput">AlertTriggerPreferencesInput</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesLongWindowInput">AlertTriggerPreferencesLongWindowInput</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesMinimumThresholdInput">AlertTriggerPreferencesMinimumThresholdInput</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesOperatorInput">AlertTriggerPreferencesOperatorInput</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesShortWindowInput">AlertTriggerPreferencesShortWindowInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesValueInput">AlertTriggerPreferencesValueInput</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.checkIdInput">CheckIdInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.enabledInput">EnabledInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.environmentInput">EnvironmentInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.eventInput">EventInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.eventSourceInput">EventSourceInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.eventTypeInput">EventTypeInput</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.executionIntervalInput">ExecutionIntervalInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.groupByInput">GroupByInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.healthCheckIdInput">HealthCheckIdInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.incidentImpactInput">IncidentImpactInput</a></code> | <code>*[]*string</code> | *No description.* |
@@ -2625,16 +2850,19 @@ func ResetZones()
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.productInput">ProductInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.projectIdInput">ProjectIdInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.protocolInput">ProtocolInput</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.queryIdInput">QueryIdInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.queryTagInput">QueryTagInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.requestsPerSecondInput">RequestsPerSecondInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.selectorsInput">SelectorsInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.servicesInput">ServicesInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.sloInput">SloInput</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.sourceInput">SourceInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.statusInput">StatusInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.targetHostnameInput">TargetHostnameInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.targetIpInput">TargetIpInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.targetZoneNameInput">TargetZoneNameInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.tokenIdInput">TokenIdInput</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.totalSpendDollarsInput">TotalSpendDollarsInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.trafficExclusionsInput">TrafficExclusionsInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.tunnelIdInput">TunnelIdInput</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.tunnelNameInput">TunnelNameInput</a></code> | <code>*[]*string</code> | *No description.* |
@@ -2647,12 +2875,18 @@ func ResetZones()
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.affectedLocations">AffectedLocations</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.airportCode">AirportCode</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferences">AlertTriggerPreferences</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesLongWindow">AlertTriggerPreferencesLongWindow</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesMinimumThreshold">AlertTriggerPreferencesMinimumThreshold</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesOperator">AlertTriggerPreferencesOperator</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesShortWindow">AlertTriggerPreferencesShortWindow</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesValue">AlertTriggerPreferencesValue</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.checkId">CheckId</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.enabled">Enabled</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.environment">Environment</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.event">Event</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.eventSource">EventSource</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.eventType">EventType</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.executionInterval">ExecutionInterval</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.groupBy">GroupBy</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.healthCheckId">HealthCheckId</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.incidentImpact">IncidentImpact</a></code> | <code>*[]*string</code> | *No description.* |
@@ -2669,16 +2903,19 @@ func ResetZones()
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.product">Product</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.projectId">ProjectId</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.protocol">Protocol</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.queryId">QueryId</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.queryTag">QueryTag</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.requestsPerSecond">RequestsPerSecond</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.selectors">Selectors</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.services">Services</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.slo">Slo</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.source">Source</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.status">Status</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.targetHostname">TargetHostname</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.targetIp">TargetIp</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.targetZoneName">TargetZoneName</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.tokenId">TokenId</a></code> | <code>*[]*string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.totalSpendDollars">TotalSpendDollars</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.trafficExclusions">TrafficExclusions</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.tunnelId">TunnelId</a></code> | <code>*[]*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.tunnelName">TunnelName</a></code> | <code>*[]*string</code> | *No description.* |
@@ -2773,10 +3010,60 @@ func AlertTriggerPreferencesInput() *[]*string
 
 ---
 
+##### `AlertTriggerPreferencesLongWindowInput`<sup>Optional</sup> <a name="AlertTriggerPreferencesLongWindowInput" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesLongWindowInput"></a>
+
+```go
+func AlertTriggerPreferencesLongWindowInput() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `AlertTriggerPreferencesMinimumThresholdInput`<sup>Optional</sup> <a name="AlertTriggerPreferencesMinimumThresholdInput" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesMinimumThresholdInput"></a>
+
+```go
+func AlertTriggerPreferencesMinimumThresholdInput() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `AlertTriggerPreferencesOperatorInput`<sup>Optional</sup> <a name="AlertTriggerPreferencesOperatorInput" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesOperatorInput"></a>
+
+```go
+func AlertTriggerPreferencesOperatorInput() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `AlertTriggerPreferencesShortWindowInput`<sup>Optional</sup> <a name="AlertTriggerPreferencesShortWindowInput" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesShortWindowInput"></a>
+
+```go
+func AlertTriggerPreferencesShortWindowInput() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
 ##### `AlertTriggerPreferencesValueInput`<sup>Optional</sup> <a name="AlertTriggerPreferencesValueInput" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesValueInput"></a>
 
 ```go
 func AlertTriggerPreferencesValueInput() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `CheckIdInput`<sup>Optional</sup> <a name="CheckIdInput" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.checkIdInput"></a>
+
+```go
+func CheckIdInput() *[]*string
 ```
 
 - *Type:* *[]*string
@@ -2827,6 +3114,16 @@ func EventSourceInput() *[]*string
 
 ```go
 func EventTypeInput() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `ExecutionIntervalInput`<sup>Optional</sup> <a name="ExecutionIntervalInput" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.executionIntervalInput"></a>
+
+```go
+func ExecutionIntervalInput() *[]*string
 ```
 
 - *Type:* *[]*string
@@ -2993,6 +3290,16 @@ func ProtocolInput() *[]*string
 
 ---
 
+##### `QueryIdInput`<sup>Optional</sup> <a name="QueryIdInput" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.queryIdInput"></a>
+
+```go
+func QueryIdInput() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
 ##### `QueryTagInput`<sup>Optional</sup> <a name="QueryTagInput" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.queryTagInput"></a>
 
 ```go
@@ -3043,6 +3350,16 @@ func SloInput() *[]*string
 
 ---
 
+##### `SourceInput`<sup>Optional</sup> <a name="SourceInput" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.sourceInput"></a>
+
+```go
+func SourceInput() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
 ##### `StatusInput`<sup>Optional</sup> <a name="StatusInput" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.statusInput"></a>
 
 ```go
@@ -3087,6 +3404,16 @@ func TargetZoneNameInput() *[]*string
 
 ```go
 func TokenIdInput() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `TotalSpendDollarsInput`<sup>Optional</sup> <a name="TotalSpendDollarsInput" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.totalSpendDollarsInput"></a>
+
+```go
+func TotalSpendDollarsInput() *[]*string
 ```
 
 - *Type:* *[]*string
@@ -3213,10 +3540,60 @@ func AlertTriggerPreferences() *[]*string
 
 ---
 
+##### `AlertTriggerPreferencesLongWindow`<sup>Required</sup> <a name="AlertTriggerPreferencesLongWindow" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesLongWindow"></a>
+
+```go
+func AlertTriggerPreferencesLongWindow() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `AlertTriggerPreferencesMinimumThreshold`<sup>Required</sup> <a name="AlertTriggerPreferencesMinimumThreshold" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesMinimumThreshold"></a>
+
+```go
+func AlertTriggerPreferencesMinimumThreshold() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `AlertTriggerPreferencesOperator`<sup>Required</sup> <a name="AlertTriggerPreferencesOperator" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesOperator"></a>
+
+```go
+func AlertTriggerPreferencesOperator() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `AlertTriggerPreferencesShortWindow`<sup>Required</sup> <a name="AlertTriggerPreferencesShortWindow" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesShortWindow"></a>
+
+```go
+func AlertTriggerPreferencesShortWindow() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
 ##### `AlertTriggerPreferencesValue`<sup>Required</sup> <a name="AlertTriggerPreferencesValue" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.alertTriggerPreferencesValue"></a>
 
 ```go
 func AlertTriggerPreferencesValue() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `CheckId`<sup>Required</sup> <a name="CheckId" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.checkId"></a>
+
+```go
+func CheckId() *[]*string
 ```
 
 - *Type:* *[]*string
@@ -3267,6 +3644,16 @@ func EventSource() *[]*string
 
 ```go
 func EventType() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `ExecutionInterval`<sup>Required</sup> <a name="ExecutionInterval" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.executionInterval"></a>
+
+```go
+func ExecutionInterval() *[]*string
 ```
 
 - *Type:* *[]*string
@@ -3433,6 +3820,16 @@ func Protocol() *[]*string
 
 ---
 
+##### `QueryId`<sup>Required</sup> <a name="QueryId" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.queryId"></a>
+
+```go
+func QueryId() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
 ##### `QueryTag`<sup>Required</sup> <a name="QueryTag" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.queryTag"></a>
 
 ```go
@@ -3483,6 +3880,16 @@ func Slo() *[]*string
 
 ---
 
+##### `Source`<sup>Required</sup> <a name="Source" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.source"></a>
+
+```go
+func Source() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
 ##### `Status`<sup>Required</sup> <a name="Status" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.status"></a>
 
 ```go
@@ -3527,6 +3934,16 @@ func TargetZoneName() *[]*string
 
 ```go
 func TokenId() *[]*string
+```
+
+- *Type:* *[]*string
+
+---
+
+##### `TotalSpendDollars`<sup>Required</sup> <a name="TotalSpendDollars" id="@cdktn/provider-cloudflare.notificationPolicy.NotificationPolicyFiltersOutputReference.property.totalSpendDollars"></a>
+
+```go
+func TotalSpendDollars() *[]*string
 ```
 
 - *Type:* *[]*string

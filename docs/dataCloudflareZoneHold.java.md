@@ -4,7 +4,7 @@
 
 ### DataCloudflareZoneHold <a name="DataCloudflareZoneHold" id="@cdktn/provider-cloudflare.dataCloudflareZoneHold.DataCloudflareZoneHold"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zone_hold cloudflare_zone_hold}.
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zone_hold cloudflare_zone_hold}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZoneHold.DataCloudflareZoneHold.Initializer"></a>
 
@@ -104,7 +104,7 @@ Must be unique amongst siblings in the same scope
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zone_hold#zone_id DataCloudflareZoneHold#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zone_hold#zone_id DataCloudflareZoneHold#zone_id}
 
 ---
 
@@ -456,7 +456,7 @@ The construct id used in the generated config for the DataCloudflareZoneHold to 
 
 The id of the existing DataCloudflareZoneHold that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zone_hold#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zone_hold#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -487,7 +487,7 @@ Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflar
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareZoneHold.DataCloudflareZoneHold.property.hold">hold</a></code> | <code>io.cdktn.cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareZoneHold.DataCloudflareZoneHold.property.holdAfter">holdAfter</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareZoneHold.DataCloudflareZoneHold.property.id">id</a></code> | <code>java.lang.String</code> | *No description.* |
-| <code><a href="#@cdktn/provider-cloudflare.dataCloudflareZoneHold.DataCloudflareZoneHold.property.includeSubdomains">includeSubdomains</a></code> | <code>java.lang.String</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.dataCloudflareZoneHold.DataCloudflareZoneHold.property.includeSubdomains">includeSubdomains</a></code> | <code>io.cdktn.cdktn.IResolvable</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareZoneHold.DataCloudflareZoneHold.property.zoneIdInput">zoneIdInput</a></code> | <code>java.lang.String</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareZoneHold.DataCloudflareZoneHold.property.zoneId">zoneId</a></code> | <code>java.lang.String</code> | *No description.* |
 
@@ -648,10 +648,10 @@ public java.lang.String getId();
 ##### `includeSubdomains`<sup>Required</sup> <a name="includeSubdomains" id="@cdktn/provider-cloudflare.dataCloudflareZoneHold.DataCloudflareZoneHold.property.includeSubdomains"></a>
 
 ```java
-public java.lang.String getIncludeSubdomains();
+public IResolvable getIncludeSubdomains();
 ```
 
-- *Type:* java.lang.String
+- *Type:* io.cdktn.cdktn.IResolvable
 
 ---
 
@@ -809,7 +809,7 @@ public java.lang.String getZoneId();
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zone_hold#zone_id DataCloudflareZoneHold#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zone_hold#zone_id DataCloudflareZoneHold#zone_id}
 
 ---
 

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/ai_security_custom_topics
+// https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ai_security_custom_topics
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,7 +15,7 @@ export interface DataCloudflareAiSecurityCustomTopicsConfig extends cdktn.Terraf
   /**
   * Defines the zone.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/ai_security_custom_topics#zone_id DataCloudflareAiSecurityCustomTopics#zone_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ai_security_custom_topics#zone_id DataCloudflareAiSecurityCustomTopics#zone_id}
   */
   readonly zoneId: string;
 }
@@ -101,7 +101,7 @@ export class DataCloudflareAiSecurityCustomTopicsTopicsList extends cdktn.Comple
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/ai_security_custom_topics cloudflare_ai_security_custom_topics}
+* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ai_security_custom_topics cloudflare_ai_security_custom_topics}
 */
 export class DataCloudflareAiSecurityCustomTopics extends cdktn.TerraformDataSource {
 
@@ -117,7 +117,7 @@ export class DataCloudflareAiSecurityCustomTopics extends cdktn.TerraformDataSou
   * Generates CDKTN code for importing a DataCloudflareAiSecurityCustomTopics resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataCloudflareAiSecurityCustomTopics to import
-  * @param importFromId The id of the existing DataCloudflareAiSecurityCustomTopics that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/ai_security_custom_topics#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataCloudflareAiSecurityCustomTopics that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ai_security_custom_topics#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataCloudflareAiSecurityCustomTopics to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -129,7 +129,7 @@ export class DataCloudflareAiSecurityCustomTopics extends cdktn.TerraformDataSou
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/ai_security_custom_topics cloudflare_ai_security_custom_topics} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ai_security_custom_topics cloudflare_ai_security_custom_topics} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -140,7 +140,7 @@ export class DataCloudflareAiSecurityCustomTopics extends cdktn.TerraformDataSou
       terraformResourceType: 'cloudflare_ai_security_custom_topics',
       terraformGeneratorMetadata: {
         providerName: 'cloudflare',
-        providerVersion: '5.29.0',
+        providerVersion: '5.30.0',
         providerVersionConstraint: '~> 5.0'
       },
       provider: config.provider,

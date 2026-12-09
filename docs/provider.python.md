@@ -4,7 +4,7 @@
 
 ### CloudflareProvider <a name="CloudflareProvider" id="@cdktn/provider-cloudflare.provider.CloudflareProvider"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs cloudflare}.
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs cloudflare}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.Initializer"></a>
 
@@ -20,6 +20,10 @@ provider.CloudflareProvider(
   api_user_service_key: str = None,
   base_url: str = None,
   email: str = None,
+  max_backoff: typing.Union[int, float] = None,
+  min_backoff: typing.Union[int, float] = None,
+  retries: typing.Union[int, float] = None,
+  rps: typing.Union[int, float] = None,
   user_agent_operator_suffix: str = None
 )
 ```
@@ -34,6 +38,10 @@ provider.CloudflareProvider(
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.Initializer.parameter.apiUserServiceKey">api_user_service_key</a></code> | <code>str</code> | A special Cloudflare API key good for a restricted set of endpoints. |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.Initializer.parameter.baseUrl">base_url</a></code> | <code>str</code> | Value to override the default HTTP client base URL. Alternatively, can be configured using the `base_url` environment variable. |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.Initializer.parameter.email">email</a></code> | <code>str</code> | A registered Cloudflare email address. |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.Initializer.parameter.maxBackoff">max_backoff</a></code> | <code>typing.Union[int, float]</code> | Maximum retry delay in whole seconds. |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.Initializer.parameter.minBackoff">min_backoff</a></code> | <code>typing.Union[int, float]</code> | Initial retry delay in whole seconds. |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.Initializer.parameter.retries">retries</a></code> | <code>typing.Union[int, float]</code> | Maximum retries after the initial attempt (0 through 35) for connection errors and 408, 409, 429 and 5xx responses. |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.Initializer.parameter.rps">rps</a></code> | <code>typing.Union[int, float]</code> | Requests per second, shared by every resource, data source and retry in this provider instance, with a burst of one. |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.Initializer.parameter.userAgentOperatorSuffix">user_agent_operator_suffix</a></code> | <code>str</code> | A value to append to the HTTP User Agent for all API calls. |
 
 ---
@@ -62,7 +70,7 @@ Must be unique amongst siblings in the same scope
 
 Alias name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#alias CloudflareProvider#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#alias CloudflareProvider#alias}
 
 ---
 
@@ -74,7 +82,7 @@ The API key for operations.
 
 Alternatively, can be configured using the `CLOUDFLARE_API_KEY` environment variable. API keys are [now considered legacy by Cloudflare](https://developers.cloudflare.com/fundamentals/api/get-started/keys/#limitations), API tokens should be used instead. Must provide only one of `api_key`, `api_token`, `api_user_service_key`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#api_key CloudflareProvider#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#api_key CloudflareProvider#api_key}
 
 ---
 
@@ -86,7 +94,7 @@ The API Token for operations.
 
 Alternatively, can be configured using the `CLOUDFLARE_API_TOKEN` environment variable. Must provide only one of `api_key`, `api_token`, `api_user_service_key`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#api_token CloudflareProvider#api_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#api_token CloudflareProvider#api_token}
 
 ---
 
@@ -98,7 +106,7 @@ A special Cloudflare API key good for a restricted set of endpoints.
 
 Alternatively, can be configured using the `CLOUDFLARE_API_USER_SERVICE_KEY` environment variable. Must provide only one of `api_key`, `api_token`, `api_user_service_key`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#api_user_service_key CloudflareProvider#api_user_service_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#api_user_service_key CloudflareProvider#api_user_service_key}
 
 ---
 
@@ -108,7 +116,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Value to override the default HTTP client base URL. Alternatively, can be configured using the `base_url` environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#base_url CloudflareProvider#base_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#base_url CloudflareProvider#base_url}
 
 ---
 
@@ -120,7 +128,55 @@ A registered Cloudflare email address.
 
 Alternatively, can be configured using the `CLOUDFLARE_EMAIL` environment variable. Required when using `api_key`. Conflicts with `api_token`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#email CloudflareProvider#email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#email CloudflareProvider#email}
+
+---
+
+##### `max_backoff`<sup>Optional</sup> <a name="max_backoff" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.Initializer.parameter.maxBackoff"></a>
+
+- *Type:* typing.Union[int, float]
+
+Maximum retry delay in whole seconds.
+
+Defaults to 30. Must be at least min_backoff. A `Retry-After` or `Retry-After-Ms` header from the API takes precedence and is not capped. Alternatively, can be configured using the `CLOUDFLARE_V5_MAX_BACKOFF` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#max_backoff CloudflareProvider#max_backoff}
+
+---
+
+##### `min_backoff`<sup>Optional</sup> <a name="min_backoff" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.Initializer.parameter.minBackoff"></a>
+
+- *Type:* typing.Union[int, float]
+
+Initial retry delay in whole seconds.
+
+Defaults to 1. The delay doubles on each retry up to max_backoff, less up to a quarter of it as jitter. A `Retry-After` or `Retry-After-Ms` header from the API takes precedence. Set both min_backoff and max_backoff to 0 for immediate retries. Alternatively, can be configured using the `CLOUDFLARE_V5_MIN_BACKOFF` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#min_backoff CloudflareProvider#min_backoff}
+
+---
+
+##### `retries`<sup>Optional</sup> <a name="retries" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.Initializer.parameter.retries"></a>
+
+- *Type:* typing.Union[int, float]
+
+Maximum retries after the initial attempt (0 through 35) for connection errors and 408, 409, 429 and 5xx responses.
+
+Defaults to 4. Set to 0 to turn retries off. The upper bound prevents duration overflow in the current SDK's connection-error backoff. Alternatively, can be configured using the `CLOUDFLARE_V5_RETRIES` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#retries CloudflareProvider#retries}
+
+---
+
+##### `rps`<sup>Optional</sup> <a name="rps" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.Initializer.parameter.rps"></a>
+
+- *Type:* typing.Union[int, float]
+
+Requests per second, shared by every resource, data source and retry in this provider instance, with a burst of one.
+
+Defaults to 4, which matches the API limit of 1200 requests per 5 minutes per user. Set to 0 to turn pacing off. Alternatively, can be configured using the `CLOUDFLARE_V5_RPS` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#rps CloudflareProvider#rps}
 
 ---
 
@@ -132,7 +188,7 @@ A value to append to the HTTP User Agent for all API calls.
 
 This value is not something most users need to modify however, if you are using a non-standard provider or operator configuration, this is recommended to assist in uniquely identifying your traffic. **Setting this value will remove the Terraform version from the HTTP User Agent string and may have unintended consequences**. Alternatively, can be configured using the `CLOUDFLARE_USER_AGENT_OPERATOR_SUFFIX` environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#user_agent_operator_suffix CloudflareProvider#user_agent_operator_suffix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#user_agent_operator_suffix CloudflareProvider#user_agent_operator_suffix}
 
 ---
 
@@ -154,6 +210,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.resetApiUserServiceKey">reset_api_user_service_key</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.resetBaseUrl">reset_base_url</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.resetEmail">reset_email</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.resetMaxBackoff">reset_max_backoff</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.resetMinBackoff">reset_min_backoff</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.resetRetries">reset_retries</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.resetRps">reset_rps</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.resetUserAgentOperatorSuffix">reset_user_agent_operator_suffix</a></code> | *No description.* |
 
 ---
@@ -292,6 +352,30 @@ def reset_base_url() -> None
 def reset_email() -> None
 ```
 
+##### `reset_max_backoff` <a name="reset_max_backoff" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.resetMaxBackoff"></a>
+
+```python
+def reset_max_backoff() -> None
+```
+
+##### `reset_min_backoff` <a name="reset_min_backoff" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.resetMinBackoff"></a>
+
+```python
+def reset_min_backoff() -> None
+```
+
+##### `reset_retries` <a name="reset_retries" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.resetRetries"></a>
+
+```python
+def reset_retries() -> None
+```
+
+##### `reset_rps` <a name="reset_rps" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.resetRps"></a>
+
+```python
+def reset_rps() -> None
+```
+
 ##### `reset_user_agent_operator_suffix` <a name="reset_user_agent_operator_suffix" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.resetUserAgentOperatorSuffix"></a>
 
 ```python
@@ -412,7 +496,7 @@ The construct id used in the generated config for the CloudflareProvider to impo
 
 The id of the existing CloudflareProvider that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -443,12 +527,20 @@ Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflar
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.apiUserServiceKeyInput">api_user_service_key_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.baseUrlInput">base_url_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.emailInput">email_input</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.maxBackoffInput">max_backoff_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.minBackoffInput">min_backoff_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.retriesInput">retries_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.rpsInput">rps_input</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.userAgentOperatorSuffixInput">user_agent_operator_suffix_input</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.apiKey">api_key</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.apiToken">api_token</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.apiUserServiceKey">api_user_service_key</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.baseUrl">base_url</a></code> | <code>str</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.email">email</a></code> | <code>str</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.maxBackoff">max_backoff</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.minBackoff">min_backoff</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.retries">retries</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.rps">rps</a></code> | <code>typing.Union[int, float]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProvider.property.userAgentOperatorSuffix">user_agent_operator_suffix</a></code> | <code>str</code> | *No description.* |
 
 ---
@@ -605,6 +697,46 @@ email_input: str
 
 ---
 
+##### `max_backoff_input`<sup>Optional</sup> <a name="max_backoff_input" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.property.maxBackoffInput"></a>
+
+```python
+max_backoff_input: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `min_backoff_input`<sup>Optional</sup> <a name="min_backoff_input" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.property.minBackoffInput"></a>
+
+```python
+min_backoff_input: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `retries_input`<sup>Optional</sup> <a name="retries_input" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.property.retriesInput"></a>
+
+```python
+retries_input: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `rps_input`<sup>Optional</sup> <a name="rps_input" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.property.rpsInput"></a>
+
+```python
+rps_input: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
 ##### `user_agent_operator_suffix_input`<sup>Optional</sup> <a name="user_agent_operator_suffix_input" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.property.userAgentOperatorSuffixInput"></a>
 
 ```python
@@ -665,6 +797,46 @@ email: str
 
 ---
 
+##### `max_backoff`<sup>Optional</sup> <a name="max_backoff" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.property.maxBackoff"></a>
+
+```python
+max_backoff: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `min_backoff`<sup>Optional</sup> <a name="min_backoff" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.property.minBackoff"></a>
+
+```python
+min_backoff: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `retries`<sup>Optional</sup> <a name="retries" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.property.retries"></a>
+
+```python
+retries: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
+##### `rps`<sup>Optional</sup> <a name="rps" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.property.rps"></a>
+
+```python
+rps: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+---
+
 ##### `user_agent_operator_suffix`<sup>Optional</sup> <a name="user_agent_operator_suffix" id="@cdktn/provider-cloudflare.provider.CloudflareProvider.property.userAgentOperatorSuffix"></a>
 
 ```python
@@ -709,6 +881,10 @@ provider.CloudflareProviderConfig(
   api_user_service_key: str = None,
   base_url: str = None,
   email: str = None,
+  max_backoff: typing.Union[int, float] = None,
+  min_backoff: typing.Union[int, float] = None,
+  retries: typing.Union[int, float] = None,
+  rps: typing.Union[int, float] = None,
   user_agent_operator_suffix: str = None
 )
 ```
@@ -723,6 +899,10 @@ provider.CloudflareProviderConfig(
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProviderConfig.property.apiUserServiceKey">api_user_service_key</a></code> | <code>str</code> | A special Cloudflare API key good for a restricted set of endpoints. |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProviderConfig.property.baseUrl">base_url</a></code> | <code>str</code> | Value to override the default HTTP client base URL. Alternatively, can be configured using the `base_url` environment variable. |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProviderConfig.property.email">email</a></code> | <code>str</code> | A registered Cloudflare email address. |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProviderConfig.property.maxBackoff">max_backoff</a></code> | <code>typing.Union[int, float]</code> | Maximum retry delay in whole seconds. |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProviderConfig.property.minBackoff">min_backoff</a></code> | <code>typing.Union[int, float]</code> | Initial retry delay in whole seconds. |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProviderConfig.property.retries">retries</a></code> | <code>typing.Union[int, float]</code> | Maximum retries after the initial attempt (0 through 35) for connection errors and 408, 409, 429 and 5xx responses. |
+| <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProviderConfig.property.rps">rps</a></code> | <code>typing.Union[int, float]</code> | Requests per second, shared by every resource, data source and retry in this provider instance, with a burst of one. |
 | <code><a href="#@cdktn/provider-cloudflare.provider.CloudflareProviderConfig.property.userAgentOperatorSuffix">user_agent_operator_suffix</a></code> | <code>str</code> | A value to append to the HTTP User Agent for all API calls. |
 
 ---
@@ -737,7 +917,7 @@ alias: str
 
 Alias name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#alias CloudflareProvider#alias}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#alias CloudflareProvider#alias}
 
 ---
 
@@ -753,7 +933,7 @@ The API key for operations.
 
 Alternatively, can be configured using the `CLOUDFLARE_API_KEY` environment variable. API keys are [now considered legacy by Cloudflare](https://developers.cloudflare.com/fundamentals/api/get-started/keys/#limitations), API tokens should be used instead. Must provide only one of `api_key`, `api_token`, `api_user_service_key`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#api_key CloudflareProvider#api_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#api_key CloudflareProvider#api_key}
 
 ---
 
@@ -769,7 +949,7 @@ The API Token for operations.
 
 Alternatively, can be configured using the `CLOUDFLARE_API_TOKEN` environment variable. Must provide only one of `api_key`, `api_token`, `api_user_service_key`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#api_token CloudflareProvider#api_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#api_token CloudflareProvider#api_token}
 
 ---
 
@@ -785,7 +965,7 @@ A special Cloudflare API key good for a restricted set of endpoints.
 
 Alternatively, can be configured using the `CLOUDFLARE_API_USER_SERVICE_KEY` environment variable. Must provide only one of `api_key`, `api_token`, `api_user_service_key`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#api_user_service_key CloudflareProvider#api_user_service_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#api_user_service_key CloudflareProvider#api_user_service_key}
 
 ---
 
@@ -799,7 +979,7 @@ base_url: str
 
 Value to override the default HTTP client base URL. Alternatively, can be configured using the `base_url` environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#base_url CloudflareProvider#base_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#base_url CloudflareProvider#base_url}
 
 ---
 
@@ -815,7 +995,71 @@ A registered Cloudflare email address.
 
 Alternatively, can be configured using the `CLOUDFLARE_EMAIL` environment variable. Required when using `api_key`. Conflicts with `api_token`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#email CloudflareProvider#email}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#email CloudflareProvider#email}
+
+---
+
+##### `max_backoff`<sup>Optional</sup> <a name="max_backoff" id="@cdktn/provider-cloudflare.provider.CloudflareProviderConfig.property.maxBackoff"></a>
+
+```python
+max_backoff: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+Maximum retry delay in whole seconds.
+
+Defaults to 30. Must be at least min_backoff. A `Retry-After` or `Retry-After-Ms` header from the API takes precedence and is not capped. Alternatively, can be configured using the `CLOUDFLARE_V5_MAX_BACKOFF` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#max_backoff CloudflareProvider#max_backoff}
+
+---
+
+##### `min_backoff`<sup>Optional</sup> <a name="min_backoff" id="@cdktn/provider-cloudflare.provider.CloudflareProviderConfig.property.minBackoff"></a>
+
+```python
+min_backoff: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+Initial retry delay in whole seconds.
+
+Defaults to 1. The delay doubles on each retry up to max_backoff, less up to a quarter of it as jitter. A `Retry-After` or `Retry-After-Ms` header from the API takes precedence. Set both min_backoff and max_backoff to 0 for immediate retries. Alternatively, can be configured using the `CLOUDFLARE_V5_MIN_BACKOFF` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#min_backoff CloudflareProvider#min_backoff}
+
+---
+
+##### `retries`<sup>Optional</sup> <a name="retries" id="@cdktn/provider-cloudflare.provider.CloudflareProviderConfig.property.retries"></a>
+
+```python
+retries: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+Maximum retries after the initial attempt (0 through 35) for connection errors and 408, 409, 429 and 5xx responses.
+
+Defaults to 4. Set to 0 to turn retries off. The upper bound prevents duration overflow in the current SDK's connection-error backoff. Alternatively, can be configured using the `CLOUDFLARE_V5_RETRIES` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#retries CloudflareProvider#retries}
+
+---
+
+##### `rps`<sup>Optional</sup> <a name="rps" id="@cdktn/provider-cloudflare.provider.CloudflareProviderConfig.property.rps"></a>
+
+```python
+rps: typing.Union[int, float]
+```
+
+- *Type:* typing.Union[int, float]
+
+Requests per second, shared by every resource, data source and retry in this provider instance, with a burst of one.
+
+Defaults to 4, which matches the API limit of 1200 requests per 5 minutes per user. Set to 0 to turn pacing off. Alternatively, can be configured using the `CLOUDFLARE_V5_RPS` environment variable. Explicit configuration takes precedence. Legacy v4 request-policy environment variables are ignored.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#rps CloudflareProvider#rps}
 
 ---
 
@@ -831,7 +1075,7 @@ A value to append to the HTTP User Agent for all API calls.
 
 This value is not something most users need to modify however, if you are using a non-standard provider or operator configuration, this is recommended to assist in uniquely identifying your traffic. **Setting this value will remove the Terraform version from the HTTP User Agent string and may have unintended consequences**. Alternatively, can be configured using the `CLOUDFLARE_USER_AGENT_OPERATOR_SUFFIX` environment variable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs#user_agent_operator_suffix CloudflareProvider#user_agent_operator_suffix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs#user_agent_operator_suffix CloudflareProvider#user_agent_operator_suffix}
 
 ---
 

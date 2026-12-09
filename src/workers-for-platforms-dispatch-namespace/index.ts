@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/workers_for_platforms_dispatch_namespace
+// https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/workers_for_platforms_dispatch_namespace
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,19 +15,25 @@ export interface WorkersForPlatformsDispatchNamespaceConfig extends cdktn.Terraf
   /**
   * Identifier.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/workers_for_platforms_dispatch_namespace#account_id WorkersForPlatformsDispatchNamespace#account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/workers_for_platforms_dispatch_namespace#account_id WorkersForPlatformsDispatchNamespace#account_id}
   */
   readonly accountId: string;
   /**
   * The name of the dispatch namespace.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/workers_for_platforms_dispatch_namespace#name WorkersForPlatformsDispatchNamespace#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/workers_for_platforms_dispatch_namespace#name WorkersForPlatformsDispatchNamespace#name}
   */
   readonly name?: string;
+  /**
+  * Whether the Workers in the namespace are executed in a "trusted" manner. When a Worker is trusted, it has access to the shared caches for the zone in the Cache API, and has access to the `request.cf` object on incoming Requests. When a Worker is untrusted, caches are not shared across the zone, and `request.cf` is undefined. By default, Workers in a namespace are "untrusted".
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/workers_for_platforms_dispatch_namespace#trusted_workers WorkersForPlatformsDispatchNamespace#trusted_workers}
+  */
+  readonly trustedWorkers?: boolean | cdktn.IResolvable;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/workers_for_platforms_dispatch_namespace cloudflare_workers_for_platforms_dispatch_namespace}
+* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/workers_for_platforms_dispatch_namespace cloudflare_workers_for_platforms_dispatch_namespace}
 */
 export class WorkersForPlatformsDispatchNamespace extends cdktn.TerraformResource {
 
@@ -43,7 +49,7 @@ export class WorkersForPlatformsDispatchNamespace extends cdktn.TerraformResourc
   * Generates CDKTN code for importing a WorkersForPlatformsDispatchNamespace resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the WorkersForPlatformsDispatchNamespace to import
-  * @param importFromId The id of the existing WorkersForPlatformsDispatchNamespace that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/workers_for_platforms_dispatch_namespace#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing WorkersForPlatformsDispatchNamespace that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/workers_for_platforms_dispatch_namespace#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the WorkersForPlatformsDispatchNamespace to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -55,7 +61,7 @@ export class WorkersForPlatformsDispatchNamespace extends cdktn.TerraformResourc
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/workers_for_platforms_dispatch_namespace cloudflare_workers_for_platforms_dispatch_namespace} Resource
+  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/workers_for_platforms_dispatch_namespace cloudflare_workers_for_platforms_dispatch_namespace} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -66,7 +72,7 @@ export class WorkersForPlatformsDispatchNamespace extends cdktn.TerraformResourc
       terraformResourceType: 'cloudflare_workers_for_platforms_dispatch_namespace',
       terraformGeneratorMetadata: {
         providerName: 'cloudflare',
-        providerVersion: '5.29.0',
+        providerVersion: '5.30.0',
         providerVersionConstraint: '~> 5.0'
       },
       provider: config.provider,
@@ -79,6 +85,7 @@ export class WorkersForPlatformsDispatchNamespace extends cdktn.TerraformResourc
     });
     this._accountId = config.accountId;
     this._name = config.name;
+    this._trustedWorkers = config.trustedWorkers;
   }
 
   // ==========
@@ -154,9 +161,20 @@ export class WorkersForPlatformsDispatchNamespace extends cdktn.TerraformResourc
     return this.getNumberAttribute('script_count');
   }
 
-  // trusted_workers - computed: true, optional: false, required: false
+  // trusted_workers - computed: true, optional: true, required: false
+  private _trustedWorkers?: boolean | cdktn.IResolvable; 
   public get trustedWorkers() {
     return this.getBooleanAttribute('trusted_workers');
+  }
+  public set trustedWorkers(value: boolean | cdktn.IResolvable) {
+    this._trustedWorkers = value;
+  }
+  public resetTrustedWorkers() {
+    this._trustedWorkers = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get trustedWorkersInput() {
+    return this._trustedWorkers;
   }
 
   // =========
@@ -167,6 +185,7 @@ export class WorkersForPlatformsDispatchNamespace extends cdktn.TerraformResourc
     return {
       account_id: cdktn.stringToTerraform(this._accountId),
       name: cdktn.stringToTerraform(this._name),
+      trusted_workers: cdktn.booleanToTerraform(this._trustedWorkers),
     };
   }
 
@@ -183,6 +202,12 @@ export class WorkersForPlatformsDispatchNamespace extends cdktn.TerraformResourc
         isBlock: false,
         type: "simple",
         storageClassType: "string",
+      },
+      trusted_workers: {
+        value: cdktn.booleanToHclTerraform(this._trustedWorkers),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "boolean",
       },
     };
 

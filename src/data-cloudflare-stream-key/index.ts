@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/stream_key
+// https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/stream_key
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,13 +15,19 @@ export interface DataCloudflareStreamKeyConfig extends cdktn.TerraformMetaArgume
   /**
   * Identifier.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/stream_key#account_id DataCloudflareStreamKey#account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/stream_key#account_id DataCloudflareStreamKey#account_id}
   */
   readonly accountId?: string;
+  /**
+  * The unique identifier for the signing key. Set it to select a key of the account. When it is not set, the account's only key is used. It is required when the account has several keys, since none is preferred.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/stream_key#key_id DataCloudflareStreamKey#key_id}
+  */
+  readonly keyId?: string;
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/stream_key cloudflare_stream_key}
+* Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/stream_key cloudflare_stream_key}
 */
 export class DataCloudflareStreamKey extends cdktn.TerraformDataSource {
 
@@ -37,7 +43,7 @@ export class DataCloudflareStreamKey extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataCloudflareStreamKey resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataCloudflareStreamKey to import
-  * @param importFromId The id of the existing DataCloudflareStreamKey that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/stream_key#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataCloudflareStreamKey that should be imported. Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/stream_key#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataCloudflareStreamKey to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -49,7 +55,7 @@ export class DataCloudflareStreamKey extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/stream_key cloudflare_stream_key} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/stream_key cloudflare_stream_key} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -60,7 +66,7 @@ export class DataCloudflareStreamKey extends cdktn.TerraformDataSource {
       terraformResourceType: 'cloudflare_stream_key',
       terraformGeneratorMetadata: {
         providerName: 'cloudflare',
-        providerVersion: '5.29.0',
+        providerVersion: '5.30.0',
         providerVersionConstraint: '~> 5.0'
       },
       provider: config.provider,
@@ -72,6 +78,7 @@ export class DataCloudflareStreamKey extends cdktn.TerraformDataSource {
       forEach: config.forEach
     });
     this._accountId = config.accountId;
+    this._keyId = config.keyId;
   }
 
   // ==========
@@ -104,9 +111,20 @@ export class DataCloudflareStreamKey extends cdktn.TerraformDataSource {
     return this.getStringAttribute('id');
   }
 
-  // key_id - computed: true, optional: false, required: false
+  // key_id - computed: true, optional: true, required: false
+  private _keyId?: string; 
   public get keyId() {
     return this.getStringAttribute('key_id');
+  }
+  public set keyId(value: string) {
+    this._keyId = value;
+  }
+  public resetKeyId() {
+    this._keyId = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get keyIdInput() {
+    return this._keyId;
   }
 
   // =========
@@ -116,6 +134,7 @@ export class DataCloudflareStreamKey extends cdktn.TerraformDataSource {
   protected synthesizeAttributes(): { [name: string]: any } {
     return {
       account_id: cdktn.stringToTerraform(this._accountId),
+      key_id: cdktn.stringToTerraform(this._keyId),
     };
   }
 
@@ -123,6 +142,12 @@ export class DataCloudflareStreamKey extends cdktn.TerraformDataSource {
     const attrs = {
       account_id: {
         value: cdktn.stringToHclTerraform(this._accountId),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "string",
+      },
+      key_id: {
+        value: cdktn.stringToHclTerraform(this._keyId),
         isBlock: false,
         type: "simple",
         storageClassType: "string",
