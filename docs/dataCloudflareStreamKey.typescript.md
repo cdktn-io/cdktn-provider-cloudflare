@@ -4,7 +4,7 @@
 
 ### DataCloudflareStreamKey <a name="DataCloudflareStreamKey" id="@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/stream_key cloudflare_stream_key}.
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/stream_key cloudflare_stream_key}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.Initializer"></a>
 
@@ -69,6 +69,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.resetAccountId">resetAccountId</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.resetKeyId">resetKeyId</a></code> | *No description.* |
 
 ---
 
@@ -291,6 +292,12 @@ public interpolationForAttribute(terraformAttribute: string): IResolvable
 public resetAccountId(): void
 ```
 
+##### `resetKeyId` <a name="resetKeyId" id="@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.resetKeyId"></a>
+
+```typescript
+public resetKeyId(): void
+```
+
 #### Static Functions <a name="Static Functions" id="Static Functions"></a>
 
 | **Name** | **Description** |
@@ -394,7 +401,7 @@ The construct id used in the generated config for the DataCloudflareStreamKey to
 
 The id of the existing DataCloudflareStreamKey that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/stream_key#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/stream_key#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -424,9 +431,10 @@ Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflar
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.property.created">created</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.property.id">id</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.property.keyId">keyId</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.property.accountIdInput">accountIdInput</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.property.keyIdInput">keyIdInput</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.property.accountId">accountId</a></code> | <code>string</code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.property.keyId">keyId</a></code> | <code>string</code> | *No description.* |
 
 ---
 
@@ -572,16 +580,6 @@ public readonly id: string;
 
 ---
 
-##### `keyId`<sup>Required</sup> <a name="keyId" id="@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.property.keyId"></a>
-
-```typescript
-public readonly keyId: string;
-```
-
-- *Type:* string
-
----
-
 ##### `accountIdInput`<sup>Optional</sup> <a name="accountIdInput" id="@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.property.accountIdInput"></a>
 
 ```typescript
@@ -592,10 +590,30 @@ public readonly accountIdInput: string;
 
 ---
 
+##### `keyIdInput`<sup>Optional</sup> <a name="keyIdInput" id="@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.property.keyIdInput"></a>
+
+```typescript
+public readonly keyIdInput: string;
+```
+
+- *Type:* string
+
+---
+
 ##### `accountId`<sup>Required</sup> <a name="accountId" id="@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.property.accountId"></a>
 
 ```typescript
 public readonly accountId: string;
+```
+
+- *Type:* string
+
+---
+
+##### `keyId`<sup>Required</sup> <a name="keyId" id="@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKey.property.keyId"></a>
+
+```typescript
+public readonly keyId: string;
 ```
 
 - *Type:* string
@@ -644,6 +662,7 @@ const dataCloudflareStreamKeyConfig: dataCloudflareStreamKey.DataCloudflareStrea
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKeyConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKeyConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKeyConfig.property.accountId">accountId</a></code> | <code>string</code> | Identifier. |
+| <code><a href="#@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKeyConfig.property.keyId">keyId</a></code> | <code>string</code> | The unique identifier for the signing key. |
 
 ---
 
@@ -727,7 +746,23 @@ public readonly accountId: string;
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/stream_key#account_id DataCloudflareStreamKey#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/stream_key#account_id DataCloudflareStreamKey#account_id}
+
+---
+
+##### `keyId`<sup>Optional</sup> <a name="keyId" id="@cdktn/provider-cloudflare.dataCloudflareStreamKey.DataCloudflareStreamKeyConfig.property.keyId"></a>
+
+```typescript
+public readonly keyId: string;
+```
+
+- *Type:* string
+
+The unique identifier for the signing key.
+
+Set it to select a key of the account. When it is not set, the account's only key is used. It is required when the account has several keys, since none is preferred.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/stream_key#key_id DataCloudflareStreamKey#key_id}
 
 ---
 

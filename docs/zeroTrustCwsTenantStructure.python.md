@@ -4,7 +4,7 @@
 
 ### ZeroTrustCwsTenantStructure <a name="ZeroTrustCwsTenantStructure" id="@cdktn/provider-cloudflare.zeroTrustCwsTenantStructure.ZeroTrustCwsTenantStructure"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_tenant_structure cloudflare_zero_trust_cws_tenant_structure}.
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_tenant_structure cloudflare_zero_trust_cws_tenant_structure}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustCwsTenantStructure.ZeroTrustCwsTenantStructure.Initializer"></a>
 
@@ -112,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 Cloudflare account ID (32-character hexadecimal string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_tenant_structure#account_id ZeroTrustCwsTenantStructure#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_tenant_structure#account_id ZeroTrustCwsTenantStructure#account_id}
 
 ---
 
@@ -122,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Platform this structure models. Immutable after creation. Available values: "aws", "cloudflare".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_tenant_structure#application ZeroTrustCwsTenantStructure#application}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_tenant_structure#application ZeroTrustCwsTenantStructure#application}
 
 ---
 
@@ -132,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Human-readable name; unique per account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_tenant_structure#name ZeroTrustCwsTenantStructure#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_tenant_structure#name ZeroTrustCwsTenantStructure#name}
 
 ---
 
@@ -142,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Optional unique Rego mount path in the form tenant.<application>.<name>; application must match. Omit to leave unmounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_tenant_structure#import_path ZeroTrustCwsTenantStructure#import_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_tenant_structure#import_path ZeroTrustCwsTenantStructure#import_path}
 
 ---
 
@@ -646,7 +646,7 @@ The construct id used in the generated config for the ZeroTrustCwsTenantStructur
 
 The id of the existing ZeroTrustCwsTenantStructure that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_tenant_structure#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_tenant_structure#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1082,7 +1082,7 @@ account_id: str
 
 Cloudflare account ID (32-character hexadecimal string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_tenant_structure#account_id ZeroTrustCwsTenantStructure#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_tenant_structure#account_id ZeroTrustCwsTenantStructure#account_id}
 
 ---
 
@@ -1096,7 +1096,7 @@ application: str
 
 Platform this structure models. Immutable after creation. Available values: "aws", "cloudflare".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_tenant_structure#application ZeroTrustCwsTenantStructure#application}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_tenant_structure#application ZeroTrustCwsTenantStructure#application}
 
 ---
 
@@ -1110,7 +1110,7 @@ name: str
 
 Human-readable name; unique per account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_tenant_structure#name ZeroTrustCwsTenantStructure#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_tenant_structure#name ZeroTrustCwsTenantStructure#name}
 
 ---
 
@@ -1124,7 +1124,7 @@ import_path: str
 
 Optional unique Rego mount path in the form tenant.<application>.<name>; application must match. Omit to leave unmounted.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_tenant_structure#import_path ZeroTrustCwsTenantStructure#import_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_tenant_structure#import_path ZeroTrustCwsTenantStructure#import_path}
 
 ---
 

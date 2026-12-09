@@ -4,7 +4,7 @@
 
 ### GoogleTagGateway <a name="GoogleTagGateway" id="@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGateway"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway cloudflare_google_tag_gateway}.
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway cloudflare_google_tag_gateway}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGateway.Initializer"></a>
 
@@ -74,6 +74,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGateway.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGateway.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
 | <code><a href="#@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGateway.moveToId">MoveToId</a></code> | Moves this resource to the resource corresponding to "id". |
+| <code><a href="#@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGateway.resetHideOriginalIp">ResetHideOriginalIp</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGateway.resetSetUpTag">ResetSetUpTag</a></code> | *No description.* |
 
 ---
@@ -387,6 +388,12 @@ Full id of resource to move to, e.g. "aws_s3_bucket.example".
 
 ---
 
+##### `ResetHideOriginalIp` <a name="ResetHideOriginalIp" id="@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGateway.resetHideOriginalIp"></a>
+
+```csharp
+private void ResetHideOriginalIp()
+```
+
 ##### `ResetSetUpTag` <a name="ResetSetUpTag" id="@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGateway.resetSetUpTag"></a>
 
 ```csharp
@@ -496,7 +503,7 @@ The construct id used in the generated config for the GoogleTagGateway to import
 
 The id of the existing GoogleTagGateway that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -851,9 +858,9 @@ new GoogleTagGatewayConfig {
     (FileProvisioner|LocalExecProvisioner|RemoteExecProvisioner)[] Provisioners = null,
     bool|IResolvable Enabled,
     string Endpoint,
-    bool|IResolvable HideOriginalIp,
     string MeasurementId,
     string ZoneId,
+    bool|IResolvable HideOriginalIp = null,
     bool|IResolvable SetUpTag = null
 };
 ```
@@ -871,9 +878,9 @@ new GoogleTagGatewayConfig {
 | <code><a href="#@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGatewayConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGatewayConfig.property.enabled">Enabled</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Enables or disables Google Tag Gateway for this zone. |
 | <code><a href="#@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGatewayConfig.property.endpoint">Endpoint</a></code> | <code>string</code> | Specifies the endpoint path for proxying Google Tag Manager requests. |
-| <code><a href="#@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGatewayConfig.property.hideOriginalIp">HideOriginalIp</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Hides the original client IP address from Google when enabled. |
 | <code><a href="#@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGatewayConfig.property.measurementId">MeasurementId</a></code> | <code>string</code> | Specify the Google Tag Manager container or measurement ID (e.g. GTM-XXXXXXX or G-XXXXXXXXXX). |
 | <code><a href="#@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGatewayConfig.property.zoneId">ZoneId</a></code> | <code>string</code> | Identifier. |
+| <code><a href="#@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGatewayConfig.property.hideOriginalIp">HideOriginalIp</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Deprecated. |
 | <code><a href="#@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGatewayConfig.property.setUpTag">SetUpTag</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Set up the associated Google Tag on the zone automatically when enabled. |
 
 ---
@@ -958,7 +965,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Enables or disables Google Tag Gateway for this zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#enabled GoogleTagGateway#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#enabled GoogleTagGateway#enabled}
 
 ---
 
@@ -974,21 +981,7 @@ Specifies the endpoint path for proxying Google Tag Manager requests.
 
 Use an absolute path starting with '/', with no nested paths and alphanumeric characters only (e.g. /metrics).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#endpoint GoogleTagGateway#endpoint}
-
----
-
-##### `HideOriginalIp`<sup>Required</sup> <a name="HideOriginalIp" id="@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGatewayConfig.property.hideOriginalIp"></a>
-
-```csharp
-public bool|IResolvable HideOriginalIp { get; set; }
-```
-
-- *Type:* bool|Io.Cdktn.IResolvable
-
-Hides the original client IP address from Google when enabled.
-
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#hide_original_ip GoogleTagGateway#hide_original_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#endpoint GoogleTagGateway#endpoint}
 
 ---
 
@@ -1002,7 +995,7 @@ public string MeasurementId { get; set; }
 
 Specify the Google Tag Manager container or measurement ID (e.g. GTM-XXXXXXX or G-XXXXXXXXXX).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#measurement_id GoogleTagGateway#measurement_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#measurement_id GoogleTagGateway#measurement_id}
 
 ---
 
@@ -1016,7 +1009,23 @@ public string ZoneId { get; set; }
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#zone_id GoogleTagGateway#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#zone_id GoogleTagGateway#zone_id}
+
+---
+
+##### `HideOriginalIp`<sup>Optional</sup> <a name="HideOriginalIp" id="@cdktn/provider-cloudflare.googleTagGateway.GoogleTagGatewayConfig.property.hideOriginalIp"></a>
+
+```csharp
+public bool|IResolvable HideOriginalIp { get; set; }
+```
+
+- *Type:* bool|Io.Cdktn.IResolvable
+
+Deprecated.
+
+This value is stored but has no effect on traffic. Optional in requests: if omitted, the previously stored value is kept. Responses always include it.
+
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#hide_original_ip GoogleTagGateway#hide_original_ip}
 
 ---
 
@@ -1030,7 +1039,7 @@ public bool|IResolvable SetUpTag { get; set; }
 
 Set up the associated Google Tag on the zone automatically when enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/google_tag_gateway#set_up_tag GoogleTagGateway#set_up_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/google_tag_gateway#set_up_tag GoogleTagGateway#set_up_tag}
 
 ---
 

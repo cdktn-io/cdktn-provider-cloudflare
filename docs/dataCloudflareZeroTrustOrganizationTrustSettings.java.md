@@ -4,7 +4,7 @@
 
 ### DataCloudflareZeroTrustOrganizationTrustSettings <a name="DataCloudflareZeroTrustOrganizationTrustSettings" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustOrganizationTrustSettings.DataCloudflareZeroTrustOrganizationTrustSettings"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_organization_trust_settings cloudflare_zero_trust_organization_trust_settings}.
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_organization_trust_settings cloudflare_zero_trust_organization_trust_settings}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustOrganizationTrustSettings.DataCloudflareZeroTrustOrganizationTrustSettings.Initializer"></a>
 
@@ -104,7 +104,7 @@ Must be unique amongst siblings in the same scope
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_organization_trust_settings#account_id DataCloudflareZeroTrustOrganizationTrustSettings#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_organization_trust_settings#account_id DataCloudflareZeroTrustOrganizationTrustSettings#account_id}
 
 ---
 
@@ -449,7 +449,7 @@ The construct id used in the generated config for the DataCloudflareZeroTrustOrg
 
 The id of the existing DataCloudflareZeroTrustOrganizationTrustSettings that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_organization_trust_settings#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_organization_trust_settings#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -791,7 +791,7 @@ public java.lang.String getAccountId();
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/data-sources/zero_trust_organization_trust_settings#account_id DataCloudflareZeroTrustOrganizationTrustSettings#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_organization_trust_settings#account_id DataCloudflareZeroTrustOrganizationTrustSettings#account_id}
 
 ---
 

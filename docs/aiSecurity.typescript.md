@@ -4,7 +4,7 @@
 
 ### AiSecurity <a name="AiSecurity" id="@cdktn/provider-cloudflare.aiSecurity.AiSecurity"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/ai_security cloudflare_ai_security}.
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security cloudflare_ai_security}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.aiSecurity.AiSecurity.Initializer"></a>
 
@@ -496,7 +496,7 @@ The construct id used in the generated config for the AiSecurity to import.
 
 The id of the existing AiSecurity that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/ai_security#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -852,7 +852,7 @@ public readonly zoneId: string;
 
 Defines the zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/ai_security#zone_id AiSecurity#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security#zone_id AiSecurity#zone_id}
 
 ---
 
@@ -866,7 +866,7 @@ public readonly enabled: boolean | IResolvable;
 
 Whether AI Security for Apps is enabled on the zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/ai_security#enabled AiSecurity#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security#enabled AiSecurity#enabled}
 
 ---
 

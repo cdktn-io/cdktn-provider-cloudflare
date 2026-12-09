@@ -4,7 +4,7 @@
 
 ### ZeroTrustCwsWorkload <a name="ZeroTrustCwsWorkload" id="@cdktn/provider-cloudflare.zeroTrustCwsWorkload.ZeroTrustCwsWorkload"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_workload cloudflare_zero_trust_cws_workload}.
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_workload cloudflare_zero_trust_cws_workload}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustCwsWorkload.ZeroTrustCwsWorkload.Initializer"></a>
 
@@ -503,7 +503,7 @@ The construct id used in the generated config for the ZeroTrustCwsWorkload to im
 
 The id of the existing ZeroTrustCwsWorkload that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_workload#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_workload#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -963,7 +963,7 @@ AccountId *string
 
 Cloudflare account ID (32-character hexadecimal string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_workload#account_id ZeroTrustCwsWorkload#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_workload#account_id ZeroTrustCwsWorkload#account_id}
 
 ---
 
@@ -977,7 +977,7 @@ Filter *string
 
 Filter expression selecting the requests this workload matches. Maximum 4096 UTF-8 bytes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_workload#filter ZeroTrustCwsWorkload#filter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_workload#filter ZeroTrustCwsWorkload#filter}
 
 ---
 
@@ -991,7 +991,7 @@ Name *string
 
 Human-readable handle; unique per account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_workload#name ZeroTrustCwsWorkload#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_workload#name ZeroTrustCwsWorkload#name}
 
 ---
 
@@ -1005,7 +1005,7 @@ Description *string
 
 Optional free-form description.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_workload#description ZeroTrustCwsWorkload#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_workload#description ZeroTrustCwsWorkload#description}
 
 ---
 
@@ -1019,7 +1019,7 @@ Tags *map[string]*string
 
 Tags to attach. Keys are limited to 256 UTF-8 bytes and values to 1024 UTF-8 bytes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.29.0/docs/resources/zero_trust_cws_workload#tags ZeroTrustCwsWorkload#tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_workload#tags ZeroTrustCwsWorkload#tags}
 
 ---
 
