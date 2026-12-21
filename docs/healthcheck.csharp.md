@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-cloudflare.healthcheck.Healthcheck.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.healthcheck.Healthcheck.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.healthcheck.Healthcheck.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-cloudflare.healthcheck.Healthcheck.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-cloudflare.healthcheck.Healthcheck.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-cloudflare.healthcheck.Healthcheck.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.healthcheck.Healthcheck.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-cloudflare.healthcheck.Healthcheck.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.healthcheck.Healthcheck.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.healthcheck.Healthcheck.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-cloudflare.healthcheck.Healthcheck.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-cloudflare.healthcheck.Healthcheck.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.healthcheck.Healthcheck.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-cloudflare.healthcheck.Healthcheck.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -180,6 +182,20 @@ private object ToTerraform()
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-cloudflare.healthcheck.Healthcheck.addDependsOn"></a>
+
+```csharp
+private void AddDependsOn(ITerraformDependable Dependency)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `Dependency`<sup>Required</sup> <a name="Dependency" id="@cdktn/provider-cloudflare.healthcheck.Healthcheck.addDependsOn.parameter.dependency"></a>
+
+- *Type:* Io.Cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-cloudflare.healthcheck.Healthcheck.addMoveTarget"></a>
 
@@ -326,6 +342,25 @@ private void ImportFrom(string Id, TerraformProvider Provider = null)
 ###### `Provider`<sup>Optional</sup> <a name="Provider" id="@cdktn/provider-cloudflare.healthcheck.Healthcheck.importFrom.parameter.provider"></a>
 
 - *Type:* Io.Cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-cloudflare.healthcheck.Healthcheck.instanceFqn"></a>
+
+```csharp
+private string InstanceFqn(string|double Key)
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `Key`<sup>Required</sup> <a name="Key" id="@cdktn/provider-cloudflare.healthcheck.Healthcheck.instanceFqn.parameter.key"></a>
+
+- *Type:* string|double
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
