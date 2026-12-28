@@ -4,7 +4,9 @@
 
 ### SecurityInsightsConfiguration <a name="SecurityInsightsConfiguration" id="@cdktn/provider-cloudflare.securityInsightsConfiguration.SecurityInsightsConfiguration"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/security_insights_configuration cloudflare_security_insights_configuration}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/security_insights_configuration | cloudflare_security_insights_configuration}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.securityInsightsConfiguration.SecurityInsightsConfiguration.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the SecurityInsightsConfigurat
 
 The id of the existing SecurityInsightsConfiguration that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/security_insights_configuration#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/security_insights_configuration#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -880,7 +882,7 @@ public readonly accountId: string;
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/security_insights_configuration#account_id SecurityInsightsConfiguration#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/security_insights_configuration#account_id | SecurityInsightsConfiguration#account_id}
 
 ---
 
@@ -894,7 +896,7 @@ public readonly scansEnabled: boolean | IResolvable;
 
 Enable or disable scans for the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/security_insights_configuration#scans_enabled SecurityInsightsConfiguration#scans_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/security_insights_configuration#scans_enabled | SecurityInsightsConfiguration#scans_enabled}
 
 ---
 

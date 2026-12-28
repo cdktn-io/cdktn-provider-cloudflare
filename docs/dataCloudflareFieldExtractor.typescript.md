@@ -4,7 +4,9 @@
 
 ### DataCloudflareFieldExtractor <a name="DataCloudflareFieldExtractor" id="@cdktn/provider-cloudflare.dataCloudflareFieldExtractor.DataCloudflareFieldExtractor"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/field_extractor cloudflare_field_extractor}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/field_extractor | cloudflare_field_extractor}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareFieldExtractor.DataCloudflareFieldExtractor.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataCloudflareFieldExtract
 
 The id of the existing DataCloudflareFieldExtractor that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/field_extractor#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/field_extractor#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -756,7 +758,7 @@ public readonly accountId: string;
 
 Cloudflare account ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/field_extractor#account_id DataCloudflareFieldExtractor#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/field_extractor#account_id | DataCloudflareFieldExtractor#account_id}
 
 ---
 
@@ -770,7 +772,7 @@ public readonly extractor: string;
 
 Extractor type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/field_extractor#extractor DataCloudflareFieldExtractor#extractor}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/field_extractor#extractor | DataCloudflareFieldExtractor#extractor}
 
 ---
 
@@ -799,6 +801,8 @@ const dataCloudflareFieldExtractorRulesFields: dataCloudflareFieldExtractor.Data
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataCloudflareFieldExtractorRulesFieldsList <a name="DataCloudflareFieldExtractorRulesFieldsList" id="@cdktn/provider-cloudflare.dataCloudflareFieldExtractor.DataCloudflareFieldExtractorRulesFieldsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareFieldExtractor.DataCloudflareFieldExtractorRulesFieldsList.Initializer"></a>
 
@@ -948,6 +952,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflareFieldExtractorRulesFieldsOutputReference <a name="DataCloudflareFieldExtractorRulesFieldsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareFieldExtractor.DataCloudflareFieldExtractorRulesFieldsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareFieldExtractor.DataCloudflareFieldExtractorRulesFieldsOutputReference.Initializer"></a>
 
@@ -1238,6 +1244,8 @@ public readonly internalValue: DataCloudflareFieldExtractorRulesFields;
 
 ### DataCloudflareFieldExtractorRulesList <a name="DataCloudflareFieldExtractorRulesList" id="@cdktn/provider-cloudflare.dataCloudflareFieldExtractor.DataCloudflareFieldExtractorRulesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareFieldExtractor.DataCloudflareFieldExtractorRulesList.Initializer"></a>
 
 ```typescript
@@ -1386,6 +1394,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflareFieldExtractorRulesOutputReference <a name="DataCloudflareFieldExtractorRulesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareFieldExtractor.DataCloudflareFieldExtractorRulesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareFieldExtractor.DataCloudflareFieldExtractorRulesOutputReference.Initializer"></a>
 

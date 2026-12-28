@@ -4,7 +4,9 @@
 
 ### Zone <a name="Zone" id="@cdktn/provider-cloudflare.zone.Zone"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone cloudflare_zone}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone | cloudflare_zone}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zone.Zone.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the Zone to import.
 
 The id of the existing Zone that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1091,7 +1093,7 @@ public string Id { get; set; }
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#id Zone#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#id | Zone#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1132,7 +1134,7 @@ new ZoneConfig {
 | <code><a href="#@cdktn/provider-cloudflare.zone.ZoneConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.zone.ZoneConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.zone.ZoneConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-cloudflare.zone.ZoneConfig.property.account">Account</a></code> | <code><a href="#@cdktn/provider-cloudflare.zone.ZoneAccount">ZoneAccount</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#account Zone#account}. |
+| <code><a href="#@cdktn/provider-cloudflare.zone.ZoneConfig.property.account">Account</a></code> | <code><a href="#@cdktn/provider-cloudflare.zone.ZoneAccount">ZoneAccount</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#account \| Zone#account}. |
 | <code><a href="#@cdktn/provider-cloudflare.zone.ZoneConfig.property.name">Name</a></code> | <code>string</code> | The domain name. |
 | <code><a href="#@cdktn/provider-cloudflare.zone.ZoneConfig.property.paused">Paused</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Indicates whether the zone is only using Cloudflare DNS services. |
 | <code><a href="#@cdktn/provider-cloudflare.zone.ZoneConfig.property.type">Type</a></code> | <code>string</code> | A full zone implies that DNS is hosted with Cloudflare. |
@@ -1218,7 +1220,7 @@ public ZoneAccount Account { get; set; }
 
 - *Type:* <a href="#@cdktn/provider-cloudflare.zone.ZoneAccount">ZoneAccount</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#account Zone#account}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#account | Zone#account}.
 
 ---
 
@@ -1234,7 +1236,7 @@ The domain name.
 
 Per [RFC 1035](https://datatracker.ietf.org/doc/html/rfc1035#section-2.3.4) the overall zone name can be up to 253 characters, with each segment ("label") not exceeding 63 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#name Zone#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#name | Zone#name}
 
 ---
 
@@ -1252,7 +1254,7 @@ A
 true value means the zone will not receive security or performance
 benefits.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#paused Zone#paused}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#paused | Zone#paused}
 
 ---
 
@@ -1270,7 +1272,7 @@ A partial zone is
 typically a partner-hosted zone or a CNAME setup.
 Available values: "full", "partial", "secondary", "internal".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#type Zone#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#type | Zone#type}
 
 ---
 
@@ -1284,7 +1286,7 @@ public string[] VanityNameServers { get; set; }
 
 An array of domains used for custom name servers. This is only available for Business and Enterprise plans.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#vanity_name_servers Zone#vanity_name_servers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zone#vanity_name_servers | Zone#vanity_name_servers}
 
 ---
 
@@ -1356,6 +1358,8 @@ new ZoneTenantUnit {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ZoneAccountOutputReference <a name="ZoneAccountOutputReference" id="@cdktn/provider-cloudflare.zone.ZoneAccountOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zone.ZoneAccountOutputReference.Initializer"></a>
 
@@ -1634,6 +1638,8 @@ public IResolvable|ZoneAccount InternalValue { get; }
 
 
 ### ZoneMetaOutputReference <a name="ZoneMetaOutputReference" id="@cdktn/provider-cloudflare.zone.ZoneMetaOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zone.ZoneMetaOutputReference.Initializer"></a>
 
@@ -1961,6 +1967,8 @@ public ZoneMeta InternalValue { get; }
 
 ### ZoneOwnerOutputReference <a name="ZoneOwnerOutputReference" id="@cdktn/provider-cloudflare.zone.ZoneOwnerOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zone.ZoneOwnerOutputReference.Initializer"></a>
 
 ```csharp
@@ -2242,6 +2250,8 @@ public ZoneOwner InternalValue { get; }
 
 
 ### ZonePlanOutputReference <a name="ZonePlanOutputReference" id="@cdktn/provider-cloudflare.zone.ZonePlanOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zone.ZonePlanOutputReference.Initializer"></a>
 
@@ -2602,6 +2612,8 @@ public ZonePlan InternalValue { get; }
 
 ### ZoneTenantOutputReference <a name="ZoneTenantOutputReference" id="@cdktn/provider-cloudflare.zone.ZoneTenantOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zone.ZoneTenantOutputReference.Initializer"></a>
 
 ```csharp
@@ -2872,6 +2884,8 @@ public ZoneTenant InternalValue { get; }
 
 
 ### ZoneTenantUnitOutputReference <a name="ZoneTenantUnitOutputReference" id="@cdktn/provider-cloudflare.zone.ZoneTenantUnitOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zone.ZoneTenantUnitOutputReference.Initializer"></a>
 

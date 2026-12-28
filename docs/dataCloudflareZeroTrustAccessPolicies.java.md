@@ -4,7 +4,9 @@
 
 ### DataCloudflareZeroTrustAccessPolicies <a name="DataCloudflareZeroTrustAccessPolicies" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPolicies"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policies cloudflare_zero_trust_access_policies}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policies | cloudflare_zero_trust_access_policies}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPolicies.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policies#account_id DataCloudflareZeroTrustAccessPolicies#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policies#account_id | DataCloudflareZeroTrustAccessPolicies#account_id}
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policies#max_items DataCloudflareZeroTrustAccessPolicies#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policies#max_items | DataCloudflareZeroTrustAccessPolicies#max_items}
 
 ---
 
@@ -510,7 +512,7 @@ The construct id used in the generated config for the DataCloudflareZeroTrustAcc
 
 The id of the existing DataCloudflareZeroTrustAccessPolicies that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policies#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policies#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -854,7 +856,7 @@ public java.lang.String getAccountId();
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policies#account_id DataCloudflareZeroTrustAccessPolicies#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policies#account_id | DataCloudflareZeroTrustAccessPolicies#account_id}
 
 ---
 
@@ -868,7 +870,7 @@ public java.lang.Number getMaxItems();
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policies#max_items DataCloudflareZeroTrustAccessPolicies#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policies#max_items | DataCloudflareZeroTrustAccessPolicies#max_items}
 
 ---
 
@@ -1944,6 +1946,8 @@ DataCloudflareZeroTrustAccessPoliciesResultRequireUserRiskScore.builder()
 
 ### DataCloudflareZeroTrustAccessPoliciesResultApprovalGroupsList <a name="DataCloudflareZeroTrustAccessPoliciesResultApprovalGroupsList" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultApprovalGroupsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultApprovalGroupsList.Initializer"></a>
 
 ```java
@@ -2092,6 +2096,8 @@ public java.lang.String getFqn();
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultApprovalGroupsOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultApprovalGroupsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultApprovalGroupsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultApprovalGroupsOutputReference.Initializer"></a>
 
@@ -2393,6 +2399,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultApprovalGroups getInternalValu
 
 ### DataCloudflareZeroTrustAccessPoliciesResultConnectionRulesOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultConnectionRulesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultConnectionRulesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultConnectionRulesOutputReference.Initializer"></a>
 
 ```java
@@ -2652,6 +2660,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultConnectionRules getInternalVal
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultConnectionRulesRdpOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultConnectionRulesRdpOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultConnectionRulesRdpOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultConnectionRulesRdpOutputReference.Initializer"></a>
 
@@ -2924,6 +2934,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultConnectionRulesRdp getInternal
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeAnyValidServiceTokenOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeAnyValidServiceTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeAnyValidServiceTokenOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeAnyValidServiceTokenOutputReference.Initializer"></a>
 
 ```java
@@ -3172,6 +3184,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeAnyValidServiceToken ge
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeAuthContextOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeAuthContextOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeAuthContextOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeAuthContextOutputReference.Initializer"></a>
 
@@ -3455,6 +3469,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeAuthContext getInternal
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeAuthMethodOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeAuthMethodOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeAuthMethodOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeAuthMethodOutputReference.Initializer"></a>
 
 ```java
@@ -3714,6 +3730,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeAuthMethod getInternalV
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeAzureAdOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeAzureAdOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeAzureAdOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeAzureAdOutputReference.Initializer"></a>
 
@@ -3986,6 +4004,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeAzureAd getInternalValu
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeCertificateOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeCertificateOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeCertificateOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeCertificateOutputReference.Initializer"></a>
 
 ```java
@@ -4234,6 +4254,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeCertificate getInternal
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeCloudflareAccountMemberOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeCloudflareAccountMemberOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeCloudflareAccountMemberOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeCloudflareAccountMemberOutputReference.Initializer"></a>
 
@@ -4495,6 +4517,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeCloudflareAccountMember
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeCommonNameOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeCommonNameOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeCommonNameOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeCommonNameOutputReference.Initializer"></a>
 
 ```java
@@ -4754,6 +4778,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeCommonName getInternalV
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeDevicePostureOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeDevicePostureOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeDevicePostureOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeDevicePostureOutputReference.Initializer"></a>
 
@@ -5026,6 +5052,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeDevicePosture getIntern
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeEmailDomainOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeEmailDomainOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeEmailDomainOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeEmailDomainOutputReference.Initializer"></a>
 
 ```java
@@ -5285,6 +5313,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeEmailDomain getInternal
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeEmailListStructOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeEmailListStructOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeEmailListStructOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeEmailListStructOutputReference.Initializer"></a>
 
@@ -5546,6 +5576,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeEmailListStruct getInte
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeEmailOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeEmailOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeEmailOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeEmailOutputReference.Initializer"></a>
 
 ```java
@@ -5806,6 +5838,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeEmail getInternalValue(
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeEveryoneOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeEveryoneOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeEveryoneOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeEveryoneOutputReference.Initializer"></a>
 
 ```java
@@ -6054,6 +6088,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeEveryone getInternalVal
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeExternalEvaluationOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeExternalEvaluationOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeExternalEvaluationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeExternalEvaluationOutputReference.Initializer"></a>
 
@@ -6326,6 +6362,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeExternalEvaluation getI
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeGeoOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeGeoOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeGeoOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeGeoOutputReference.Initializer"></a>
 
 ```java
@@ -6585,6 +6623,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeGeo getInternalValue();
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeGithubOrganizationOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeGithubOrganizationOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeGithubOrganizationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeGithubOrganizationOutputReference.Initializer"></a>
 
@@ -6868,6 +6908,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeGithubOrganization getI
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeGroupOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeGroupOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeGroupOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeGroupOutputReference.Initializer"></a>
 
 ```java
@@ -7127,6 +7169,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeGroup getInternalValue(
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeGsuiteOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeGsuiteOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeGsuiteOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeGsuiteOutputReference.Initializer"></a>
 
@@ -7399,6 +7443,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeGsuite getInternalValue
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeIpListStructOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeIpListStructOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeIpListStructOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeIpListStructOutputReference.Initializer"></a>
 
 ```java
@@ -7658,6 +7704,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeIpListStruct getInterna
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeIpOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeIpOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeIpOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeIpOutputReference.Initializer"></a>
 
@@ -7919,6 +7967,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeIp getInternalValue();
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeLinkedAppTokenOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeLinkedAppTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeLinkedAppTokenOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeLinkedAppTokenOutputReference.Initializer"></a>
 
 ```java
@@ -8179,6 +8229,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeLinkedAppToken getInter
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeList <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeList" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeList.Initializer"></a>
 
 ```java
@@ -8327,6 +8379,8 @@ public java.lang.String getFqn();
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeLoginMethodOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeLoginMethodOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeLoginMethodOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeLoginMethodOutputReference.Initializer"></a>
 
@@ -8587,6 +8641,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeLoginMethod getInternal
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeOidcOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeOidcOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeOidcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeOidcOutputReference.Initializer"></a>
 
@@ -8870,6 +8926,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeOidc getInternalValue()
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeOktaOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeOktaOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeOktaOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeOktaOutputReference.Initializer"></a>
 
 ```java
@@ -9140,6 +9198,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeOkta getInternalValue()
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeOutputReference.Initializer"></a>
 
@@ -9705,6 +9765,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExclude getInternalValue();
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeSamlOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeSamlOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeSamlOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeSamlOutputReference.Initializer"></a>
 
 ```java
@@ -9987,6 +10049,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeSaml getInternalValue()
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeServiceTokenOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeServiceTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeServiceTokenOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeServiceTokenOutputReference.Initializer"></a>
 
 ```java
@@ -10246,6 +10310,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeServiceToken getInterna
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeServiceTokenTagOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeServiceTokenTagOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeServiceTokenTagOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeServiceTokenTagOutputReference.Initializer"></a>
 
@@ -10518,6 +10584,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeServiceTokenTag getInte
 
 ### DataCloudflareZeroTrustAccessPoliciesResultExcludeUserRiskScoreOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultExcludeUserRiskScoreOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeUserRiskScoreOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultExcludeUserRiskScoreOutputReference.Initializer"></a>
 
 ```java
@@ -10778,6 +10846,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultExcludeUserRiskScore getIntern
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeAnyValidServiceTokenOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeAnyValidServiceTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeAnyValidServiceTokenOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeAnyValidServiceTokenOutputReference.Initializer"></a>
 
 ```java
@@ -11026,6 +11096,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeAnyValidServiceToken ge
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeAuthContextOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeAuthContextOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeAuthContextOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeAuthContextOutputReference.Initializer"></a>
 
@@ -11309,6 +11381,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeAuthContext getInternal
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeAuthMethodOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeAuthMethodOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeAuthMethodOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeAuthMethodOutputReference.Initializer"></a>
 
 ```java
@@ -11568,6 +11642,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeAuthMethod getInternalV
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeAzureAdOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeAzureAdOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeAzureAdOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeAzureAdOutputReference.Initializer"></a>
 
@@ -11840,6 +11916,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeAzureAd getInternalValu
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeCertificateOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeCertificateOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeCertificateOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeCertificateOutputReference.Initializer"></a>
 
 ```java
@@ -12088,6 +12166,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeCertificate getInternal
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeCloudflareAccountMemberOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeCloudflareAccountMemberOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeCloudflareAccountMemberOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeCloudflareAccountMemberOutputReference.Initializer"></a>
 
@@ -12349,6 +12429,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeCloudflareAccountMember
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeCommonNameOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeCommonNameOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeCommonNameOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeCommonNameOutputReference.Initializer"></a>
 
 ```java
@@ -12608,6 +12690,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeCommonName getInternalV
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeDevicePostureOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeDevicePostureOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeDevicePostureOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeDevicePostureOutputReference.Initializer"></a>
 
@@ -12880,6 +12964,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeDevicePosture getIntern
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeEmailDomainOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeEmailDomainOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeEmailDomainOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeEmailDomainOutputReference.Initializer"></a>
 
 ```java
@@ -13139,6 +13225,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeEmailDomain getInternal
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeEmailListStructOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeEmailListStructOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeEmailListStructOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeEmailListStructOutputReference.Initializer"></a>
 
@@ -13400,6 +13488,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeEmailListStruct getInte
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeEmailOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeEmailOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeEmailOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeEmailOutputReference.Initializer"></a>
 
 ```java
@@ -13660,6 +13750,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeEmail getInternalValue(
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeEveryoneOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeEveryoneOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeEveryoneOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeEveryoneOutputReference.Initializer"></a>
 
 ```java
@@ -13908,6 +14000,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeEveryone getInternalVal
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeExternalEvaluationOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeExternalEvaluationOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeExternalEvaluationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeExternalEvaluationOutputReference.Initializer"></a>
 
@@ -14180,6 +14274,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeExternalEvaluation getI
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeGeoOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeGeoOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeGeoOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeGeoOutputReference.Initializer"></a>
 
 ```java
@@ -14439,6 +14535,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeGeo getInternalValue();
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeGithubOrganizationOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeGithubOrganizationOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeGithubOrganizationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeGithubOrganizationOutputReference.Initializer"></a>
 
@@ -14722,6 +14820,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeGithubOrganization getI
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeGroupOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeGroupOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeGroupOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeGroupOutputReference.Initializer"></a>
 
 ```java
@@ -14981,6 +15081,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeGroup getInternalValue(
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeGsuiteOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeGsuiteOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeGsuiteOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeGsuiteOutputReference.Initializer"></a>
 
@@ -15253,6 +15355,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeGsuite getInternalValue
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeIpListStructOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeIpListStructOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeIpListStructOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeIpListStructOutputReference.Initializer"></a>
 
 ```java
@@ -15512,6 +15616,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeIpListStruct getInterna
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeIpOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeIpOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeIpOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeIpOutputReference.Initializer"></a>
 
@@ -15773,6 +15879,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeIp getInternalValue();
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeLinkedAppTokenOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeLinkedAppTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeLinkedAppTokenOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeLinkedAppTokenOutputReference.Initializer"></a>
 
 ```java
@@ -16033,6 +16141,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeLinkedAppToken getInter
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeList <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeList" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeList.Initializer"></a>
 
 ```java
@@ -16181,6 +16291,8 @@ public java.lang.String getFqn();
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeLoginMethodOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeLoginMethodOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeLoginMethodOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeLoginMethodOutputReference.Initializer"></a>
 
@@ -16441,6 +16553,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeLoginMethod getInternal
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeOidcOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeOidcOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeOidcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeOidcOutputReference.Initializer"></a>
 
@@ -16724,6 +16838,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeOidc getInternalValue()
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeOktaOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeOktaOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeOktaOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeOktaOutputReference.Initializer"></a>
 
 ```java
@@ -16994,6 +17110,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeOkta getInternalValue()
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeOutputReference.Initializer"></a>
 
@@ -17559,6 +17677,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultInclude getInternalValue();
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeSamlOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeSamlOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeSamlOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeSamlOutputReference.Initializer"></a>
 
 ```java
@@ -17841,6 +17961,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeSaml getInternalValue()
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeServiceTokenOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeServiceTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeServiceTokenOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeServiceTokenOutputReference.Initializer"></a>
 
 ```java
@@ -18100,6 +18222,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeServiceToken getInterna
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeServiceTokenTagOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeServiceTokenTagOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeServiceTokenTagOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeServiceTokenTagOutputReference.Initializer"></a>
 
@@ -18372,6 +18496,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeServiceTokenTag getInte
 
 ### DataCloudflareZeroTrustAccessPoliciesResultIncludeUserRiskScoreOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultIncludeUserRiskScoreOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeUserRiskScoreOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultIncludeUserRiskScoreOutputReference.Initializer"></a>
 
 ```java
@@ -18632,6 +18758,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultIncludeUserRiskScore getIntern
 
 ### DataCloudflareZeroTrustAccessPoliciesResultList <a name="DataCloudflareZeroTrustAccessPoliciesResultList" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultList.Initializer"></a>
 
 ```java
@@ -18780,6 +18908,8 @@ public java.lang.String getFqn();
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultMfaConfigOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultMfaConfigOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultMfaConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultMfaConfigOutputReference.Initializer"></a>
 
@@ -19062,6 +19192,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultMfaConfig getInternalValue();
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultOutputReference.Initializer"></a>
 
@@ -19550,6 +19682,8 @@ public DataCloudflareZeroTrustAccessPoliciesResult getInternalValue();
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireAnyValidServiceTokenOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireAnyValidServiceTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireAnyValidServiceTokenOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireAnyValidServiceTokenOutputReference.Initializer"></a>
 
 ```java
@@ -19798,6 +19932,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireAnyValidServiceToken ge
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireAuthContextOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireAuthContextOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireAuthContextOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireAuthContextOutputReference.Initializer"></a>
 
@@ -20081,6 +20217,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireAuthContext getInternal
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireAuthMethodOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireAuthMethodOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireAuthMethodOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireAuthMethodOutputReference.Initializer"></a>
 
 ```java
@@ -20340,6 +20478,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireAuthMethod getInternalV
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireAzureAdOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireAzureAdOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireAzureAdOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireAzureAdOutputReference.Initializer"></a>
 
@@ -20612,6 +20752,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireAzureAd getInternalValu
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireCertificateOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireCertificateOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireCertificateOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireCertificateOutputReference.Initializer"></a>
 
 ```java
@@ -20860,6 +21002,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireCertificate getInternal
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireCloudflareAccountMemberOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireCloudflareAccountMemberOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireCloudflareAccountMemberOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireCloudflareAccountMemberOutputReference.Initializer"></a>
 
@@ -21121,6 +21265,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireCloudflareAccountMember
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireCommonNameOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireCommonNameOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireCommonNameOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireCommonNameOutputReference.Initializer"></a>
 
 ```java
@@ -21380,6 +21526,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireCommonName getInternalV
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireDevicePostureOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireDevicePostureOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireDevicePostureOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireDevicePostureOutputReference.Initializer"></a>
 
@@ -21652,6 +21800,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireDevicePosture getIntern
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireEmailDomainOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireEmailDomainOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireEmailDomainOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireEmailDomainOutputReference.Initializer"></a>
 
 ```java
@@ -21911,6 +22061,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireEmailDomain getInternal
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireEmailListStructOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireEmailListStructOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireEmailListStructOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireEmailListStructOutputReference.Initializer"></a>
 
@@ -22172,6 +22324,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireEmailListStruct getInte
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireEmailOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireEmailOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireEmailOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireEmailOutputReference.Initializer"></a>
 
 ```java
@@ -22432,6 +22586,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireEmail getInternalValue(
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireEveryoneOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireEveryoneOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireEveryoneOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireEveryoneOutputReference.Initializer"></a>
 
 ```java
@@ -22680,6 +22836,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireEveryone getInternalVal
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireExternalEvaluationOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireExternalEvaluationOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireExternalEvaluationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireExternalEvaluationOutputReference.Initializer"></a>
 
@@ -22952,6 +23110,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireExternalEvaluation getI
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireGeoOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireGeoOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireGeoOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireGeoOutputReference.Initializer"></a>
 
 ```java
@@ -23211,6 +23371,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireGeo getInternalValue();
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireGithubOrganizationOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireGithubOrganizationOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireGithubOrganizationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireGithubOrganizationOutputReference.Initializer"></a>
 
@@ -23494,6 +23656,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireGithubOrganization getI
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireGroupOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireGroupOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireGroupOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireGroupOutputReference.Initializer"></a>
 
 ```java
@@ -23753,6 +23917,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireGroup getInternalValue(
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireGsuiteOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireGsuiteOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireGsuiteOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireGsuiteOutputReference.Initializer"></a>
 
@@ -24025,6 +24191,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireGsuite getInternalValue
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireIpListStructOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireIpListStructOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireIpListStructOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireIpListStructOutputReference.Initializer"></a>
 
 ```java
@@ -24284,6 +24452,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireIpListStruct getInterna
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireIpOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireIpOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireIpOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireIpOutputReference.Initializer"></a>
 
@@ -24545,6 +24715,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireIp getInternalValue();
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireLinkedAppTokenOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireLinkedAppTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireLinkedAppTokenOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireLinkedAppTokenOutputReference.Initializer"></a>
 
 ```java
@@ -24805,6 +24977,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireLinkedAppToken getInter
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireList <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireList" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireList.Initializer"></a>
 
 ```java
@@ -24953,6 +25127,8 @@ public java.lang.String getFqn();
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireLoginMethodOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireLoginMethodOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireLoginMethodOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireLoginMethodOutputReference.Initializer"></a>
 
@@ -25213,6 +25389,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireLoginMethod getInternal
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireOidcOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireOidcOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireOidcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireOidcOutputReference.Initializer"></a>
 
@@ -25496,6 +25674,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireOidc getInternalValue()
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireOktaOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireOktaOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireOktaOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireOktaOutputReference.Initializer"></a>
 
 ```java
@@ -25766,6 +25946,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireOkta getInternalValue()
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireOutputReference.Initializer"></a>
 
@@ -26331,6 +26513,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequire getInternalValue();
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireSamlOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireSamlOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireSamlOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireSamlOutputReference.Initializer"></a>
 
 ```java
@@ -26613,6 +26797,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireSaml getInternalValue()
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireServiceTokenOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireServiceTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireServiceTokenOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireServiceTokenOutputReference.Initializer"></a>
 
 ```java
@@ -26872,6 +27058,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireServiceToken getInterna
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireServiceTokenTagOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireServiceTokenTagOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireServiceTokenTagOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireServiceTokenTagOutputReference.Initializer"></a>
 
@@ -27143,6 +27331,8 @@ public DataCloudflareZeroTrustAccessPoliciesResultRequireServiceTokenTag getInte
 
 
 ### DataCloudflareZeroTrustAccessPoliciesResultRequireUserRiskScoreOutputReference <a name="DataCloudflareZeroTrustAccessPoliciesResultRequireUserRiskScoreOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireUserRiskScoreOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicies.DataCloudflareZeroTrustAccessPoliciesResultRequireUserRiskScoreOutputReference.Initializer"></a>
 

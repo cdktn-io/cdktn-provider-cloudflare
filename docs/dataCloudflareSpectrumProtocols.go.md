@@ -4,7 +4,9 @@
 
 ### DataCloudflareSpectrumProtocols <a name="DataCloudflareSpectrumProtocols" id="@cdktn/provider-cloudflare.dataCloudflareSpectrumProtocols.DataCloudflareSpectrumProtocols"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/spectrum_protocols cloudflare_spectrum_protocols}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/spectrum_protocols | cloudflare_spectrum_protocols}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareSpectrumProtocols.DataCloudflareSpectrumProtocols.Initializer"></a>
 
@@ -429,7 +431,7 @@ The construct id used in the generated config for the DataCloudflareSpectrumProt
 
 The id of the existing DataCloudflareSpectrumProtocols that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/spectrum_protocols#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/spectrum_protocols#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -773,7 +775,7 @@ ZoneId *string
 
 Zone identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/spectrum_protocols#zone_id DataCloudflareSpectrumProtocols#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/spectrum_protocols#zone_id | DataCloudflareSpectrumProtocols#zone_id}
 
 ---
 
@@ -787,7 +789,7 @@ MaxItems *f64
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/spectrum_protocols#max_items DataCloudflareSpectrumProtocols#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/spectrum_protocols#max_items | DataCloudflareSpectrumProtocols#max_items}
 
 ---
 
@@ -807,6 +809,8 @@ import "github.com/cdktn-io/cdktn-provider-cloudflare-go/cloudflare/v17/dataclou
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataCloudflareSpectrumProtocolsResultList <a name="DataCloudflareSpectrumProtocolsResultList" id="@cdktn/provider-cloudflare.dataCloudflareSpectrumProtocols.DataCloudflareSpectrumProtocolsResultList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareSpectrumProtocols.DataCloudflareSpectrumProtocolsResultList.Initializer"></a>
 
@@ -956,6 +960,8 @@ func Fqn() *string
 
 
 ### DataCloudflareSpectrumProtocolsResultOutputReference <a name="DataCloudflareSpectrumProtocolsResultOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareSpectrumProtocols.DataCloudflareSpectrumProtocolsResultOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareSpectrumProtocols.DataCloudflareSpectrumProtocolsResultOutputReference.Initializer"></a>
 

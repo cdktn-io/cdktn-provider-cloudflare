@@ -4,7 +4,9 @@
 
 ### DataCloudflareSnippetsList <a name="DataCloudflareSnippetsList" id="@cdktn/provider-cloudflare.dataCloudflareSnippetsList.DataCloudflareSnippetsList"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippets_list cloudflare_snippets_list}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippets_list | cloudflare_snippets_list}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareSnippetsList.DataCloudflareSnippetsList.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 The unique ID of the zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippets_list#zone_id DataCloudflareSnippetsList#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippets_list#zone_id | DataCloudflareSnippetsList#zone_id}
 
 ---
 
@@ -116,7 +118,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippets_list#max_items DataCloudflareSnippetsList#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippets_list#max_items | DataCloudflareSnippetsList#max_items}
 
 ---
 
@@ -503,7 +505,7 @@ The construct id used in the generated config for the DataCloudflareSnippetsList
 
 The id of the existing DataCloudflareSnippetsList that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippets_list#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippets_list#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -847,7 +849,7 @@ public java.lang.String getZoneId();
 
 The unique ID of the zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippets_list#zone_id DataCloudflareSnippetsList#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippets_list#zone_id | DataCloudflareSnippetsList#zone_id}
 
 ---
 
@@ -861,7 +863,7 @@ public java.lang.Number getMaxItems();
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippets_list#max_items DataCloudflareSnippetsList#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippets_list#max_items | DataCloudflareSnippetsList#max_items}
 
 ---
 
@@ -880,6 +882,8 @@ DataCloudflareSnippetsListResult.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataCloudflareSnippetsListResultList <a name="DataCloudflareSnippetsListResultList" id="@cdktn/provider-cloudflare.dataCloudflareSnippetsList.DataCloudflareSnippetsListResultList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareSnippetsList.DataCloudflareSnippetsListResultList.Initializer"></a>
 
@@ -1029,6 +1033,8 @@ public java.lang.String getFqn();
 
 
 ### DataCloudflareSnippetsListResultOutputReference <a name="DataCloudflareSnippetsListResultOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareSnippetsList.DataCloudflareSnippetsListResultOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareSnippetsList.DataCloudflareSnippetsListResultOutputReference.Initializer"></a>
 

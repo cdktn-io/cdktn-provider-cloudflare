@@ -4,7 +4,9 @@
 
 ### Queue <a name="Queue" id="@cdktn/provider-cloudflare.queue.Queue"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue cloudflare_queue}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue | cloudflare_queue}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.queue.Queue.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the Queue to import.
 
 The id of the existing Queue that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -956,7 +958,7 @@ new QueueConfig {
 | <code><a href="#@cdktn/provider-cloudflare.queue.QueueConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.queue.QueueConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.queue.QueueConfig.property.accountId">AccountId</a></code> | <code>string</code> | A Resource identifier. |
-| <code><a href="#@cdktn/provider-cloudflare.queue.QueueConfig.property.queueName">QueueName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#queue_name Queue#queue_name}. |
+| <code><a href="#@cdktn/provider-cloudflare.queue.QueueConfig.property.queueName">QueueName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#queue_name \| Queue#queue_name}. |
 | <code><a href="#@cdktn/provider-cloudflare.queue.QueueConfig.property.jurisdiction">Jurisdiction</a></code> | <code>string</code> | Available values: "eu", "us", "fedramp". |
 | <code><a href="#@cdktn/provider-cloudflare.queue.QueueConfig.property.settings">Settings</a></code> | <code><a href="#@cdktn/provider-cloudflare.queue.QueueSettings">QueueSettings</a></code> | Optional delivery and message retention settings for the new queue. |
 
@@ -1042,7 +1044,7 @@ public string AccountId { get; set; }
 
 A Resource identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#account_id Queue#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#account_id | Queue#account_id}
 
 ---
 
@@ -1054,7 +1056,7 @@ public string QueueName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#queue_name Queue#queue_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#queue_name | Queue#queue_name}.
 
 ---
 
@@ -1068,7 +1070,7 @@ public string Jurisdiction { get; set; }
 
 Available values: "eu", "us", "fedramp".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#jurisdiction Queue#jurisdiction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#jurisdiction | Queue#jurisdiction}
 
 ---
 
@@ -1082,7 +1084,7 @@ public QueueSettings Settings { get; set; }
 
 Optional delivery and message retention settings for the new queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#settings Queue#settings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#settings | Queue#settings}
 
 ---
 
@@ -1159,7 +1161,7 @@ public double DeliveryDelay { get; set; }
 
 Number of seconds to delay delivery of all messages to consumers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#delivery_delay Queue#delivery_delay}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#delivery_delay | Queue#delivery_delay}
 
 ---
 
@@ -1173,7 +1175,7 @@ public bool|IResolvable DeliveryPaused { get; set; }
 
 Indicates if message delivery to consumers is currently paused.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#delivery_paused Queue#delivery_paused}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#delivery_paused | Queue#delivery_paused}
 
 ---
 
@@ -1187,13 +1189,15 @@ public double MessageRetentionPeriod { get; set; }
 
 Number of seconds after which an unconsumed message will be delayed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#message_retention_period Queue#message_retention_period}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/queue#message_retention_period | Queue#message_retention_period}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### QueueConsumersList <a name="QueueConsumersList" id="@cdktn/provider-cloudflare.queue.QueueConsumersList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.queue.QueueConsumersList.Initializer"></a>
 
@@ -1343,6 +1347,8 @@ public string Fqn { get; }
 
 
 ### QueueConsumersOutputReference <a name="QueueConsumersOutputReference" id="@cdktn/provider-cloudflare.queue.QueueConsumersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.queue.QueueConsumersOutputReference.Initializer"></a>
 
@@ -1688,6 +1694,8 @@ public QueueConsumers InternalValue { get; }
 
 ### QueueConsumersSettingsOutputReference <a name="QueueConsumersSettingsOutputReference" id="@cdktn/provider-cloudflare.queue.QueueConsumersSettingsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.queue.QueueConsumersSettingsOutputReference.Initializer"></a>
 
 ```csharp
@@ -2003,6 +2011,8 @@ public QueueConsumersSettings InternalValue { get; }
 
 ### QueueProducersList <a name="QueueProducersList" id="@cdktn/provider-cloudflare.queue.QueueProducersList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.queue.QueueProducersList.Initializer"></a>
 
 ```csharp
@@ -2151,6 +2161,8 @@ public string Fqn { get; }
 
 
 ### QueueProducersOutputReference <a name="QueueProducersOutputReference" id="@cdktn/provider-cloudflare.queue.QueueProducersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.queue.QueueProducersOutputReference.Initializer"></a>
 
@@ -2451,6 +2463,8 @@ public QueueProducers InternalValue { get; }
 
 
 ### QueueSettingsOutputReference <a name="QueueSettingsOutputReference" id="@cdktn/provider-cloudflare.queue.QueueSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.queue.QueueSettingsOutputReference.Initializer"></a>
 

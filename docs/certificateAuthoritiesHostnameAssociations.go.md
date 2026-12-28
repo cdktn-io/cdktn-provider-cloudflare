@@ -4,7 +4,9 @@
 
 ### CertificateAuthoritiesHostnameAssociations <a name="CertificateAuthoritiesHostnameAssociations" id="@cdktn/provider-cloudflare.certificateAuthoritiesHostnameAssociations.CertificateAuthoritiesHostnameAssociations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_authorities_hostname_associations cloudflare_certificate_authorities_hostname_associations}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_authorities_hostname_associations | cloudflare_certificate_authorities_hostname_associations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.certificateAuthoritiesHostnameAssociations.CertificateAuthoritiesHostnameAssociations.Initializer"></a>
 
@@ -538,7 +540,7 @@ The construct id used in the generated config for the CertificateAuthoritiesHost
 
 The id of the existing CertificateAuthoritiesHostnameAssociations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_authorities_hostname_associations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_authorities_hostname_associations#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -928,7 +930,7 @@ ZoneId *string
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_authorities_hostname_associations#zone_id CertificateAuthoritiesHostnameAssociations#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_authorities_hostname_associations#zone_id | CertificateAuthoritiesHostnameAssociations#zone_id}
 
 ---
 
@@ -942,7 +944,7 @@ Hostnames *[]*string
 
 Unordered set of hostnames. Hostnames are stored as lowercase punycode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_authorities_hostname_associations#hostnames CertificateAuthoritiesHostnameAssociations#hostnames}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_authorities_hostname_associations#hostnames | CertificateAuthoritiesHostnameAssociations#hostnames}
 
 ---
 
@@ -958,7 +960,7 @@ The UUID for a certificate that was uploaded to the mTLS Certificate Management 
 
 If no mtls_certificate_id is given, the hostnames will be associated to your active Cloudflare Managed CA.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_authorities_hostname_associations#mtls_certificate_id CertificateAuthoritiesHostnameAssociations#mtls_certificate_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_authorities_hostname_associations#mtls_certificate_id | CertificateAuthoritiesHostnameAssociations#mtls_certificate_id}
 
 ---
 

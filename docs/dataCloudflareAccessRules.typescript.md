@@ -4,7 +4,9 @@
 
 ### DataCloudflareAccessRules <a name="DataCloudflareAccessRules" id="@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRules"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules cloudflare_access_rules}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules | cloudflare_access_rules}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRules.Initializer"></a>
 
@@ -498,7 +500,7 @@ The construct id used in the generated config for the DataCloudflareAccessRules 
 
 The id of the existing DataCloudflareAccessRules that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -902,7 +904,7 @@ const dataCloudflareAccessRulesConfig: dataCloudflareAccessRules.DataCloudflareA
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesConfig.property.accountId">accountId</a></code> | <code>string</code> | The Account ID to use for this endpoint. Mutually exclusive with the Zone ID. |
-| <code><a href="#@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesConfig.property.configuration">configuration</a></code> | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesConfiguration">DataCloudflareAccessRulesConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#configuration DataCloudflareAccessRules#configuration}. |
+| <code><a href="#@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesConfig.property.configuration">configuration</a></code> | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesConfiguration">DataCloudflareAccessRulesConfiguration</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#configuration \| DataCloudflareAccessRules#configuration}. |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesConfig.property.direction">direction</a></code> | <code>string</code> | Defines the direction used to sort returned rules. Available values: "asc", "desc". |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesConfig.property.match">match</a></code> | <code>string</code> | Defines the search requirements. |
 | <code><a href="#@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesConfig.property.maxItems">maxItems</a></code> | <code>number</code> | Max items to fetch, default: 1000. |
@@ -993,7 +995,7 @@ public readonly accountId: string;
 
 The Account ID to use for this endpoint. Mutually exclusive with the Zone ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#account_id DataCloudflareAccessRules#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#account_id | DataCloudflareAccessRules#account_id}
 
 ---
 
@@ -1005,7 +1007,7 @@ public readonly configuration: DataCloudflareAccessRulesConfiguration;
 
 - *Type:* <a href="#@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesConfiguration">DataCloudflareAccessRulesConfiguration</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#configuration DataCloudflareAccessRules#configuration}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#configuration | DataCloudflareAccessRules#configuration}.
 
 ---
 
@@ -1019,7 +1021,7 @@ public readonly direction: string;
 
 Defines the direction used to sort returned rules. Available values: "asc", "desc".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#direction DataCloudflareAccessRules#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#direction | DataCloudflareAccessRules#direction}
 
 ---
 
@@ -1036,7 +1038,7 @@ Defines the search requirements.
 When set to `all`, all the search requirements must match. When set to `any`, only one of the search requirements has to match.
 Available values: "any", "all".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#match DataCloudflareAccessRules#match}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#match | DataCloudflareAccessRules#match}
 
 ---
 
@@ -1050,7 +1052,7 @@ public readonly maxItems: number;
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#max_items DataCloudflareAccessRules#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#max_items | DataCloudflareAccessRules#max_items}
 
 ---
 
@@ -1064,7 +1066,7 @@ public readonly mode: string;
 
 The action to apply to a matched request. Available values: "block", "challenge", "whitelist", "js_challenge", "managed_challenge".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#mode DataCloudflareAccessRules#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#mode | DataCloudflareAccessRules#mode}
 
 ---
 
@@ -1080,7 +1082,7 @@ Defines the string to search for in the notes of existing IP Access rules.
 
 Notes: For example, the string 'attack' would match IP Access rules with notes 'Attack 26/02' and 'Attack 27/02'. The search is case insensitive.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#notes DataCloudflareAccessRules#notes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#notes | DataCloudflareAccessRules#notes}
 
 ---
 
@@ -1094,7 +1096,7 @@ public readonly order: string;
 
 Defines the field used to sort returned rules. Available values: "configuration.target", "configuration.value", "mode".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#order DataCloudflareAccessRules#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#order | DataCloudflareAccessRules#order}
 
 ---
 
@@ -1108,7 +1110,7 @@ public readonly zoneId: string;
 
 The Zone ID to use for this endpoint. Mutually exclusive with the Account ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#zone_id DataCloudflareAccessRules#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#zone_id | DataCloudflareAccessRules#zone_id}
 
 ---
 
@@ -1141,7 +1143,7 @@ public readonly target: string;
 
 Defines the target to search in existing rules. Available values: "ip", "ip_range", "asn", "country".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#target DataCloudflareAccessRules#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#target | DataCloudflareAccessRules#target}
 
 ---
 
@@ -1155,7 +1157,7 @@ public readonly value: string;
 
 Defines the target value to search for in existing rules: an IP address, an IP address range, or a country code, depending on the provided `configuration.target`. Notes: You can search for a single IPv4 address, an IP address range with a subnet of '/16' or '/24', or a two-letter ISO-3166-1 alpha-2 country code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#value DataCloudflareAccessRules#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/access_rules#value | DataCloudflareAccessRules#value}
 
 ---
 
@@ -1195,6 +1197,8 @@ const dataCloudflareAccessRulesResultScope: dataCloudflareAccessRules.DataCloudf
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataCloudflareAccessRulesConfigurationOutputReference <a name="DataCloudflareAccessRulesConfigurationOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesConfigurationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesConfigurationOutputReference.Initializer"></a>
 
@@ -1503,6 +1507,8 @@ public readonly internalValue: IResolvable | DataCloudflareAccessRulesConfigurat
 
 ### DataCloudflareAccessRulesResultConfigurationOutputReference <a name="DataCloudflareAccessRulesResultConfigurationOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesResultConfigurationOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesResultConfigurationOutputReference.Initializer"></a>
 
 ```typescript
@@ -1774,6 +1780,8 @@ public readonly internalValue: DataCloudflareAccessRulesResultConfiguration;
 
 ### DataCloudflareAccessRulesResultList <a name="DataCloudflareAccessRulesResultList" id="@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesResultList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesResultList.Initializer"></a>
 
 ```typescript
@@ -1922,6 +1930,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflareAccessRulesResultOutputReference <a name="DataCloudflareAccessRulesResultOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesResultOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesResultOutputReference.Initializer"></a>
 
@@ -2277,6 +2287,8 @@ public readonly internalValue: DataCloudflareAccessRulesResult;
 
 
 ### DataCloudflareAccessRulesResultScopeOutputReference <a name="DataCloudflareAccessRulesResultScopeOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesResultScopeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccessRules.DataCloudflareAccessRulesResultScopeOutputReference.Initializer"></a>
 

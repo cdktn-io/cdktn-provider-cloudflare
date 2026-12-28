@@ -4,7 +4,9 @@
 
 ### DataCloudflareResourceGroup <a name="DataCloudflareResourceGroup" id="@cdktn/provider-cloudflare.dataCloudflareResourceGroup.DataCloudflareResourceGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/resource_group cloudflare_resource_group}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/resource_group | cloudflare_resource_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareResourceGroup.DataCloudflareResourceGroup.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataCloudflareResourceGrou
 
 The id of the existing DataCloudflareResourceGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/resource_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/resource_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -789,7 +791,7 @@ public readonly accountId: string;
 
 Account identifier tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/resource_group#account_id DataCloudflareResourceGroup#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/resource_group#account_id | DataCloudflareResourceGroup#account_id}
 
 ---
 
@@ -803,7 +805,7 @@ public readonly resourceGroupId: string;
 
 Resource Group identifier tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/resource_group#resource_group_id DataCloudflareResourceGroup#resource_group_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/resource_group#resource_group_id | DataCloudflareResourceGroup#resource_group_id}
 
 ---
 
@@ -843,6 +845,8 @@ const dataCloudflareResourceGroupScopeObjects: dataCloudflareResourceGroup.DataC
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataCloudflareResourceGroupMetaOutputReference <a name="DataCloudflareResourceGroupMetaOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareResourceGroup.DataCloudflareResourceGroupMetaOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareResourceGroup.DataCloudflareResourceGroupMetaOutputReference.Initializer"></a>
 
@@ -1115,6 +1119,8 @@ public readonly internalValue: DataCloudflareResourceGroupMeta;
 
 ### DataCloudflareResourceGroupScopeList <a name="DataCloudflareResourceGroupScopeList" id="@cdktn/provider-cloudflare.dataCloudflareResourceGroup.DataCloudflareResourceGroupScopeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareResourceGroup.DataCloudflareResourceGroupScopeList.Initializer"></a>
 
 ```typescript
@@ -1264,6 +1270,8 @@ public readonly fqn: string;
 
 ### DataCloudflareResourceGroupScopeObjectsList <a name="DataCloudflareResourceGroupScopeObjectsList" id="@cdktn/provider-cloudflare.dataCloudflareResourceGroup.DataCloudflareResourceGroupScopeObjectsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareResourceGroup.DataCloudflareResourceGroupScopeObjectsList.Initializer"></a>
 
 ```typescript
@@ -1412,6 +1420,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflareResourceGroupScopeObjectsOutputReference <a name="DataCloudflareResourceGroupScopeObjectsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareResourceGroup.DataCloudflareResourceGroupScopeObjectsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareResourceGroup.DataCloudflareResourceGroupScopeObjectsOutputReference.Initializer"></a>
 
@@ -1690,6 +1700,8 @@ public readonly internalValue: DataCloudflareResourceGroupScopeObjects;
 
 
 ### DataCloudflareResourceGroupScopeOutputReference <a name="DataCloudflareResourceGroupScopeOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareResourceGroup.DataCloudflareResourceGroupScopeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareResourceGroup.DataCloudflareResourceGroupScopeOutputReference.Initializer"></a>
 

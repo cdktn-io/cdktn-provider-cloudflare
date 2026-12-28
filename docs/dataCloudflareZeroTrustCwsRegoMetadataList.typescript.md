@@ -4,7 +4,9 @@
 
 ### DataCloudflareZeroTrustCwsRegoMetadataList <a name="DataCloudflareZeroTrustCwsRegoMetadataList" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsRegoMetadataList.DataCloudflareZeroTrustCwsRegoMetadataList"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list cloudflare_zero_trust_cws_rego_metadata_list}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list | cloudflare_zero_trust_cws_rego_metadata_list}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsRegoMetadataList.DataCloudflareZeroTrustCwsRegoMetadataList.Initializer"></a>
 
@@ -457,7 +459,7 @@ The construct id used in the generated config for the DataCloudflareZeroTrustCws
 
 The id of the existing DataCloudflareZeroTrustCwsRegoMetadataList that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -883,7 +885,7 @@ public readonly accountId: string;
 
 Cloudflare account ID (32-character hexadecimal string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#account_id DataCloudflareZeroTrustCwsRegoMetadataList#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#account_id | DataCloudflareZeroTrustCwsRegoMetadataList#account_id}
 
 ---
 
@@ -897,7 +899,7 @@ public readonly direction: string;
 
 Sort direction (default: asc) Available values: "asc", "desc".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#direction DataCloudflareZeroTrustCwsRegoMetadataList#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#direction | DataCloudflareZeroTrustCwsRegoMetadataList#direction}
 
 ---
 
@@ -911,7 +913,7 @@ public readonly importPath: string;
 
 Filter by import path (case-sensitive literal substring match).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#import_path DataCloudflareZeroTrustCwsRegoMetadataList#import_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#import_path | DataCloudflareZeroTrustCwsRegoMetadataList#import_path}
 
 ---
 
@@ -925,7 +927,7 @@ public readonly maxItems: number;
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#max_items DataCloudflareZeroTrustCwsRegoMetadataList#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#max_items | DataCloudflareZeroTrustCwsRegoMetadataList#max_items}
 
 ---
 
@@ -939,7 +941,7 @@ public readonly name: string;
 
 Filter by rego metadata name (case-insensitive substring match).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#name DataCloudflareZeroTrustCwsRegoMetadataList#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#name | DataCloudflareZeroTrustCwsRegoMetadataList#name}
 
 ---
 
@@ -953,7 +955,7 @@ public readonly order: string;
 
 Field to order results by (default: created_at) Available values: "name", "created_at", "updated_at".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#order DataCloudflareZeroTrustCwsRegoMetadataList#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_rego_metadata_list#order | DataCloudflareZeroTrustCwsRegoMetadataList#order}
 
 ---
 
@@ -971,6 +973,8 @@ const dataCloudflareZeroTrustCwsRegoMetadataListResult: dataCloudflareZeroTrustC
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataCloudflareZeroTrustCwsRegoMetadataListResultList <a name="DataCloudflareZeroTrustCwsRegoMetadataListResultList" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsRegoMetadataList.DataCloudflareZeroTrustCwsRegoMetadataListResultList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsRegoMetadataList.DataCloudflareZeroTrustCwsRegoMetadataListResultList.Initializer"></a>
 
@@ -1120,6 +1124,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflareZeroTrustCwsRegoMetadataListResultOutputReference <a name="DataCloudflareZeroTrustCwsRegoMetadataListResultOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsRegoMetadataList.DataCloudflareZeroTrustCwsRegoMetadataListResultOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsRegoMetadataList.DataCloudflareZeroTrustCwsRegoMetadataListResultOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### PagesProject <a name="PagesProject" id="@cdktn/provider-cloudflare.pagesProject.PagesProject"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project cloudflare_pages_project}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project | cloudflare_pages_project}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProject.Initializer"></a>
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#account_id PagesProject#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#account_id | PagesProject#account_id}
 
 ---
 
@@ -128,7 +130,7 @@ Name for the Pages project.
 
 Must begin with a lowercase letter or digit and contain only lowercase letters, digits, and hyphens.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#name PagesProject#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#name | PagesProject#name}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Production branch of the project. Used to identify production deployments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production_branch PagesProject#production_branch}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production_branch | PagesProject#production_branch}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Configs for the project build process.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_config PagesProject#build_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_config | PagesProject#build_config}
 
 ---
 
@@ -158,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Configs for deployments in a project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#deployment_configs PagesProject#deployment_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#deployment_configs | PagesProject#deployment_configs}
 
 ---
 
@@ -168,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Configs for the project source control.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#source PagesProject#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#source | PagesProject#source}
 
 ---
 
@@ -615,7 +617,7 @@ def put_build_config(
 
 Enable build caching for the project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_caching PagesProject#build_caching}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_caching | PagesProject#build_caching}
 
 ---
 
@@ -625,7 +627,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Command used to build project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_command PagesProject#build_command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_command | PagesProject#build_command}
 
 ---
 
@@ -635,7 +637,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Output directory of the build.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#destination_dir PagesProject#destination_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#destination_dir | PagesProject#destination_dir}
 
 ---
 
@@ -645,7 +647,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Directory to run the command.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#root_dir PagesProject#root_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#root_dir | PagesProject#root_dir}
 
 ---
 
@@ -655,7 +657,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 The classifying tag for analytics.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#web_analytics_tag PagesProject#web_analytics_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#web_analytics_tag | PagesProject#web_analytics_tag}
 
 ---
 
@@ -665,7 +667,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 The auth token for analytics.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#web_analytics_token PagesProject#web_analytics_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#web_analytics_token | PagesProject#web_analytics_token}
 
 ---
 
@@ -684,7 +686,7 @@ def put_deployment_configs(
 
 Configs for preview deploys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview PagesProject#preview}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview | PagesProject#preview}
 
 ---
 
@@ -694,7 +696,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Configs for production deploys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production PagesProject#production}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production | PagesProject#production}
 
 ---
 
@@ -711,7 +713,7 @@ def put_source(
 
 - *Type:* <a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectSourceConfig">PagesProjectSourceConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#config PagesProject#config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#config | PagesProject#config}.
 
 ---
 
@@ -721,7 +723,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 The source control management provider. Available values: "github", "gitlab".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#type PagesProject#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#type | PagesProject#type}
 
 ---
 
@@ -857,7 +859,7 @@ The construct id used in the generated config for the PagesProject to import.
 
 The id of the existing PagesProject that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1356,7 +1358,7 @@ build_caching: bool | IResolvable
 
 Enable build caching for the project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_caching PagesProject#build_caching}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_caching | PagesProject#build_caching}
 
 ---
 
@@ -1370,7 +1372,7 @@ build_command: str
 
 Command used to build project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_command PagesProject#build_command}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_command | PagesProject#build_command}
 
 ---
 
@@ -1384,7 +1386,7 @@ destination_dir: str
 
 Output directory of the build.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#destination_dir PagesProject#destination_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#destination_dir | PagesProject#destination_dir}
 
 ---
 
@@ -1398,7 +1400,7 @@ root_dir: str
 
 Directory to run the command.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#root_dir PagesProject#root_dir}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#root_dir | PagesProject#root_dir}
 
 ---
 
@@ -1412,7 +1414,7 @@ web_analytics_tag: str
 
 The classifying tag for analytics.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#web_analytics_tag PagesProject#web_analytics_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#web_analytics_tag | PagesProject#web_analytics_tag}
 
 ---
 
@@ -1426,7 +1428,7 @@ web_analytics_token: str
 
 The auth token for analytics.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#web_analytics_token PagesProject#web_analytics_token}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#web_analytics_token | PagesProject#web_analytics_token}
 
 ---
 
@@ -1664,7 +1666,7 @@ account_id: str
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#account_id PagesProject#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#account_id | PagesProject#account_id}
 
 ---
 
@@ -1680,7 +1682,7 @@ Name for the Pages project.
 
 Must begin with a lowercase letter or digit and contain only lowercase letters, digits, and hyphens.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#name PagesProject#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#name | PagesProject#name}
 
 ---
 
@@ -1694,7 +1696,7 @@ production_branch: str
 
 Production branch of the project. Used to identify production deployments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production_branch PagesProject#production_branch}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production_branch | PagesProject#production_branch}
 
 ---
 
@@ -1708,7 +1710,7 @@ build_config: PagesProjectBuildConfig
 
 Configs for the project build process.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_config PagesProject#build_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_config | PagesProject#build_config}
 
 ---
 
@@ -1722,7 +1724,7 @@ deployment_configs: PagesProjectDeploymentConfigs
 
 Configs for deployments in a project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#deployment_configs PagesProject#deployment_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#deployment_configs | PagesProject#deployment_configs}
 
 ---
 
@@ -1736,7 +1738,7 @@ source: PagesProjectSource
 
 Configs for the project source control.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#source PagesProject#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#source | PagesProject#source}
 
 ---
 
@@ -1772,7 +1774,7 @@ preview: PagesProjectDeploymentConfigsPreview
 
 Configs for preview deploys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview PagesProject#preview}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview | PagesProject#preview}
 
 ---
 
@@ -1786,7 +1788,7 @@ production: PagesProjectDeploymentConfigsProduction
 
 Configs for production deploys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production PagesProject#production}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production | PagesProject#production}
 
 ---
 
@@ -1862,7 +1864,7 @@ ai_bindings: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPreviewAi
 
 Constellation bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#ai_bindings PagesProject#ai_bindings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#ai_bindings | PagesProject#ai_bindings}
 
 ---
 
@@ -1876,7 +1878,7 @@ always_use_latest_compatibility_date: bool | IResolvable
 
 Whether to always use the latest compatibility date for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#always_use_latest_compatibility_date PagesProject#always_use_latest_compatibility_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#always_use_latest_compatibility_date | PagesProject#always_use_latest_compatibility_date}
 
 ---
 
@@ -1890,7 +1892,7 @@ analytics_engine_datasets: IResolvable | typing.Mapping[PagesProjectDeploymentCo
 
 Analytics Engine bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#analytics_engine_datasets PagesProject#analytics_engine_datasets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#analytics_engine_datasets | PagesProject#analytics_engine_datasets}
 
 ---
 
@@ -1904,7 +1906,7 @@ browsers: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPreviewBrows
 
 Browser bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#browsers PagesProject#browsers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#browsers | PagesProject#browsers}
 
 ---
 
@@ -1920,7 +1922,7 @@ The major version of the build image to use for Pages Functions.
 
 Version 1 is retired and its projects are moved to version 3. Once a project's builds have been moved, a request that sets version 1 is rejected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_image_major_version PagesProject#build_image_major_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_image_major_version | PagesProject#build_image_major_version}
 
 ---
 
@@ -1934,7 +1936,7 @@ compatibility_date: str
 
 Compatibility date used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_date PagesProject#compatibility_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_date | PagesProject#compatibility_date}
 
 ---
 
@@ -1948,7 +1950,7 @@ compatibility_flags: typing.List[str]
 
 Compatibility flags used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_flags PagesProject#compatibility_flags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_flags | PagesProject#compatibility_flags}
 
 ---
 
@@ -1962,7 +1964,7 @@ d1_databases: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPreviewD
 
 D1 databases used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#d1_databases PagesProject#d1_databases}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#d1_databases | PagesProject#d1_databases}
 
 ---
 
@@ -1976,7 +1978,7 @@ durable_object_namespaces: IResolvable | typing.Mapping[PagesProjectDeploymentCo
 
 Durable Object namespaces used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#durable_object_namespaces PagesProject#durable_object_namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#durable_object_namespaces | PagesProject#durable_object_namespaces}
 
 ---
 
@@ -1990,7 +1992,7 @@ env_vars: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPreviewEnvVa
 
 Environment variables used for builds and Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#env_vars PagesProject#env_vars}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#env_vars | PagesProject#env_vars}
 
 ---
 
@@ -2004,7 +2006,7 @@ fail_open: bool | IResolvable
 
 Whether to fail open when the deployment config cannot be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#fail_open PagesProject#fail_open}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#fail_open | PagesProject#fail_open}
 
 ---
 
@@ -2018,7 +2020,7 @@ hyperdrive_bindings: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsP
 
 Hyperdrive bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#hyperdrive_bindings PagesProject#hyperdrive_bindings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#hyperdrive_bindings | PagesProject#hyperdrive_bindings}
 
 ---
 
@@ -2032,7 +2034,7 @@ kv_namespaces: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPreview
 
 KV namespaces used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#kv_namespaces PagesProject#kv_namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#kv_namespaces | PagesProject#kv_namespaces}
 
 ---
 
@@ -2046,7 +2048,7 @@ limits: PagesProjectDeploymentConfigsPreviewLimits
 
 Limits for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#limits PagesProject#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#limits | PagesProject#limits}
 
 ---
 
@@ -2060,7 +2062,7 @@ mtls_certificates: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPre
 
 mTLS bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mtls_certificates PagesProject#mtls_certificates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mtls_certificates | PagesProject#mtls_certificates}
 
 ---
 
@@ -2074,7 +2076,7 @@ placement: PagesProjectDeploymentConfigsPreviewPlacement
 
 Placement setting used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#placement PagesProject#placement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#placement | PagesProject#placement}
 
 ---
 
@@ -2088,7 +2090,7 @@ queue_producers: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPrevi
 
 Queue Producer bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#queue_producers PagesProject#queue_producers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#queue_producers | PagesProject#queue_producers}
 
 ---
 
@@ -2102,7 +2104,7 @@ r2_buckets: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPreviewR2B
 
 R2 buckets used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#r2_buckets PagesProject#r2_buckets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#r2_buckets | PagesProject#r2_buckets}
 
 ---
 
@@ -2116,7 +2118,7 @@ services: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPreviewServi
 
 Services used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#services PagesProject#services}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#services | PagesProject#services}
 
 ---
 
@@ -2130,7 +2132,7 @@ usage_model: str
 
 The usage model for Pages Functions. Available values: "standard", "bundled", "unbound".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#usage_model PagesProject#usage_model}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#usage_model | PagesProject#usage_model}
 
 ---
 
@@ -2144,7 +2146,7 @@ vectorize_bindings: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPr
 
 Vectorize bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#vectorize_bindings PagesProject#vectorize_bindings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#vectorize_bindings | PagesProject#vectorize_bindings}
 
 ---
 
@@ -2158,7 +2160,7 @@ wrangler_config_hash: str
 
 Hash of the Wrangler configuration used for the deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#wrangler_config_hash PagesProject#wrangler_config_hash}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#wrangler_config_hash | PagesProject#wrangler_config_hash}
 
 ---
 
@@ -2178,7 +2180,7 @@ pagesProject.PagesProjectDeploymentConfigsPreviewAiBindings(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewAiBindings.property.projectId">project_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#project_id PagesProject#project_id}. |
+| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewAiBindings.property.projectId">project_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#project_id \| PagesProject#project_id}. |
 
 ---
 
@@ -2190,7 +2192,7 @@ project_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#project_id PagesProject#project_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#project_id | PagesProject#project_id}.
 
 ---
 
@@ -2224,7 +2226,7 @@ dataset: str
 
 Name of the dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#dataset PagesProject#dataset}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#dataset | PagesProject#dataset}
 
 ---
 
@@ -2269,7 +2271,7 @@ id: str
 
 UUID of the D1 database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#id PagesProject#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#id | PagesProject#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2306,7 +2308,7 @@ namespace_id: str
 
 ID of the Durable Object namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#namespace_id PagesProject#namespace_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#namespace_id | PagesProject#namespace_id}
 
 ---
 
@@ -2342,7 +2344,7 @@ type: str
 
 Available values: "plain_text", "secret_text".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#type PagesProject#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#type | PagesProject#type}
 
 ---
 
@@ -2358,7 +2360,7 @@ For `type: plain_text`: Environment variable value.
 
 For `type: secret_text`: Secret value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#value PagesProject#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#value | PagesProject#value}
 
 ---
 
@@ -2378,7 +2380,7 @@ pagesProject.PagesProjectDeploymentConfigsPreviewHyperdriveBindings(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewHyperdriveBindings.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#id PagesProject#id}. |
+| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewHyperdriveBindings.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#id \| PagesProject#id}. |
 
 ---
 
@@ -2390,7 +2392,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#id PagesProject#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#id | PagesProject#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2427,7 +2429,7 @@ namespace_id: str
 
 ID of the KV namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#namespace_id PagesProject#namespace_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#namespace_id | PagesProject#namespace_id}
 
 ---
 
@@ -2461,7 +2463,7 @@ cpu_ms: typing.Union[int, float]
 
 CPU time limit in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#cpu_ms PagesProject#cpu_ms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#cpu_ms | PagesProject#cpu_ms}
 
 ---
 
@@ -2481,7 +2483,7 @@ pagesProject.PagesProjectDeploymentConfigsPreviewMtlsCertificates(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewMtlsCertificates.property.certificateId">certificate_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#certificate_id PagesProject#certificate_id}. |
+| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewMtlsCertificates.property.certificateId">certificate_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#certificate_id \| PagesProject#certificate_id}. |
 
 ---
 
@@ -2493,7 +2495,7 @@ certificate_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#certificate_id PagesProject#certificate_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#certificate_id | PagesProject#certificate_id}.
 
 ---
 
@@ -2527,7 +2529,7 @@ mode: str
 
 Placement mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mode PagesProject#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mode | PagesProject#mode}
 
 ---
 
@@ -2561,7 +2563,7 @@ name: str
 
 Name of the Queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#name PagesProject#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#name | PagesProject#name}
 
 ---
 
@@ -2597,7 +2599,7 @@ name: str
 
 Name of the R2 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#name PagesProject#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#name | PagesProject#name}
 
 ---
 
@@ -2611,7 +2613,7 @@ jurisdiction: str
 
 Jurisdiction of the R2 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#jurisdiction PagesProject#jurisdiction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#jurisdiction | PagesProject#jurisdiction}
 
 ---
 
@@ -2649,7 +2651,7 @@ service: str
 
 The Service name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#service PagesProject#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#service | PagesProject#service}
 
 ---
 
@@ -2663,7 +2665,7 @@ entrypoint: str
 
 The entrypoint to bind to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#entrypoint PagesProject#entrypoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#entrypoint | PagesProject#entrypoint}
 
 ---
 
@@ -2677,7 +2679,7 @@ environment: str
 
 The Service environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#environment PagesProject#environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#environment | PagesProject#environment}
 
 ---
 
@@ -2697,7 +2699,7 @@ pagesProject.PagesProjectDeploymentConfigsPreviewVectorizeBindings(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewVectorizeBindings.property.indexName">index_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#index_name PagesProject#index_name}. |
+| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewVectorizeBindings.property.indexName">index_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#index_name \| PagesProject#index_name}. |
 
 ---
 
@@ -2709,7 +2711,7 @@ index_name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#index_name PagesProject#index_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#index_name | PagesProject#index_name}.
 
 ---
 
@@ -2785,7 +2787,7 @@ ai_bindings: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProductio
 
 Constellation bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#ai_bindings PagesProject#ai_bindings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#ai_bindings | PagesProject#ai_bindings}
 
 ---
 
@@ -2799,7 +2801,7 @@ always_use_latest_compatibility_date: bool | IResolvable
 
 Whether to always use the latest compatibility date for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#always_use_latest_compatibility_date PagesProject#always_use_latest_compatibility_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#always_use_latest_compatibility_date | PagesProject#always_use_latest_compatibility_date}
 
 ---
 
@@ -2813,7 +2815,7 @@ analytics_engine_datasets: IResolvable | typing.Mapping[PagesProjectDeploymentCo
 
 Analytics Engine bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#analytics_engine_datasets PagesProject#analytics_engine_datasets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#analytics_engine_datasets | PagesProject#analytics_engine_datasets}
 
 ---
 
@@ -2827,7 +2829,7 @@ browsers: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProductionBr
 
 Browser bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#browsers PagesProject#browsers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#browsers | PagesProject#browsers}
 
 ---
 
@@ -2843,7 +2845,7 @@ The major version of the build image to use for Pages Functions.
 
 Version 1 is retired and its projects are moved to version 3. Once a project's builds have been moved, a request that sets version 1 is rejected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_image_major_version PagesProject#build_image_major_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_image_major_version | PagesProject#build_image_major_version}
 
 ---
 
@@ -2857,7 +2859,7 @@ compatibility_date: str
 
 Compatibility date used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_date PagesProject#compatibility_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_date | PagesProject#compatibility_date}
 
 ---
 
@@ -2871,7 +2873,7 @@ compatibility_flags: typing.List[str]
 
 Compatibility flags used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_flags PagesProject#compatibility_flags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_flags | PagesProject#compatibility_flags}
 
 ---
 
@@ -2885,7 +2887,7 @@ d1_databases: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProducti
 
 D1 databases used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#d1_databases PagesProject#d1_databases}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#d1_databases | PagesProject#d1_databases}
 
 ---
 
@@ -2899,7 +2901,7 @@ durable_object_namespaces: IResolvable | typing.Mapping[PagesProjectDeploymentCo
 
 Durable Object namespaces used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#durable_object_namespaces PagesProject#durable_object_namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#durable_object_namespaces | PagesProject#durable_object_namespaces}
 
 ---
 
@@ -2913,7 +2915,7 @@ env_vars: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProductionEn
 
 Environment variables used for builds and Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#env_vars PagesProject#env_vars}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#env_vars | PagesProject#env_vars}
 
 ---
 
@@ -2927,7 +2929,7 @@ fail_open: bool | IResolvable
 
 Whether to fail open when the deployment config cannot be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#fail_open PagesProject#fail_open}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#fail_open | PagesProject#fail_open}
 
 ---
 
@@ -2941,7 +2943,7 @@ hyperdrive_bindings: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsP
 
 Hyperdrive bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#hyperdrive_bindings PagesProject#hyperdrive_bindings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#hyperdrive_bindings | PagesProject#hyperdrive_bindings}
 
 ---
 
@@ -2955,7 +2957,7 @@ kv_namespaces: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProduct
 
 KV namespaces used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#kv_namespaces PagesProject#kv_namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#kv_namespaces | PagesProject#kv_namespaces}
 
 ---
 
@@ -2969,7 +2971,7 @@ limits: PagesProjectDeploymentConfigsProductionLimits
 
 Limits for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#limits PagesProject#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#limits | PagesProject#limits}
 
 ---
 
@@ -2983,7 +2985,7 @@ mtls_certificates: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPro
 
 mTLS bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mtls_certificates PagesProject#mtls_certificates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mtls_certificates | PagesProject#mtls_certificates}
 
 ---
 
@@ -2997,7 +2999,7 @@ placement: PagesProjectDeploymentConfigsProductionPlacement
 
 Placement setting used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#placement PagesProject#placement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#placement | PagesProject#placement}
 
 ---
 
@@ -3011,7 +3013,7 @@ queue_producers: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProdu
 
 Queue Producer bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#queue_producers PagesProject#queue_producers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#queue_producers | PagesProject#queue_producers}
 
 ---
 
@@ -3025,7 +3027,7 @@ r2_buckets: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProduction
 
 R2 buckets used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#r2_buckets PagesProject#r2_buckets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#r2_buckets | PagesProject#r2_buckets}
 
 ---
 
@@ -3039,7 +3041,7 @@ services: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProductionSe
 
 Services used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#services PagesProject#services}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#services | PagesProject#services}
 
 ---
 
@@ -3053,7 +3055,7 @@ usage_model: str
 
 The usage model for Pages Functions. Available values: "standard", "bundled", "unbound".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#usage_model PagesProject#usage_model}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#usage_model | PagesProject#usage_model}
 
 ---
 
@@ -3067,7 +3069,7 @@ vectorize_bindings: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPr
 
 Vectorize bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#vectorize_bindings PagesProject#vectorize_bindings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#vectorize_bindings | PagesProject#vectorize_bindings}
 
 ---
 
@@ -3081,7 +3083,7 @@ wrangler_config_hash: str
 
 Hash of the Wrangler configuration used for the deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#wrangler_config_hash PagesProject#wrangler_config_hash}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#wrangler_config_hash | PagesProject#wrangler_config_hash}
 
 ---
 
@@ -3101,7 +3103,7 @@ pagesProject.PagesProjectDeploymentConfigsProductionAiBindings(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionAiBindings.property.projectId">project_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#project_id PagesProject#project_id}. |
+| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionAiBindings.property.projectId">project_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#project_id \| PagesProject#project_id}. |
 
 ---
 
@@ -3113,7 +3115,7 @@ project_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#project_id PagesProject#project_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#project_id | PagesProject#project_id}.
 
 ---
 
@@ -3147,7 +3149,7 @@ dataset: str
 
 Name of the dataset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#dataset PagesProject#dataset}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#dataset | PagesProject#dataset}
 
 ---
 
@@ -3192,7 +3194,7 @@ id: str
 
 UUID of the D1 database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#id PagesProject#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#id | PagesProject#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -3229,7 +3231,7 @@ namespace_id: str
 
 ID of the Durable Object namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#namespace_id PagesProject#namespace_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#namespace_id | PagesProject#namespace_id}
 
 ---
 
@@ -3265,7 +3267,7 @@ type: str
 
 Available values: "plain_text", "secret_text".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#type PagesProject#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#type | PagesProject#type}
 
 ---
 
@@ -3281,7 +3283,7 @@ For `type: plain_text`: Environment variable value.
 
 For `type: secret_text`: Secret value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#value PagesProject#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#value | PagesProject#value}
 
 ---
 
@@ -3301,7 +3303,7 @@ pagesProject.PagesProjectDeploymentConfigsProductionHyperdriveBindings(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionHyperdriveBindings.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#id PagesProject#id}. |
+| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionHyperdriveBindings.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#id \| PagesProject#id}. |
 
 ---
 
@@ -3313,7 +3315,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#id PagesProject#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#id | PagesProject#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -3350,7 +3352,7 @@ namespace_id: str
 
 ID of the KV namespace.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#namespace_id PagesProject#namespace_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#namespace_id | PagesProject#namespace_id}
 
 ---
 
@@ -3384,7 +3386,7 @@ cpu_ms: typing.Union[int, float]
 
 CPU time limit in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#cpu_ms PagesProject#cpu_ms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#cpu_ms | PagesProject#cpu_ms}
 
 ---
 
@@ -3404,7 +3406,7 @@ pagesProject.PagesProjectDeploymentConfigsProductionMtlsCertificates(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionMtlsCertificates.property.certificateId">certificate_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#certificate_id PagesProject#certificate_id}. |
+| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionMtlsCertificates.property.certificateId">certificate_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#certificate_id \| PagesProject#certificate_id}. |
 
 ---
 
@@ -3416,7 +3418,7 @@ certificate_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#certificate_id PagesProject#certificate_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#certificate_id | PagesProject#certificate_id}.
 
 ---
 
@@ -3450,7 +3452,7 @@ mode: str
 
 Placement mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mode PagesProject#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mode | PagesProject#mode}
 
 ---
 
@@ -3484,7 +3486,7 @@ name: str
 
 Name of the Queue.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#name PagesProject#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#name | PagesProject#name}
 
 ---
 
@@ -3520,7 +3522,7 @@ name: str
 
 Name of the R2 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#name PagesProject#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#name | PagesProject#name}
 
 ---
 
@@ -3534,7 +3536,7 @@ jurisdiction: str
 
 Jurisdiction of the R2 bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#jurisdiction PagesProject#jurisdiction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#jurisdiction | PagesProject#jurisdiction}
 
 ---
 
@@ -3572,7 +3574,7 @@ service: str
 
 The Service name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#service PagesProject#service}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#service | PagesProject#service}
 
 ---
 
@@ -3586,7 +3588,7 @@ entrypoint: str
 
 The entrypoint to bind to.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#entrypoint PagesProject#entrypoint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#entrypoint | PagesProject#entrypoint}
 
 ---
 
@@ -3600,7 +3602,7 @@ environment: str
 
 The Service environment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#environment PagesProject#environment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#environment | PagesProject#environment}
 
 ---
 
@@ -3620,7 +3622,7 @@ pagesProject.PagesProjectDeploymentConfigsProductionVectorizeBindings(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionVectorizeBindings.property.indexName">index_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#index_name PagesProject#index_name}. |
+| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionVectorizeBindings.property.indexName">index_name</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#index_name \| PagesProject#index_name}. |
 
 ---
 
@@ -3632,7 +3634,7 @@ index_name: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#index_name PagesProject#index_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#index_name | PagesProject#index_name}.
 
 ---
 
@@ -3752,7 +3754,7 @@ pagesProject.PagesProjectSource(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectSource.property.config">config</a></code> | <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectSourceConfig">PagesProjectSourceConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#config PagesProject#config}. |
+| <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectSource.property.config">config</a></code> | <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectSourceConfig">PagesProjectSourceConfig</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#config \| PagesProject#config}. |
 | <code><a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectSource.property.type">type</a></code> | <code>str</code> | The source control management provider. Available values: "github", "gitlab". |
 
 ---
@@ -3765,7 +3767,7 @@ config: PagesProjectSourceConfig
 
 - *Type:* <a href="#@cdktn/provider-cloudflare.pagesProject.PagesProjectSourceConfig">PagesProjectSourceConfig</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#config PagesProject#config}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#config | PagesProject#config}.
 
 ---
 
@@ -3779,7 +3781,7 @@ type: str
 
 The source control management provider. Available values: "github", "gitlab".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#type PagesProject#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#type | PagesProject#type}
 
 ---
 
@@ -3839,7 +3841,7 @@ Whether to enable automatic deployments when pushing to the source repository.
 
 When disabled, no deployments (production or preview) will be triggered automatically.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#deployments_enabled PagesProject#deployments_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#deployments_enabled | PagesProject#deployments_enabled}
 
 ---
 
@@ -3853,7 +3855,7 @@ owner: str
 
 The owner of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#owner PagesProject#owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#owner | PagesProject#owner}
 
 ---
 
@@ -3867,7 +3869,7 @@ owner_id: str
 
 The owner ID of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#owner_id PagesProject#owner_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#owner_id | PagesProject#owner_id}
 
 ---
 
@@ -3881,7 +3883,7 @@ path_excludes: typing.List[str]
 
 A list of paths that should be excluded from triggering a preview deployment. Wildcard syntax (`*`) is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#path_excludes PagesProject#path_excludes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#path_excludes | PagesProject#path_excludes}
 
 ---
 
@@ -3895,7 +3897,7 @@ path_includes: typing.List[str]
 
 A list of paths that should be watched to trigger a preview deployment. Wildcard syntax (`*`) is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#path_includes PagesProject#path_includes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#path_includes | PagesProject#path_includes}
 
 ---
 
@@ -3909,7 +3911,7 @@ pr_comments_enabled: bool | IResolvable
 
 Whether to enable PR comments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#pr_comments_enabled PagesProject#pr_comments_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#pr_comments_enabled | PagesProject#pr_comments_enabled}
 
 ---
 
@@ -3925,7 +3927,7 @@ A list of branches that should not trigger a preview deployment.
 
 Wildcard syntax (`*`) is supported. Must be used with `preview_deployment_setting` set to `custom`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview_branch_excludes PagesProject#preview_branch_excludes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview_branch_excludes | PagesProject#preview_branch_excludes}
 
 ---
 
@@ -3941,7 +3943,7 @@ A list of branches that should trigger a preview deployment.
 
 Wildcard syntax (`*`) is supported. Must be used with `preview_deployment_setting` set to `custom`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview_branch_includes PagesProject#preview_branch_includes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview_branch_includes | PagesProject#preview_branch_includes}
 
 ---
 
@@ -3955,7 +3957,7 @@ preview_deployment_setting: str
 
 Controls whether commits to preview branches trigger a preview deployment. Available values: "all", "none", "custom".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview_deployment_setting PagesProject#preview_deployment_setting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview_deployment_setting | PagesProject#preview_deployment_setting}
 
 ---
 
@@ -3969,7 +3971,7 @@ production_branch: str
 
 The production branch of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production_branch PagesProject#production_branch}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production_branch | PagesProject#production_branch}
 
 ---
 
@@ -3983,7 +3985,7 @@ production_deployments_enabled: bool | IResolvable
 
 Whether to trigger a production deployment on commits to the production branch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production_deployments_enabled PagesProject#production_deployments_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production_deployments_enabled | PagesProject#production_deployments_enabled}
 
 ---
 
@@ -3997,7 +3999,7 @@ repo_id: str
 
 The ID of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#repo_id PagesProject#repo_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#repo_id | PagesProject#repo_id}
 
 ---
 
@@ -4011,13 +4013,15 @@ repo_name: str
 
 The name of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#repo_name PagesProject#repo_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#repo_name | PagesProject#repo_name}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PagesProjectBuildConfigOutputReference <a name="PagesProjectBuildConfigOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectBuildConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectBuildConfigOutputReference.Initializer"></a>
 
@@ -4467,6 +4471,8 @@ internal_value: IResolvable | PagesProjectBuildConfig
 
 ### PagesProjectBuildImageAutoUpgradeOutputReference <a name="PagesProjectBuildImageAutoUpgradeOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectBuildImageAutoUpgradeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectBuildImageAutoUpgradeOutputReference.Initializer"></a>
 
 ```python
@@ -4762,6 +4768,8 @@ internal_value: PagesProjectBuildImageAutoUpgrade
 
 
 ### PagesProjectCanonicalDeploymentBuildConfigOutputReference <a name="PagesProjectCanonicalDeploymentBuildConfigOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentBuildConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentBuildConfigOutputReference.Initializer"></a>
 
@@ -5103,6 +5111,8 @@ internal_value: PagesProjectCanonicalDeploymentBuildConfig
 
 ### PagesProjectCanonicalDeploymentDeploymentTriggerMetadataOutputReference <a name="PagesProjectCanonicalDeploymentDeploymentTriggerMetadataOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentDeploymentTriggerMetadataOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentDeploymentTriggerMetadataOutputReference.Initializer"></a>
 
 ```python
@@ -5421,6 +5431,8 @@ internal_value: PagesProjectCanonicalDeploymentDeploymentTriggerMetadata
 
 ### PagesProjectCanonicalDeploymentDeploymentTriggerOutputReference <a name="PagesProjectCanonicalDeploymentDeploymentTriggerOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentDeploymentTriggerOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentDeploymentTriggerOutputReference.Initializer"></a>
 
 ```python
@@ -5717,6 +5729,8 @@ internal_value: PagesProjectCanonicalDeploymentDeploymentTrigger
 
 ### PagesProjectCanonicalDeploymentEnvVarsMap <a name="PagesProjectCanonicalDeploymentEnvVarsMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentEnvVarsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentEnvVarsMap.Initializer"></a>
 
 ```python
@@ -5861,6 +5875,8 @@ fqn: str
 
 
 ### PagesProjectCanonicalDeploymentEnvVarsOutputReference <a name="PagesProjectCanonicalDeploymentEnvVarsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentEnvVarsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentEnvVarsOutputReference.Initializer"></a>
 
@@ -6167,6 +6183,8 @@ internal_value: PagesProjectCanonicalDeploymentEnvVars
 
 
 ### PagesProjectCanonicalDeploymentLatestStageOutputReference <a name="PagesProjectCanonicalDeploymentLatestStageOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentLatestStageOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentLatestStageOutputReference.Initializer"></a>
 
@@ -6485,6 +6503,8 @@ internal_value: PagesProjectCanonicalDeploymentLatestStage
 
 
 ### PagesProjectCanonicalDeploymentOutputReference <a name="PagesProjectCanonicalDeploymentOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentOutputReference.Initializer"></a>
 
@@ -6947,6 +6967,8 @@ internal_value: PagesProjectCanonicalDeployment
 
 ### PagesProjectCanonicalDeploymentSourceConfigOutputReference <a name="PagesProjectCanonicalDeploymentSourceConfigOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentSourceConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentSourceConfigOutputReference.Initializer"></a>
 
 ```python
@@ -7364,6 +7386,8 @@ internal_value: PagesProjectCanonicalDeploymentSourceConfig
 
 ### PagesProjectCanonicalDeploymentSourceOutputReference <a name="PagesProjectCanonicalDeploymentSourceOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentSourceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentSourceOutputReference.Initializer"></a>
 
 ```python
@@ -7660,6 +7684,8 @@ internal_value: PagesProjectCanonicalDeploymentSource
 
 ### PagesProjectCanonicalDeploymentStagesList <a name="PagesProjectCanonicalDeploymentStagesList" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentStagesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentStagesList.Initializer"></a>
 
 ```python
@@ -7818,6 +7844,8 @@ fqn: str
 
 
 ### PagesProjectCanonicalDeploymentStagesOutputReference <a name="PagesProjectCanonicalDeploymentStagesOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentStagesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectCanonicalDeploymentStagesOutputReference.Initializer"></a>
 
@@ -8157,6 +8185,8 @@ internal_value: PagesProjectCanonicalDeploymentStages
 
 ### PagesProjectDeploymentConfigsOutputReference <a name="PagesProjectDeploymentConfigsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsOutputReference.Initializer"></a>
 
 ```python
@@ -8422,7 +8452,7 @@ def put_preview(
 
 Constellation bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#ai_bindings PagesProject#ai_bindings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#ai_bindings | PagesProject#ai_bindings}
 
 ---
 
@@ -8432,7 +8462,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Whether to always use the latest compatibility date for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#always_use_latest_compatibility_date PagesProject#always_use_latest_compatibility_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#always_use_latest_compatibility_date | PagesProject#always_use_latest_compatibility_date}
 
 ---
 
@@ -8442,7 +8472,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Analytics Engine bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#analytics_engine_datasets PagesProject#analytics_engine_datasets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#analytics_engine_datasets | PagesProject#analytics_engine_datasets}
 
 ---
 
@@ -8452,7 +8482,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Browser bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#browsers PagesProject#browsers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#browsers | PagesProject#browsers}
 
 ---
 
@@ -8464,7 +8494,7 @@ The major version of the build image to use for Pages Functions.
 
 Version 1 is retired and its projects are moved to version 3. Once a project's builds have been moved, a request that sets version 1 is rejected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_image_major_version PagesProject#build_image_major_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_image_major_version | PagesProject#build_image_major_version}
 
 ---
 
@@ -8474,7 +8504,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Compatibility date used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_date PagesProject#compatibility_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_date | PagesProject#compatibility_date}
 
 ---
 
@@ -8484,7 +8514,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Compatibility flags used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_flags PagesProject#compatibility_flags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_flags | PagesProject#compatibility_flags}
 
 ---
 
@@ -8494,7 +8524,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 D1 databases used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#d1_databases PagesProject#d1_databases}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#d1_databases | PagesProject#d1_databases}
 
 ---
 
@@ -8504,7 +8534,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Durable Object namespaces used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#durable_object_namespaces PagesProject#durable_object_namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#durable_object_namespaces | PagesProject#durable_object_namespaces}
 
 ---
 
@@ -8514,7 +8544,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Environment variables used for builds and Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#env_vars PagesProject#env_vars}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#env_vars | PagesProject#env_vars}
 
 ---
 
@@ -8524,7 +8554,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Whether to fail open when the deployment config cannot be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#fail_open PagesProject#fail_open}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#fail_open | PagesProject#fail_open}
 
 ---
 
@@ -8534,7 +8564,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Hyperdrive bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#hyperdrive_bindings PagesProject#hyperdrive_bindings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#hyperdrive_bindings | PagesProject#hyperdrive_bindings}
 
 ---
 
@@ -8544,7 +8574,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 KV namespaces used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#kv_namespaces PagesProject#kv_namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#kv_namespaces | PagesProject#kv_namespaces}
 
 ---
 
@@ -8554,7 +8584,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Limits for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#limits PagesProject#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#limits | PagesProject#limits}
 
 ---
 
@@ -8564,7 +8594,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 mTLS bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mtls_certificates PagesProject#mtls_certificates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mtls_certificates | PagesProject#mtls_certificates}
 
 ---
 
@@ -8574,7 +8604,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Placement setting used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#placement PagesProject#placement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#placement | PagesProject#placement}
 
 ---
 
@@ -8584,7 +8614,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Queue Producer bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#queue_producers PagesProject#queue_producers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#queue_producers | PagesProject#queue_producers}
 
 ---
 
@@ -8594,7 +8624,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 R2 buckets used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#r2_buckets PagesProject#r2_buckets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#r2_buckets | PagesProject#r2_buckets}
 
 ---
 
@@ -8604,7 +8634,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Services used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#services PagesProject#services}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#services | PagesProject#services}
 
 ---
 
@@ -8614,7 +8644,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 The usage model for Pages Functions. Available values: "standard", "bundled", "unbound".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#usage_model PagesProject#usage_model}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#usage_model | PagesProject#usage_model}
 
 ---
 
@@ -8624,7 +8654,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Vectorize bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#vectorize_bindings PagesProject#vectorize_bindings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#vectorize_bindings | PagesProject#vectorize_bindings}
 
 ---
 
@@ -8634,7 +8664,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Hash of the Wrangler configuration used for the deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#wrangler_config_hash PagesProject#wrangler_config_hash}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#wrangler_config_hash | PagesProject#wrangler_config_hash}
 
 ---
 
@@ -8673,7 +8703,7 @@ def put_production(
 
 Constellation bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#ai_bindings PagesProject#ai_bindings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#ai_bindings | PagesProject#ai_bindings}
 
 ---
 
@@ -8683,7 +8713,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Whether to always use the latest compatibility date for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#always_use_latest_compatibility_date PagesProject#always_use_latest_compatibility_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#always_use_latest_compatibility_date | PagesProject#always_use_latest_compatibility_date}
 
 ---
 
@@ -8693,7 +8723,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Analytics Engine bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#analytics_engine_datasets PagesProject#analytics_engine_datasets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#analytics_engine_datasets | PagesProject#analytics_engine_datasets}
 
 ---
 
@@ -8703,7 +8733,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Browser bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#browsers PagesProject#browsers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#browsers | PagesProject#browsers}
 
 ---
 
@@ -8715,7 +8745,7 @@ The major version of the build image to use for Pages Functions.
 
 Version 1 is retired and its projects are moved to version 3. Once a project's builds have been moved, a request that sets version 1 is rejected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_image_major_version PagesProject#build_image_major_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#build_image_major_version | PagesProject#build_image_major_version}
 
 ---
 
@@ -8725,7 +8755,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Compatibility date used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_date PagesProject#compatibility_date}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_date | PagesProject#compatibility_date}
 
 ---
 
@@ -8735,7 +8765,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Compatibility flags used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_flags PagesProject#compatibility_flags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#compatibility_flags | PagesProject#compatibility_flags}
 
 ---
 
@@ -8745,7 +8775,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 D1 databases used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#d1_databases PagesProject#d1_databases}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#d1_databases | PagesProject#d1_databases}
 
 ---
 
@@ -8755,7 +8785,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Durable Object namespaces used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#durable_object_namespaces PagesProject#durable_object_namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#durable_object_namespaces | PagesProject#durable_object_namespaces}
 
 ---
 
@@ -8765,7 +8795,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Environment variables used for builds and Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#env_vars PagesProject#env_vars}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#env_vars | PagesProject#env_vars}
 
 ---
 
@@ -8775,7 +8805,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Whether to fail open when the deployment config cannot be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#fail_open PagesProject#fail_open}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#fail_open | PagesProject#fail_open}
 
 ---
 
@@ -8785,7 +8815,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Hyperdrive bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#hyperdrive_bindings PagesProject#hyperdrive_bindings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#hyperdrive_bindings | PagesProject#hyperdrive_bindings}
 
 ---
 
@@ -8795,7 +8825,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 KV namespaces used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#kv_namespaces PagesProject#kv_namespaces}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#kv_namespaces | PagesProject#kv_namespaces}
 
 ---
 
@@ -8805,7 +8835,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Limits for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#limits PagesProject#limits}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#limits | PagesProject#limits}
 
 ---
 
@@ -8815,7 +8845,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 mTLS bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mtls_certificates PagesProject#mtls_certificates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mtls_certificates | PagesProject#mtls_certificates}
 
 ---
 
@@ -8825,7 +8855,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Placement setting used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#placement PagesProject#placement}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#placement | PagesProject#placement}
 
 ---
 
@@ -8835,7 +8865,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Queue Producer bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#queue_producers PagesProject#queue_producers}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#queue_producers | PagesProject#queue_producers}
 
 ---
 
@@ -8845,7 +8875,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 R2 buckets used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#r2_buckets PagesProject#r2_buckets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#r2_buckets | PagesProject#r2_buckets}
 
 ---
 
@@ -8855,7 +8885,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Services used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#services PagesProject#services}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#services | PagesProject#services}
 
 ---
 
@@ -8865,7 +8895,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 The usage model for Pages Functions. Available values: "standard", "bundled", "unbound".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#usage_model PagesProject#usage_model}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#usage_model | PagesProject#usage_model}
 
 ---
 
@@ -8875,7 +8905,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Vectorize bindings used for Pages Functions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#vectorize_bindings PagesProject#vectorize_bindings}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#vectorize_bindings | PagesProject#vectorize_bindings}
 
 ---
 
@@ -8885,7 +8915,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Hash of the Wrangler configuration used for the deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#wrangler_config_hash PagesProject#wrangler_config_hash}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#wrangler_config_hash | PagesProject#wrangler_config_hash}
 
 ---
 
@@ -8992,6 +9022,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigs
 
 
 ### PagesProjectDeploymentConfigsPreviewAiBindingsMap <a name="PagesProjectDeploymentConfigsPreviewAiBindingsMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewAiBindingsMap"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewAiBindingsMap.Initializer"></a>
 
@@ -9148,6 +9180,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPrevie
 
 
 ### PagesProjectDeploymentConfigsPreviewAiBindingsOutputReference <a name="PagesProjectDeploymentConfigsPreviewAiBindingsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewAiBindingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewAiBindingsOutputReference.Initializer"></a>
 
@@ -9455,6 +9489,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreviewAiBindings
 
 ### PagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsMap <a name="PagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsMap.Initializer"></a>
 
 ```python
@@ -9610,6 +9646,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPrevie
 
 
 ### PagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsOutputReference <a name="PagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsOutputReference.Initializer"></a>
 
@@ -9917,6 +9955,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreviewAnalyticsEngin
 
 ### PagesProjectDeploymentConfigsPreviewBrowsersMap <a name="PagesProjectDeploymentConfigsPreviewBrowsersMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewBrowsersMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewBrowsersMap.Initializer"></a>
 
 ```python
@@ -10072,6 +10112,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPrevie
 
 
 ### PagesProjectDeploymentConfigsPreviewBrowsersOutputReference <a name="PagesProjectDeploymentConfigsPreviewBrowsersOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewBrowsersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewBrowsersOutputReference.Initializer"></a>
 
@@ -10357,6 +10399,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreviewBrowsers
 
 ### PagesProjectDeploymentConfigsPreviewD1DatabasesMap <a name="PagesProjectDeploymentConfigsPreviewD1DatabasesMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewD1DatabasesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewD1DatabasesMap.Initializer"></a>
 
 ```python
@@ -10512,6 +10556,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPrevie
 
 
 ### PagesProjectDeploymentConfigsPreviewD1DatabasesOutputReference <a name="PagesProjectDeploymentConfigsPreviewD1DatabasesOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewD1DatabasesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewD1DatabasesOutputReference.Initializer"></a>
 
@@ -10819,6 +10865,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreviewD1Databases
 
 ### PagesProjectDeploymentConfigsPreviewDurableObjectNamespacesMap <a name="PagesProjectDeploymentConfigsPreviewDurableObjectNamespacesMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewDurableObjectNamespacesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewDurableObjectNamespacesMap.Initializer"></a>
 
 ```python
@@ -10974,6 +11022,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPrevie
 
 
 ### PagesProjectDeploymentConfigsPreviewDurableObjectNamespacesOutputReference <a name="PagesProjectDeploymentConfigsPreviewDurableObjectNamespacesOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewDurableObjectNamespacesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewDurableObjectNamespacesOutputReference.Initializer"></a>
 
@@ -11281,6 +11331,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreviewDurableObjectN
 
 ### PagesProjectDeploymentConfigsPreviewEnvVarsMap <a name="PagesProjectDeploymentConfigsPreviewEnvVarsMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewEnvVarsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewEnvVarsMap.Initializer"></a>
 
 ```python
@@ -11436,6 +11488,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPrevie
 
 
 ### PagesProjectDeploymentConfigsPreviewEnvVarsOutputReference <a name="PagesProjectDeploymentConfigsPreviewEnvVarsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewEnvVarsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewEnvVarsOutputReference.Initializer"></a>
 
@@ -11765,6 +11819,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreviewEnvVars
 
 ### PagesProjectDeploymentConfigsPreviewHyperdriveBindingsMap <a name="PagesProjectDeploymentConfigsPreviewHyperdriveBindingsMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewHyperdriveBindingsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewHyperdriveBindingsMap.Initializer"></a>
 
 ```python
@@ -11920,6 +11976,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPrevie
 
 
 ### PagesProjectDeploymentConfigsPreviewHyperdriveBindingsOutputReference <a name="PagesProjectDeploymentConfigsPreviewHyperdriveBindingsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewHyperdriveBindingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewHyperdriveBindingsOutputReference.Initializer"></a>
 
@@ -12227,6 +12285,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreviewHyperdriveBind
 
 ### PagesProjectDeploymentConfigsPreviewKvNamespacesMap <a name="PagesProjectDeploymentConfigsPreviewKvNamespacesMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewKvNamespacesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewKvNamespacesMap.Initializer"></a>
 
 ```python
@@ -12382,6 +12442,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPrevie
 
 
 ### PagesProjectDeploymentConfigsPreviewKvNamespacesOutputReference <a name="PagesProjectDeploymentConfigsPreviewKvNamespacesOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewKvNamespacesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewKvNamespacesOutputReference.Initializer"></a>
 
@@ -12689,6 +12751,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreviewKvNamespaces
 
 ### PagesProjectDeploymentConfigsPreviewLimitsOutputReference <a name="PagesProjectDeploymentConfigsPreviewLimitsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewLimitsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewLimitsOutputReference.Initializer"></a>
 
 ```python
@@ -12985,6 +13049,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreviewLimits
 
 ### PagesProjectDeploymentConfigsPreviewMtlsCertificatesMap <a name="PagesProjectDeploymentConfigsPreviewMtlsCertificatesMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewMtlsCertificatesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewMtlsCertificatesMap.Initializer"></a>
 
 ```python
@@ -13140,6 +13206,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPrevie
 
 
 ### PagesProjectDeploymentConfigsPreviewMtlsCertificatesOutputReference <a name="PagesProjectDeploymentConfigsPreviewMtlsCertificatesOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewMtlsCertificatesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewMtlsCertificatesOutputReference.Initializer"></a>
 
@@ -13446,6 +13514,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreviewMtlsCertificat
 
 
 ### PagesProjectDeploymentConfigsPreviewOutputReference <a name="PagesProjectDeploymentConfigsPreviewOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewOutputReference.Initializer"></a>
 
@@ -13836,7 +13906,7 @@ def put_limits(
 
 CPU time limit in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#cpu_ms PagesProject#cpu_ms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#cpu_ms | PagesProject#cpu_ms}
 
 ---
 
@@ -13868,7 +13938,7 @@ def put_placement(
 
 Placement mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mode PagesProject#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mode | PagesProject#mode}
 
 ---
 
@@ -14592,6 +14662,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreview
 
 ### PagesProjectDeploymentConfigsPreviewPlacementOutputReference <a name="PagesProjectDeploymentConfigsPreviewPlacementOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewPlacementOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewPlacementOutputReference.Initializer"></a>
 
 ```python
@@ -14895,6 +14967,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreviewPlacement
 
 ### PagesProjectDeploymentConfigsPreviewQueueProducersMap <a name="PagesProjectDeploymentConfigsPreviewQueueProducersMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewQueueProducersMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewQueueProducersMap.Initializer"></a>
 
 ```python
@@ -15050,6 +15124,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPrevie
 
 
 ### PagesProjectDeploymentConfigsPreviewQueueProducersOutputReference <a name="PagesProjectDeploymentConfigsPreviewQueueProducersOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewQueueProducersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewQueueProducersOutputReference.Initializer"></a>
 
@@ -15357,6 +15433,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreviewQueueProducers
 
 ### PagesProjectDeploymentConfigsPreviewR2BucketsMap <a name="PagesProjectDeploymentConfigsPreviewR2BucketsMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewR2BucketsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewR2BucketsMap.Initializer"></a>
 
 ```python
@@ -15512,6 +15590,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPrevie
 
 
 ### PagesProjectDeploymentConfigsPreviewR2BucketsOutputReference <a name="PagesProjectDeploymentConfigsPreviewR2BucketsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewR2BucketsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewR2BucketsOutputReference.Initializer"></a>
 
@@ -15848,6 +15928,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreviewR2Buckets
 
 ### PagesProjectDeploymentConfigsPreviewServicesMap <a name="PagesProjectDeploymentConfigsPreviewServicesMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewServicesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewServicesMap.Initializer"></a>
 
 ```python
@@ -16003,6 +16085,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPrevie
 
 
 ### PagesProjectDeploymentConfigsPreviewServicesOutputReference <a name="PagesProjectDeploymentConfigsPreviewServicesOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewServicesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewServicesOutputReference.Initializer"></a>
 
@@ -16368,6 +16452,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreviewServices
 
 ### PagesProjectDeploymentConfigsPreviewVectorizeBindingsMap <a name="PagesProjectDeploymentConfigsPreviewVectorizeBindingsMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewVectorizeBindingsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewVectorizeBindingsMap.Initializer"></a>
 
 ```python
@@ -16523,6 +16609,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsPrevie
 
 
 ### PagesProjectDeploymentConfigsPreviewVectorizeBindingsOutputReference <a name="PagesProjectDeploymentConfigsPreviewVectorizeBindingsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewVectorizeBindingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsPreviewVectorizeBindingsOutputReference.Initializer"></a>
 
@@ -16830,6 +16918,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsPreviewVectorizeBindi
 
 ### PagesProjectDeploymentConfigsProductionAiBindingsMap <a name="PagesProjectDeploymentConfigsProductionAiBindingsMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionAiBindingsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionAiBindingsMap.Initializer"></a>
 
 ```python
@@ -16985,6 +17075,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProduc
 
 
 ### PagesProjectDeploymentConfigsProductionAiBindingsOutputReference <a name="PagesProjectDeploymentConfigsProductionAiBindingsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionAiBindingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionAiBindingsOutputReference.Initializer"></a>
 
@@ -17292,6 +17384,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProductionAiBindings
 
 ### PagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsMap <a name="PagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsMap.Initializer"></a>
 
 ```python
@@ -17447,6 +17541,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProduc
 
 
 ### PagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsOutputReference <a name="PagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsOutputReference.Initializer"></a>
 
@@ -17754,6 +17850,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProductionAnalyticsEn
 
 ### PagesProjectDeploymentConfigsProductionBrowsersMap <a name="PagesProjectDeploymentConfigsProductionBrowsersMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionBrowsersMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionBrowsersMap.Initializer"></a>
 
 ```python
@@ -17909,6 +18007,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProduc
 
 
 ### PagesProjectDeploymentConfigsProductionBrowsersOutputReference <a name="PagesProjectDeploymentConfigsProductionBrowsersOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionBrowsersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionBrowsersOutputReference.Initializer"></a>
 
@@ -18194,6 +18294,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProductionBrowsers
 
 ### PagesProjectDeploymentConfigsProductionD1DatabasesMap <a name="PagesProjectDeploymentConfigsProductionD1DatabasesMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionD1DatabasesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionD1DatabasesMap.Initializer"></a>
 
 ```python
@@ -18349,6 +18451,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProduc
 
 
 ### PagesProjectDeploymentConfigsProductionD1DatabasesOutputReference <a name="PagesProjectDeploymentConfigsProductionD1DatabasesOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionD1DatabasesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionD1DatabasesOutputReference.Initializer"></a>
 
@@ -18656,6 +18760,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProductionD1Databases
 
 ### PagesProjectDeploymentConfigsProductionDurableObjectNamespacesMap <a name="PagesProjectDeploymentConfigsProductionDurableObjectNamespacesMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionDurableObjectNamespacesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionDurableObjectNamespacesMap.Initializer"></a>
 
 ```python
@@ -18811,6 +18917,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProduc
 
 
 ### PagesProjectDeploymentConfigsProductionDurableObjectNamespacesOutputReference <a name="PagesProjectDeploymentConfigsProductionDurableObjectNamespacesOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionDurableObjectNamespacesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionDurableObjectNamespacesOutputReference.Initializer"></a>
 
@@ -19118,6 +19226,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProductionDurableObje
 
 ### PagesProjectDeploymentConfigsProductionEnvVarsMap <a name="PagesProjectDeploymentConfigsProductionEnvVarsMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionEnvVarsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionEnvVarsMap.Initializer"></a>
 
 ```python
@@ -19273,6 +19383,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProduc
 
 
 ### PagesProjectDeploymentConfigsProductionEnvVarsOutputReference <a name="PagesProjectDeploymentConfigsProductionEnvVarsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionEnvVarsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionEnvVarsOutputReference.Initializer"></a>
 
@@ -19602,6 +19714,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProductionEnvVars
 
 ### PagesProjectDeploymentConfigsProductionHyperdriveBindingsMap <a name="PagesProjectDeploymentConfigsProductionHyperdriveBindingsMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionHyperdriveBindingsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionHyperdriveBindingsMap.Initializer"></a>
 
 ```python
@@ -19757,6 +19871,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProduc
 
 
 ### PagesProjectDeploymentConfigsProductionHyperdriveBindingsOutputReference <a name="PagesProjectDeploymentConfigsProductionHyperdriveBindingsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionHyperdriveBindingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionHyperdriveBindingsOutputReference.Initializer"></a>
 
@@ -20064,6 +20180,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProductionHyperdriveB
 
 ### PagesProjectDeploymentConfigsProductionKvNamespacesMap <a name="PagesProjectDeploymentConfigsProductionKvNamespacesMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionKvNamespacesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionKvNamespacesMap.Initializer"></a>
 
 ```python
@@ -20219,6 +20337,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProduc
 
 
 ### PagesProjectDeploymentConfigsProductionKvNamespacesOutputReference <a name="PagesProjectDeploymentConfigsProductionKvNamespacesOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionKvNamespacesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionKvNamespacesOutputReference.Initializer"></a>
 
@@ -20526,6 +20646,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProductionKvNamespace
 
 ### PagesProjectDeploymentConfigsProductionLimitsOutputReference <a name="PagesProjectDeploymentConfigsProductionLimitsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionLimitsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionLimitsOutputReference.Initializer"></a>
 
 ```python
@@ -20822,6 +20944,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProductionLimits
 
 ### PagesProjectDeploymentConfigsProductionMtlsCertificatesMap <a name="PagesProjectDeploymentConfigsProductionMtlsCertificatesMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionMtlsCertificatesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionMtlsCertificatesMap.Initializer"></a>
 
 ```python
@@ -20977,6 +21101,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProduc
 
 
 ### PagesProjectDeploymentConfigsProductionMtlsCertificatesOutputReference <a name="PagesProjectDeploymentConfigsProductionMtlsCertificatesOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionMtlsCertificatesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionMtlsCertificatesOutputReference.Initializer"></a>
 
@@ -21283,6 +21409,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProductionMtlsCertifi
 
 
 ### PagesProjectDeploymentConfigsProductionOutputReference <a name="PagesProjectDeploymentConfigsProductionOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionOutputReference.Initializer"></a>
 
@@ -21673,7 +21801,7 @@ def put_limits(
 
 CPU time limit in milliseconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#cpu_ms PagesProject#cpu_ms}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#cpu_ms | PagesProject#cpu_ms}
 
 ---
 
@@ -21705,7 +21833,7 @@ def put_placement(
 
 Placement mode.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mode PagesProject#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#mode | PagesProject#mode}
 
 ---
 
@@ -22429,6 +22557,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProduction
 
 ### PagesProjectDeploymentConfigsProductionPlacementOutputReference <a name="PagesProjectDeploymentConfigsProductionPlacementOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionPlacementOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionPlacementOutputReference.Initializer"></a>
 
 ```python
@@ -22732,6 +22862,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProductionPlacement
 
 ### PagesProjectDeploymentConfigsProductionQueueProducersMap <a name="PagesProjectDeploymentConfigsProductionQueueProducersMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionQueueProducersMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionQueueProducersMap.Initializer"></a>
 
 ```python
@@ -22887,6 +23019,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProduc
 
 
 ### PagesProjectDeploymentConfigsProductionQueueProducersOutputReference <a name="PagesProjectDeploymentConfigsProductionQueueProducersOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionQueueProducersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionQueueProducersOutputReference.Initializer"></a>
 
@@ -23194,6 +23328,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProductionQueueProduc
 
 ### PagesProjectDeploymentConfigsProductionR2BucketsMap <a name="PagesProjectDeploymentConfigsProductionR2BucketsMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionR2BucketsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionR2BucketsMap.Initializer"></a>
 
 ```python
@@ -23349,6 +23485,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProduc
 
 
 ### PagesProjectDeploymentConfigsProductionR2BucketsOutputReference <a name="PagesProjectDeploymentConfigsProductionR2BucketsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionR2BucketsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionR2BucketsOutputReference.Initializer"></a>
 
@@ -23685,6 +23823,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProductionR2Buckets
 
 ### PagesProjectDeploymentConfigsProductionServicesMap <a name="PagesProjectDeploymentConfigsProductionServicesMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionServicesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionServicesMap.Initializer"></a>
 
 ```python
@@ -23840,6 +23980,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProduc
 
 
 ### PagesProjectDeploymentConfigsProductionServicesOutputReference <a name="PagesProjectDeploymentConfigsProductionServicesOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionServicesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionServicesOutputReference.Initializer"></a>
 
@@ -24205,6 +24347,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProductionServices
 
 ### PagesProjectDeploymentConfigsProductionVectorizeBindingsMap <a name="PagesProjectDeploymentConfigsProductionVectorizeBindingsMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionVectorizeBindingsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionVectorizeBindingsMap.Initializer"></a>
 
 ```python
@@ -24360,6 +24504,8 @@ internal_value: IResolvable | typing.Mapping[PagesProjectDeploymentConfigsProduc
 
 
 ### PagesProjectDeploymentConfigsProductionVectorizeBindingsOutputReference <a name="PagesProjectDeploymentConfigsProductionVectorizeBindingsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionVectorizeBindingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectDeploymentConfigsProductionVectorizeBindingsOutputReference.Initializer"></a>
 
@@ -24666,6 +24812,8 @@ internal_value: IResolvable | PagesProjectDeploymentConfigsProductionVectorizeBi
 
 
 ### PagesProjectLatestDeploymentBuildConfigOutputReference <a name="PagesProjectLatestDeploymentBuildConfigOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentBuildConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentBuildConfigOutputReference.Initializer"></a>
 
@@ -25007,6 +25155,8 @@ internal_value: PagesProjectLatestDeploymentBuildConfig
 
 ### PagesProjectLatestDeploymentDeploymentTriggerMetadataOutputReference <a name="PagesProjectLatestDeploymentDeploymentTriggerMetadataOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentDeploymentTriggerMetadataOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentDeploymentTriggerMetadataOutputReference.Initializer"></a>
 
 ```python
@@ -25325,6 +25475,8 @@ internal_value: PagesProjectLatestDeploymentDeploymentTriggerMetadata
 
 ### PagesProjectLatestDeploymentDeploymentTriggerOutputReference <a name="PagesProjectLatestDeploymentDeploymentTriggerOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentDeploymentTriggerOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentDeploymentTriggerOutputReference.Initializer"></a>
 
 ```python
@@ -25621,6 +25773,8 @@ internal_value: PagesProjectLatestDeploymentDeploymentTrigger
 
 ### PagesProjectLatestDeploymentEnvVarsMap <a name="PagesProjectLatestDeploymentEnvVarsMap" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentEnvVarsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentEnvVarsMap.Initializer"></a>
 
 ```python
@@ -25765,6 +25919,8 @@ fqn: str
 
 
 ### PagesProjectLatestDeploymentEnvVarsOutputReference <a name="PagesProjectLatestDeploymentEnvVarsOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentEnvVarsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentEnvVarsOutputReference.Initializer"></a>
 
@@ -26071,6 +26227,8 @@ internal_value: PagesProjectLatestDeploymentEnvVars
 
 
 ### PagesProjectLatestDeploymentLatestStageOutputReference <a name="PagesProjectLatestDeploymentLatestStageOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentLatestStageOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentLatestStageOutputReference.Initializer"></a>
 
@@ -26389,6 +26547,8 @@ internal_value: PagesProjectLatestDeploymentLatestStage
 
 
 ### PagesProjectLatestDeploymentOutputReference <a name="PagesProjectLatestDeploymentOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentOutputReference.Initializer"></a>
 
@@ -26851,6 +27011,8 @@ internal_value: PagesProjectLatestDeployment
 
 ### PagesProjectLatestDeploymentSourceConfigOutputReference <a name="PagesProjectLatestDeploymentSourceConfigOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentSourceConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentSourceConfigOutputReference.Initializer"></a>
 
 ```python
@@ -27268,6 +27430,8 @@ internal_value: PagesProjectLatestDeploymentSourceConfig
 
 ### PagesProjectLatestDeploymentSourceOutputReference <a name="PagesProjectLatestDeploymentSourceOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentSourceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentSourceOutputReference.Initializer"></a>
 
 ```python
@@ -27564,6 +27728,8 @@ internal_value: PagesProjectLatestDeploymentSource
 
 ### PagesProjectLatestDeploymentStagesList <a name="PagesProjectLatestDeploymentStagesList" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentStagesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentStagesList.Initializer"></a>
 
 ```python
@@ -27722,6 +27888,8 @@ fqn: str
 
 
 ### PagesProjectLatestDeploymentStagesOutputReference <a name="PagesProjectLatestDeploymentStagesOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentStagesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectLatestDeploymentStagesOutputReference.Initializer"></a>
 
@@ -28060,6 +28228,8 @@ internal_value: PagesProjectLatestDeploymentStages
 
 
 ### PagesProjectSourceConfigOutputReference <a name="PagesProjectSourceConfigOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectSourceConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectSourceConfigOutputReference.Initializer"></a>
 
@@ -28712,6 +28882,8 @@ internal_value: IResolvable | PagesProjectSourceConfig
 
 ### PagesProjectSourceOutputReference <a name="PagesProjectSourceOutputReference" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectSourceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pagesProject.PagesProjectSourceOutputReference.Initializer"></a>
 
 ```python
@@ -28967,7 +29139,7 @@ Whether to enable automatic deployments when pushing to the source repository.
 
 When disabled, no deployments (production or preview) will be triggered automatically.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#deployments_enabled PagesProject#deployments_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#deployments_enabled | PagesProject#deployments_enabled}
 
 ---
 
@@ -28977,7 +29149,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 The owner of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#owner PagesProject#owner}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#owner | PagesProject#owner}
 
 ---
 
@@ -28987,7 +29159,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 The owner ID of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#owner_id PagesProject#owner_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#owner_id | PagesProject#owner_id}
 
 ---
 
@@ -28997,7 +29169,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 A list of paths that should be excluded from triggering a preview deployment. Wildcard syntax (`*`) is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#path_excludes PagesProject#path_excludes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#path_excludes | PagesProject#path_excludes}
 
 ---
 
@@ -29007,7 +29179,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 A list of paths that should be watched to trigger a preview deployment. Wildcard syntax (`*`) is supported.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#path_includes PagesProject#path_includes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#path_includes | PagesProject#path_includes}
 
 ---
 
@@ -29017,7 +29189,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Whether to enable PR comments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#pr_comments_enabled PagesProject#pr_comments_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#pr_comments_enabled | PagesProject#pr_comments_enabled}
 
 ---
 
@@ -29029,7 +29201,7 @@ A list of branches that should not trigger a preview deployment.
 
 Wildcard syntax (`*`) is supported. Must be used with `preview_deployment_setting` set to `custom`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview_branch_excludes PagesProject#preview_branch_excludes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview_branch_excludes | PagesProject#preview_branch_excludes}
 
 ---
 
@@ -29041,7 +29213,7 @@ A list of branches that should trigger a preview deployment.
 
 Wildcard syntax (`*`) is supported. Must be used with `preview_deployment_setting` set to `custom`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview_branch_includes PagesProject#preview_branch_includes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview_branch_includes | PagesProject#preview_branch_includes}
 
 ---
 
@@ -29051,7 +29223,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Controls whether commits to preview branches trigger a preview deployment. Available values: "all", "none", "custom".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview_deployment_setting PagesProject#preview_deployment_setting}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#preview_deployment_setting | PagesProject#preview_deployment_setting}
 
 ---
 
@@ -29061,7 +29233,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 The production branch of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production_branch PagesProject#production_branch}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production_branch | PagesProject#production_branch}
 
 ---
 
@@ -29071,7 +29243,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Whether to trigger a production deployment on commits to the production branch.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production_deployments_enabled PagesProject#production_deployments_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#production_deployments_enabled | PagesProject#production_deployments_enabled}
 
 ---
 
@@ -29081,7 +29253,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 The ID of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#repo_id PagesProject#repo_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#repo_id | PagesProject#repo_id}
 
 ---
 
@@ -29091,7 +29263,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 The name of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#repo_name PagesProject#repo_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pages_project#repo_name | PagesProject#repo_name}
 
 ---
 

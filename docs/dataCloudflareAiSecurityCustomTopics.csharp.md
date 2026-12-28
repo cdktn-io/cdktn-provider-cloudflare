@@ -4,7 +4,9 @@
 
 ### DataCloudflareAiSecurityCustomTopics <a name="DataCloudflareAiSecurityCustomTopics" id="@cdktn/provider-cloudflare.dataCloudflareAiSecurityCustomTopics.DataCloudflareAiSecurityCustomTopics"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ai_security_custom_topics cloudflare_ai_security_custom_topics}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ai_security_custom_topics | cloudflare_ai_security_custom_topics}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAiSecurityCustomTopics.DataCloudflareAiSecurityCustomTopics.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataCloudflareAiSecurityCu
 
 The id of the existing DataCloudflareAiSecurityCustomTopics that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ai_security_custom_topics#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ai_security_custom_topics#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -753,7 +755,7 @@ public string ZoneId { get; set; }
 
 Defines the zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ai_security_custom_topics#zone_id DataCloudflareAiSecurityCustomTopics#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ai_security_custom_topics#zone_id | DataCloudflareAiSecurityCustomTopics#zone_id}
 
 ---
 
@@ -773,6 +775,8 @@ new DataCloudflareAiSecurityCustomTopicsTopics {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataCloudflareAiSecurityCustomTopicsTopicsList <a name="DataCloudflareAiSecurityCustomTopicsTopicsList" id="@cdktn/provider-cloudflare.dataCloudflareAiSecurityCustomTopics.DataCloudflareAiSecurityCustomTopicsTopicsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAiSecurityCustomTopics.DataCloudflareAiSecurityCustomTopicsTopicsList.Initializer"></a>
 
@@ -922,6 +926,8 @@ public string Fqn { get; }
 
 
 ### DataCloudflareAiSecurityCustomTopicsTopicsOutputReference <a name="DataCloudflareAiSecurityCustomTopicsTopicsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAiSecurityCustomTopics.DataCloudflareAiSecurityCustomTopicsTopicsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAiSecurityCustomTopics.DataCloudflareAiSecurityCustomTopicsTopicsOutputReference.Initializer"></a>
 

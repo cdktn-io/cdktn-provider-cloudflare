@@ -4,7 +4,9 @@
 
 ### DataCloudflareAccountRoles <a name="DataCloudflareAccountRoles" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRoles"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/account_roles cloudflare_account_roles}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/account_roles | cloudflare_account_roles}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRoles.Initializer"></a>
 
@@ -436,7 +438,7 @@ The construct id used in the generated config for the DataCloudflareAccountRoles
 
 The id of the existing DataCloudflareAccountRoles that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/account_roles#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/account_roles#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -780,7 +782,7 @@ public string AccountId { get; set; }
 
 Account identifier tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/account_roles#account_id DataCloudflareAccountRoles#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/account_roles#account_id | DataCloudflareAccountRoles#account_id}
 
 ---
 
@@ -794,7 +796,7 @@ public double MaxItems { get; set; }
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/account_roles#max_items DataCloudflareAccountRoles#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/account_roles#max_items | DataCloudflareAccountRoles#max_items}
 
 ---
 
@@ -984,6 +986,8 @@ new DataCloudflareAccountRolesResultPermissionsZoneSettings {
 
 ### DataCloudflareAccountRolesResultList <a name="DataCloudflareAccountRolesResultList" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultList.Initializer"></a>
 
 ```csharp
@@ -1132,6 +1136,8 @@ public string Fqn { get; }
 
 
 ### DataCloudflareAccountRolesResultOutputReference <a name="DataCloudflareAccountRolesResultOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultOutputReference.Initializer"></a>
 
@@ -1444,6 +1450,8 @@ public DataCloudflareAccountRolesResult InternalValue { get; }
 
 ### DataCloudflareAccountRolesResultPermissionsAnalyticsOutputReference <a name="DataCloudflareAccountRolesResultPermissionsAnalyticsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsAnalyticsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsAnalyticsOutputReference.Initializer"></a>
 
 ```csharp
@@ -1714,6 +1722,8 @@ public DataCloudflareAccountRolesResultPermissionsAnalytics InternalValue { get;
 
 
 ### DataCloudflareAccountRolesResultPermissionsBillingOutputReference <a name="DataCloudflareAccountRolesResultPermissionsBillingOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsBillingOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsBillingOutputReference.Initializer"></a>
 
@@ -1986,6 +1996,8 @@ public DataCloudflareAccountRolesResultPermissionsBilling InternalValue { get; }
 
 ### DataCloudflareAccountRolesResultPermissionsCachePurgeOutputReference <a name="DataCloudflareAccountRolesResultPermissionsCachePurgeOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsCachePurgeOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsCachePurgeOutputReference.Initializer"></a>
 
 ```csharp
@@ -2256,6 +2268,8 @@ public DataCloudflareAccountRolesResultPermissionsCachePurge InternalValue { get
 
 
 ### DataCloudflareAccountRolesResultPermissionsDnsOutputReference <a name="DataCloudflareAccountRolesResultPermissionsDnsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsDnsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsDnsOutputReference.Initializer"></a>
 
@@ -2528,6 +2542,8 @@ public DataCloudflareAccountRolesResultPermissionsDns InternalValue { get; }
 
 ### DataCloudflareAccountRolesResultPermissionsDnsRecordsOutputReference <a name="DataCloudflareAccountRolesResultPermissionsDnsRecordsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsDnsRecordsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsDnsRecordsOutputReference.Initializer"></a>
 
 ```csharp
@@ -2798,6 +2814,8 @@ public DataCloudflareAccountRolesResultPermissionsDnsRecords InternalValue { get
 
 
 ### DataCloudflareAccountRolesResultPermissionsLbOutputReference <a name="DataCloudflareAccountRolesResultPermissionsLbOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsLbOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsLbOutputReference.Initializer"></a>
 
@@ -3070,6 +3088,8 @@ public DataCloudflareAccountRolesResultPermissionsLb InternalValue { get; }
 
 ### DataCloudflareAccountRolesResultPermissionsLogsOutputReference <a name="DataCloudflareAccountRolesResultPermissionsLogsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsLogsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsLogsOutputReference.Initializer"></a>
 
 ```csharp
@@ -3341,6 +3361,8 @@ public DataCloudflareAccountRolesResultPermissionsLogs InternalValue { get; }
 
 ### DataCloudflareAccountRolesResultPermissionsOrganizationOutputReference <a name="DataCloudflareAccountRolesResultPermissionsOrganizationOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsOrganizationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsOrganizationOutputReference.Initializer"></a>
 
 ```csharp
@@ -3611,6 +3633,8 @@ public DataCloudflareAccountRolesResultPermissionsOrganization InternalValue { g
 
 
 ### DataCloudflareAccountRolesResultPermissionsOutputReference <a name="DataCloudflareAccountRolesResultPermissionsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsOutputReference.Initializer"></a>
 
@@ -3993,6 +4017,8 @@ public DataCloudflareAccountRolesResultPermissions InternalValue { get; }
 
 ### DataCloudflareAccountRolesResultPermissionsSslOutputReference <a name="DataCloudflareAccountRolesResultPermissionsSslOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsSslOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsSslOutputReference.Initializer"></a>
 
 ```csharp
@@ -4263,6 +4289,8 @@ public DataCloudflareAccountRolesResultPermissionsSsl InternalValue { get; }
 
 
 ### DataCloudflareAccountRolesResultPermissionsWafOutputReference <a name="DataCloudflareAccountRolesResultPermissionsWafOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsWafOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsWafOutputReference.Initializer"></a>
 
@@ -4535,6 +4563,8 @@ public DataCloudflareAccountRolesResultPermissionsWaf InternalValue { get; }
 
 ### DataCloudflareAccountRolesResultPermissionsZoneSettingsOutputReference <a name="DataCloudflareAccountRolesResultPermissionsZoneSettingsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsZoneSettingsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsZoneSettingsOutputReference.Initializer"></a>
 
 ```csharp
@@ -4805,6 +4835,8 @@ public DataCloudflareAccountRolesResultPermissionsZoneSettings InternalValue { g
 
 
 ### DataCloudflareAccountRolesResultPermissionsZonesOutputReference <a name="DataCloudflareAccountRolesResultPermissionsZonesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsZonesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareAccountRoles.DataCloudflareAccountRolesResultPermissionsZonesOutputReference.Initializer"></a>
 

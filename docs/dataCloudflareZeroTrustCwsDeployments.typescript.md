@@ -4,7 +4,9 @@
 
 ### DataCloudflareZeroTrustCwsDeployments <a name="DataCloudflareZeroTrustCwsDeployments" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsDeployments.DataCloudflareZeroTrustCwsDeployments"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_deployments cloudflare_zero_trust_cws_deployments}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_deployments | cloudflare_zero_trust_cws_deployments}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsDeployments.DataCloudflareZeroTrustCwsDeployments.Initializer"></a>
 
@@ -450,7 +452,7 @@ The construct id used in the generated config for the DataCloudflareZeroTrustCws
 
 The id of the existing DataCloudflareZeroTrustCwsDeployments that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_deployments#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_deployments#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -853,7 +855,7 @@ public readonly accountId: string;
 
 Cloudflare account ID (32-character hexadecimal string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_deployments#account_id DataCloudflareZeroTrustCwsDeployments#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_deployments#account_id | DataCloudflareZeroTrustCwsDeployments#account_id}
 
 ---
 
@@ -867,7 +869,7 @@ public readonly direction: string;
 
 Sort direction (default: asc) Available values: "asc", "desc".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_deployments#direction DataCloudflareZeroTrustCwsDeployments#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_deployments#direction | DataCloudflareZeroTrustCwsDeployments#direction}
 
 ---
 
@@ -881,7 +883,7 @@ public readonly maxItems: number;
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_deployments#max_items DataCloudflareZeroTrustCwsDeployments#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_deployments#max_items | DataCloudflareZeroTrustCwsDeployments#max_items}
 
 ---
 
@@ -895,7 +897,7 @@ public readonly name: string;
 
 Filter by deployment name (case-insensitive substring match).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_deployments#name DataCloudflareZeroTrustCwsDeployments#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_deployments#name | DataCloudflareZeroTrustCwsDeployments#name}
 
 ---
 
@@ -909,7 +911,7 @@ public readonly order: string;
 
 Field to order results by (default: created_at) Available values: "name", "created_at", "updated_at".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_deployments#order DataCloudflareZeroTrustCwsDeployments#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_deployments#order | DataCloudflareZeroTrustCwsDeployments#order}
 
 ---
 
@@ -927,6 +929,8 @@ const dataCloudflareZeroTrustCwsDeploymentsResult: dataCloudflareZeroTrustCwsDep
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataCloudflareZeroTrustCwsDeploymentsResultList <a name="DataCloudflareZeroTrustCwsDeploymentsResultList" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsDeployments.DataCloudflareZeroTrustCwsDeploymentsResultList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsDeployments.DataCloudflareZeroTrustCwsDeploymentsResultList.Initializer"></a>
 
@@ -1076,6 +1080,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflareZeroTrustCwsDeploymentsResultOutputReference <a name="DataCloudflareZeroTrustCwsDeploymentsResultOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsDeployments.DataCloudflareZeroTrustCwsDeploymentsResultOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsDeployments.DataCloudflareZeroTrustCwsDeploymentsResultOutputReference.Initializer"></a>
 

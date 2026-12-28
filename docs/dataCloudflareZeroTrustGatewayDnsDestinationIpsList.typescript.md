@@ -4,7 +4,9 @@
 
 ### DataCloudflareZeroTrustGatewayDnsDestinationIpsList <a name="DataCloudflareZeroTrustGatewayDnsDestinationIpsList" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustGatewayDnsDestinationIpsList.DataCloudflareZeroTrustGatewayDnsDestinationIpsList"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_gateway_dns_destination_ips_list cloudflare_zero_trust_gateway_dns_destination_ips_list}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_gateway_dns_destination_ips_list | cloudflare_zero_trust_gateway_dns_destination_ips_list}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustGatewayDnsDestinationIpsList.DataCloudflareZeroTrustGatewayDnsDestinationIpsList.Initializer"></a>
 
@@ -429,7 +431,7 @@ The construct id used in the generated config for the DataCloudflareZeroTrustGat
 
 The id of the existing DataCloudflareZeroTrustGatewayDnsDestinationIpsList that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_gateway_dns_destination_ips_list#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_gateway_dns_destination_ips_list#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -763,7 +765,7 @@ public readonly accountId: string;
 
 Specify the Cloudflare account identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_gateway_dns_destination_ips_list#account_id DataCloudflareZeroTrustGatewayDnsDestinationIpsList#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_gateway_dns_destination_ips_list#account_id | DataCloudflareZeroTrustGatewayDnsDestinationIpsList#account_id}
 
 ---
 
@@ -777,7 +779,7 @@ public readonly maxItems: number;
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_gateway_dns_destination_ips_list#max_items DataCloudflareZeroTrustGatewayDnsDestinationIpsList#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_gateway_dns_destination_ips_list#max_items | DataCloudflareZeroTrustGatewayDnsDestinationIpsList#max_items}
 
 ---
 
@@ -795,6 +797,8 @@ const dataCloudflareZeroTrustGatewayDnsDestinationIpsListResult: dataCloudflareZ
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataCloudflareZeroTrustGatewayDnsDestinationIpsListResultList <a name="DataCloudflareZeroTrustGatewayDnsDestinationIpsListResultList" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustGatewayDnsDestinationIpsList.DataCloudflareZeroTrustGatewayDnsDestinationIpsListResultList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustGatewayDnsDestinationIpsList.DataCloudflareZeroTrustGatewayDnsDestinationIpsListResultList.Initializer"></a>
 
@@ -944,6 +948,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflareZeroTrustGatewayDnsDestinationIpsListResultOutputReference <a name="DataCloudflareZeroTrustGatewayDnsDestinationIpsListResultOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustGatewayDnsDestinationIpsList.DataCloudflareZeroTrustGatewayDnsDestinationIpsListResultOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustGatewayDnsDestinationIpsList.DataCloudflareZeroTrustGatewayDnsDestinationIpsListResultOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### CertificatePack <a name="CertificatePack" id="@cdktn/provider-cloudflare.certificatePack.CertificatePack"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack cloudflare_certificate_pack}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack | cloudflare_certificate_pack}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.certificatePack.CertificatePack.Initializer"></a>
 
@@ -538,7 +540,7 @@ The construct id used in the generated config for the CertificatePack to import.
 
 The id of the existing CertificatePack that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1119,7 +1121,7 @@ Certificate Authority selected for the order.
 For information on any certificate authority specific details or restrictions [see this page for more details](https://developers.cloudflare.com/ssl/reference/certificate-authorities).
 Available values: "google", "lets_encrypt", "ssl_com".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#certificate_authority CertificatePack#certificate_authority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#certificate_authority | CertificatePack#certificate_authority}
 
 ---
 
@@ -1133,7 +1135,7 @@ public string Type { get; set; }
 
 Type of certificate pack. Available values: "advanced".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#type CertificatePack#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#type | CertificatePack#type}
 
 ---
 
@@ -1147,7 +1149,7 @@ public string ValidationMethod { get; set; }
 
 Validation Method selected for the order. Available values: "txt", "http", "email".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#validation_method CertificatePack#validation_method}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#validation_method | CertificatePack#validation_method}
 
 ---
 
@@ -1161,7 +1163,7 @@ public double ValidityDays { get; set; }
 
 Validity Days selected for the order. Available values: 14, 30, 90, 365.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#validity_days CertificatePack#validity_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#validity_days | CertificatePack#validity_days}
 
 ---
 
@@ -1175,7 +1177,7 @@ public string ZoneId { get; set; }
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#zone_id CertificatePack#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#zone_id | CertificatePack#zone_id}
 
 ---
 
@@ -1191,7 +1193,7 @@ Whether or not to add Cloudflare Branding for the order.
 
 This will add a subdomain of sni.cloudflaressl.com as the Common Name if set to true.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#cloudflare_branding CertificatePack#cloudflare_branding}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#cloudflare_branding | CertificatePack#cloudflare_branding}
 
 ---
 
@@ -1207,7 +1209,7 @@ Comma separated list of valid host names for the certificate packs.
 
 Must contain the zone apex, may not contain more than 50 hosts, and may not be empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#hosts CertificatePack#hosts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/certificate_pack#hosts | CertificatePack#hosts}
 
 ---
 
@@ -1253,6 +1255,8 @@ new CertificatePackValidationRecords {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CertificatePackCertificatesGeoRestrictionsOutputReference <a name="CertificatePackCertificatesGeoRestrictionsOutputReference" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackCertificatesGeoRestrictionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackCertificatesGeoRestrictionsOutputReference.Initializer"></a>
 
@@ -1514,6 +1518,8 @@ public CertificatePackCertificatesGeoRestrictions InternalValue { get; }
 
 ### CertificatePackCertificatesList <a name="CertificatePackCertificatesList" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackCertificatesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackCertificatesList.Initializer"></a>
 
 ```csharp
@@ -1662,6 +1668,8 @@ public string Fqn { get; }
 
 
 ### CertificatePackCertificatesOutputReference <a name="CertificatePackCertificatesOutputReference" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackCertificatesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackCertificatesOutputReference.Initializer"></a>
 
@@ -2062,6 +2070,8 @@ public CertificatePackCertificates InternalValue { get; }
 
 ### CertificatePackDcvDelegationRecordsList <a name="CertificatePackDcvDelegationRecordsList" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackDcvDelegationRecordsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackDcvDelegationRecordsList.Initializer"></a>
 
 ```csharp
@@ -2210,6 +2220,8 @@ public string Fqn { get; }
 
 
 ### CertificatePackDcvDelegationRecordsOutputReference <a name="CertificatePackDcvDelegationRecordsOutputReference" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackDcvDelegationRecordsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackDcvDelegationRecordsOutputReference.Initializer"></a>
 
@@ -2566,6 +2578,8 @@ public CertificatePackDcvDelegationRecords InternalValue { get; }
 
 ### CertificatePackValidationErrorsList <a name="CertificatePackValidationErrorsList" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackValidationErrorsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackValidationErrorsList.Initializer"></a>
 
 ```csharp
@@ -2714,6 +2728,8 @@ public string Fqn { get; }
 
 
 ### CertificatePackValidationErrorsOutputReference <a name="CertificatePackValidationErrorsOutputReference" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackValidationErrorsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackValidationErrorsOutputReference.Initializer"></a>
 
@@ -2993,6 +3009,8 @@ public CertificatePackValidationErrors InternalValue { get; }
 
 ### CertificatePackValidationRecordsList <a name="CertificatePackValidationRecordsList" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackValidationRecordsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackValidationRecordsList.Initializer"></a>
 
 ```csharp
@@ -3141,6 +3159,8 @@ public string Fqn { get; }
 
 
 ### CertificatePackValidationRecordsOutputReference <a name="CertificatePackValidationRecordsOutputReference" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackValidationRecordsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.certificatePack.CertificatePackValidationRecordsOutputReference.Initializer"></a>
 

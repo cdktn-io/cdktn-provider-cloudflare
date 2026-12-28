@@ -4,7 +4,9 @@
 
 ### DataCloudflareWafPayloadLoggingKey <a name="DataCloudflareWafPayloadLoggingKey" id="@cdktn/provider-cloudflare.dataCloudflareWafPayloadLoggingKey.DataCloudflareWafPayloadLoggingKey"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/waf_payload_logging_key cloudflare_waf_payload_logging_key}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/waf_payload_logging_key | cloudflare_waf_payload_logging_key}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareWafPayloadLoggingKey.DataCloudflareWafPayloadLoggingKey.Initializer"></a>
 
@@ -436,7 +438,7 @@ The construct id used in the generated config for the DataCloudflareWafPayloadLo
 
 The id of the existing DataCloudflareWafPayloadLoggingKey that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/waf_payload_logging_key#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/waf_payload_logging_key#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -770,7 +772,7 @@ public readonly accountId: string;
 
 The Account ID to use for this endpoint. Mutually exclusive with the Zone ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/waf_payload_logging_key#account_id DataCloudflareWafPayloadLoggingKey#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/waf_payload_logging_key#account_id | DataCloudflareWafPayloadLoggingKey#account_id}
 
 ---
 
@@ -784,7 +786,7 @@ public readonly zoneId: string;
 
 The Zone ID to use for this endpoint. Mutually exclusive with the Account ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/waf_payload_logging_key#zone_id DataCloudflareWafPayloadLoggingKey#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/waf_payload_logging_key#zone_id | DataCloudflareWafPayloadLoggingKey#zone_id}
 
 ---
 

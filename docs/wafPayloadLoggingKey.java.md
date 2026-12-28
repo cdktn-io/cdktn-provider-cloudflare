@@ -4,7 +4,9 @@
 
 ### WafPayloadLoggingKey <a name="WafPayloadLoggingKey" id="@cdktn/provider-cloudflare.wafPayloadLoggingKey.WafPayloadLoggingKey"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key cloudflare_waf_payload_logging_key}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key | cloudflare_waf_payload_logging_key}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.wafPayloadLoggingKey.WafPayloadLoggingKey.Initializer"></a>
 
@@ -110,7 +112,7 @@ Defines the X25519 public key, as standard base64 of exactly 32 bytes, that encr
 
 Cloudflare stores only the public key; keep the private key to decrypt logged payloads.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key#public_key WafPayloadLoggingKey#public_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key#public_key | WafPayloadLoggingKey#public_key}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 The Account ID to use for this endpoint. Mutually exclusive with the Zone ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key#account_id WafPayloadLoggingKey#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key#account_id | WafPayloadLoggingKey#account_id}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 The Zone ID to use for this endpoint. Mutually exclusive with the Account ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key#zone_id WafPayloadLoggingKey#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key#zone_id | WafPayloadLoggingKey#zone_id}
 
 ---
 
@@ -628,7 +630,7 @@ The construct id used in the generated config for the WafPayloadLoggingKey to im
 
 The id of the existing WafPayloadLoggingKey that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1009,7 +1011,7 @@ Defines the X25519 public key, as standard base64 of exactly 32 bytes, that encr
 
 Cloudflare stores only the public key; keep the private key to decrypt logged payloads.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key#public_key WafPayloadLoggingKey#public_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key#public_key | WafPayloadLoggingKey#public_key}
 
 ---
 
@@ -1023,7 +1025,7 @@ public java.lang.String getAccountId();
 
 The Account ID to use for this endpoint. Mutually exclusive with the Zone ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key#account_id WafPayloadLoggingKey#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key#account_id | WafPayloadLoggingKey#account_id}
 
 ---
 
@@ -1037,7 +1039,7 @@ public java.lang.String getZoneId();
 
 The Zone ID to use for this endpoint. Mutually exclusive with the Account ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key#zone_id WafPayloadLoggingKey#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/waf_payload_logging_key#zone_id | WafPayloadLoggingKey#zone_id}
 
 ---
 
