@@ -4,7 +4,9 @@
 
 ### Pipeline <a name="Pipeline" id="@cdktn/provider-cloudflare.pipeline.Pipeline"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pipeline cloudflare_pipeline}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pipeline | cloudflare_pipeline}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pipeline.Pipeline.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the Pipeline to import.
 
 The id of the existing Pipeline that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pipeline#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pipeline#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -980,7 +982,7 @@ public string AccountId { get; set; }
 
 Specifies the public ID of the account.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pipeline#account_id Pipeline#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pipeline#account_id | Pipeline#account_id}
 
 ---
 
@@ -994,7 +996,7 @@ public string Name { get; set; }
 
 Specifies the name of the Pipeline.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pipeline#name Pipeline#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pipeline#name | Pipeline#name}
 
 ---
 
@@ -1008,7 +1010,7 @@ public string Sql { get; set; }
 
 Specifies SQL for the Pipeline processing flow.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pipeline#sql Pipeline#sql}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/pipeline#sql | Pipeline#sql}
 
 ---
 
@@ -1028,6 +1030,8 @@ new PipelineTables {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PipelineTablesList <a name="PipelineTablesList" id="@cdktn/provider-cloudflare.pipeline.PipelineTablesList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pipeline.PipelineTablesList.Initializer"></a>
 
@@ -1177,6 +1181,8 @@ public string Fqn { get; }
 
 
 ### PipelineTablesOutputReference <a name="PipelineTablesOutputReference" id="@cdktn/provider-cloudflare.pipeline.PipelineTablesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pipeline.PipelineTablesOutputReference.Initializer"></a>
 

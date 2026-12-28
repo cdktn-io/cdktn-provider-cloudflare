@@ -4,7 +4,9 @@
 
 ### AiSecurityCustomTopics <a name="AiSecurityCustomTopics" id="@cdktn/provider-cloudflare.aiSecurityCustomTopics.AiSecurityCustomTopics"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security_custom_topics cloudflare_ai_security_custom_topics}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security_custom_topics | cloudflare_ai_security_custom_topics}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.aiSecurityCustomTopics.AiSecurityCustomTopics.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the AiSecurityCustomTopics to 
 
 The id of the existing AiSecurityCustomTopics that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security_custom_topics#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security_custom_topics#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -900,7 +902,7 @@ public readonly zoneId: string;
 
 Defines the zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security_custom_topics#zone_id AiSecurityCustomTopics#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security_custom_topics#zone_id | AiSecurityCustomTopics#zone_id}
 
 ---
 
@@ -914,7 +916,7 @@ public readonly topics: IResolvable | AiSecurityCustomTopicsTopics[];
 
 Custom topic categories for AI Security for Apps content detection.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security_custom_topics#topics AiSecurityCustomTopics#topics}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security_custom_topics#topics | AiSecurityCustomTopics#topics}
 
 ---
 
@@ -947,7 +949,7 @@ public readonly label: string;
 
 Unique label identifier. Must contain only lowercase letters (a–z), digits (0–9), and hyphens.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security_custom_topics#label AiSecurityCustomTopics#label}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security_custom_topics#label | AiSecurityCustomTopics#label}
 
 ---
 
@@ -963,13 +965,15 @@ Description of the topic category.
 
 Must contain 2–50 UTF-8 bytes. Text in any language is supported, including spaces, numbers, punctuation, and symbols. Tabs, line breaks, invalid text, and invisible formatting characters are not allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security_custom_topics#topic AiSecurityCustomTopics#topic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/ai_security_custom_topics#topic | AiSecurityCustomTopics#topic}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AiSecurityCustomTopicsTopicsList <a name="AiSecurityCustomTopicsTopicsList" id="@cdktn/provider-cloudflare.aiSecurityCustomTopics.AiSecurityCustomTopicsTopicsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.aiSecurityCustomTopics.AiSecurityCustomTopicsTopicsList.Initializer"></a>
 
@@ -1130,6 +1134,8 @@ public readonly internalValue: IResolvable | AiSecurityCustomTopicsTopics[];
 
 
 ### AiSecurityCustomTopicsTopicsOutputReference <a name="AiSecurityCustomTopicsTopicsOutputReference" id="@cdktn/provider-cloudflare.aiSecurityCustomTopics.AiSecurityCustomTopicsTopicsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.aiSecurityCustomTopics.AiSecurityCustomTopicsTopicsOutputReference.Initializer"></a>
 

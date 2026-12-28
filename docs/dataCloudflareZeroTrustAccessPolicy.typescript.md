@@ -4,7 +4,9 @@
 
 ### DataCloudflareZeroTrustAccessPolicy <a name="DataCloudflareZeroTrustAccessPolicy" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policy cloudflare_zero_trust_access_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policy | cloudflare_zero_trust_access_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicy.Initializer"></a>
 
@@ -429,7 +431,7 @@ The construct id used in the generated config for the DataCloudflareZeroTrustAcc
 
 The id of the existing DataCloudflareZeroTrustAccessPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -972,7 +974,7 @@ public readonly policyId: string;
 
 The UUID of the policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policy#policy_id DataCloudflareZeroTrustAccessPolicy#policy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policy#policy_id | DataCloudflareZeroTrustAccessPolicy#policy_id}
 
 ---
 
@@ -986,7 +988,7 @@ public readonly accountId: string;
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policy#account_id DataCloudflareZeroTrustAccessPolicy#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_access_policy#account_id | DataCloudflareZeroTrustAccessPolicy#account_id}
 
 ---
 
@@ -1951,6 +1953,8 @@ const dataCloudflareZeroTrustAccessPolicyRequireUserRiskScore: dataCloudflareZer
 
 ### DataCloudflareZeroTrustAccessPolicyApprovalGroupsList <a name="DataCloudflareZeroTrustAccessPolicyApprovalGroupsList" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyApprovalGroupsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyApprovalGroupsList.Initializer"></a>
 
 ```typescript
@@ -2099,6 +2103,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflareZeroTrustAccessPolicyApprovalGroupsOutputReference <a name="DataCloudflareZeroTrustAccessPolicyApprovalGroupsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyApprovalGroupsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyApprovalGroupsOutputReference.Initializer"></a>
 
@@ -2400,6 +2406,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyApprovalGroups
 
 ### DataCloudflareZeroTrustAccessPolicyConnectionRulesOutputReference <a name="DataCloudflareZeroTrustAccessPolicyConnectionRulesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyConnectionRulesOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyConnectionRulesOutputReference.Initializer"></a>
 
 ```typescript
@@ -2659,6 +2667,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyConnectionRule
 
 
 ### DataCloudflareZeroTrustAccessPolicyConnectionRulesRdpOutputReference <a name="DataCloudflareZeroTrustAccessPolicyConnectionRulesRdpOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyConnectionRulesRdpOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyConnectionRulesRdpOutputReference.Initializer"></a>
 
@@ -2931,6 +2941,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyConnectionRule
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeAnyValidServiceTokenOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeAnyValidServiceTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeAnyValidServiceTokenOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeAnyValidServiceTokenOutputReference.Initializer"></a>
 
 ```typescript
@@ -3179,6 +3191,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeAnyVali
 
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeAuthContextOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeAuthContextOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeAuthContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeAuthContextOutputReference.Initializer"></a>
 
@@ -3462,6 +3476,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeAuthCon
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeAuthMethodOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeAuthMethodOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeAuthMethodOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeAuthMethodOutputReference.Initializer"></a>
 
 ```typescript
@@ -3721,6 +3737,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeAuthMet
 
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeAzureAdOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeAzureAdOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeAzureAdOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeAzureAdOutputReference.Initializer"></a>
 
@@ -3993,6 +4011,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeAzureAd
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeCertificateOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeCertificateOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeCertificateOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeCertificateOutputReference.Initializer"></a>
 
 ```typescript
@@ -4241,6 +4261,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeCertifi
 
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeCloudflareAccountMemberOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeCloudflareAccountMemberOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeCloudflareAccountMemberOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeCloudflareAccountMemberOutputReference.Initializer"></a>
 
@@ -4502,6 +4524,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeCloudfl
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeCommonNameOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeCommonNameOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeCommonNameOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeCommonNameOutputReference.Initializer"></a>
 
 ```typescript
@@ -4761,6 +4785,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeCommonN
 
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeDevicePostureOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeDevicePostureOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeDevicePostureOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeDevicePostureOutputReference.Initializer"></a>
 
@@ -5033,6 +5059,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeDeviceP
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeEmailDomainOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeEmailDomainOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeEmailDomainOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeEmailDomainOutputReference.Initializer"></a>
 
 ```typescript
@@ -5292,6 +5320,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeEmailDo
 
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeEmailListStructOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeEmailListStructOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeEmailListStructOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeEmailListStructOutputReference.Initializer"></a>
 
@@ -5553,6 +5583,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeEmailLi
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeEmailOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeEmailOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeEmailOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeEmailOutputReference.Initializer"></a>
 
 ```typescript
@@ -5813,6 +5845,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeEmail;
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeEveryoneOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeEveryoneOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeEveryoneOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeEveryoneOutputReference.Initializer"></a>
 
 ```typescript
@@ -6061,6 +6095,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeEveryon
 
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeExternalEvaluationOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeExternalEvaluationOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeExternalEvaluationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeExternalEvaluationOutputReference.Initializer"></a>
 
@@ -6333,6 +6369,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeExterna
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeGeoOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeGeoOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeGeoOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeGeoOutputReference.Initializer"></a>
 
 ```typescript
@@ -6592,6 +6630,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeGeo;
 
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeGithubOrganizationOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeGithubOrganizationOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeGithubOrganizationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeGithubOrganizationOutputReference.Initializer"></a>
 
@@ -6875,6 +6915,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeGithubO
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeGroupOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeGroupOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeGroupOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeGroupOutputReference.Initializer"></a>
 
 ```typescript
@@ -7134,6 +7176,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeGroup;
 
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeGsuiteOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeGsuiteOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeGsuiteOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeGsuiteOutputReference.Initializer"></a>
 
@@ -7406,6 +7450,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeGsuite;
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeIpListStructOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeIpListStructOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeIpListStructOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeIpListStructOutputReference.Initializer"></a>
 
 ```typescript
@@ -7665,6 +7711,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeIpListS
 
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeIpOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeIpOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeIpOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeIpOutputReference.Initializer"></a>
 
@@ -7926,6 +7974,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeIp;
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeLinkedAppTokenOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeLinkedAppTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeLinkedAppTokenOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeLinkedAppTokenOutputReference.Initializer"></a>
 
 ```typescript
@@ -8186,6 +8236,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeLinkedA
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeList <a name="DataCloudflareZeroTrustAccessPolicyExcludeList" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeList.Initializer"></a>
 
 ```typescript
@@ -8334,6 +8386,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeLoginMethodOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeLoginMethodOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeLoginMethodOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeLoginMethodOutputReference.Initializer"></a>
 
@@ -8594,6 +8648,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeLoginMe
 
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeOidcOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeOidcOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeOidcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeOidcOutputReference.Initializer"></a>
 
@@ -8877,6 +8933,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeOidc;
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeOktaOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeOktaOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeOktaOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeOktaOutputReference.Initializer"></a>
 
 ```typescript
@@ -9147,6 +9205,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeOkta;
 
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeOutputReference.Initializer"></a>
 
@@ -9712,6 +9772,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExclude;
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeSamlOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeSamlOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeSamlOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeSamlOutputReference.Initializer"></a>
 
 ```typescript
@@ -9994,6 +10056,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeSaml;
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeServiceTokenOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeServiceTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeServiceTokenOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeServiceTokenOutputReference.Initializer"></a>
 
 ```typescript
@@ -10253,6 +10317,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeService
 
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeServiceTokenTagOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeServiceTokenTagOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeServiceTokenTagOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeServiceTokenTagOutputReference.Initializer"></a>
 
@@ -10525,6 +10591,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeService
 
 ### DataCloudflareZeroTrustAccessPolicyExcludeUserRiskScoreOutputReference <a name="DataCloudflareZeroTrustAccessPolicyExcludeUserRiskScoreOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeUserRiskScoreOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyExcludeUserRiskScoreOutputReference.Initializer"></a>
 
 ```typescript
@@ -10785,6 +10853,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyExcludeUserRis
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeAnyValidServiceTokenOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeAnyValidServiceTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeAnyValidServiceTokenOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeAnyValidServiceTokenOutputReference.Initializer"></a>
 
 ```typescript
@@ -11033,6 +11103,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeAnyVali
 
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeAuthContextOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeAuthContextOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeAuthContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeAuthContextOutputReference.Initializer"></a>
 
@@ -11316,6 +11388,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeAuthCon
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeAuthMethodOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeAuthMethodOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeAuthMethodOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeAuthMethodOutputReference.Initializer"></a>
 
 ```typescript
@@ -11575,6 +11649,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeAuthMet
 
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeAzureAdOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeAzureAdOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeAzureAdOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeAzureAdOutputReference.Initializer"></a>
 
@@ -11847,6 +11923,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeAzureAd
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeCertificateOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeCertificateOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeCertificateOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeCertificateOutputReference.Initializer"></a>
 
 ```typescript
@@ -12095,6 +12173,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeCertifi
 
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeCloudflareAccountMemberOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeCloudflareAccountMemberOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeCloudflareAccountMemberOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeCloudflareAccountMemberOutputReference.Initializer"></a>
 
@@ -12356,6 +12436,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeCloudfl
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeCommonNameOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeCommonNameOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeCommonNameOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeCommonNameOutputReference.Initializer"></a>
 
 ```typescript
@@ -12615,6 +12697,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeCommonN
 
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeDevicePostureOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeDevicePostureOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeDevicePostureOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeDevicePostureOutputReference.Initializer"></a>
 
@@ -12887,6 +12971,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeDeviceP
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeEmailDomainOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeEmailDomainOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeEmailDomainOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeEmailDomainOutputReference.Initializer"></a>
 
 ```typescript
@@ -13146,6 +13232,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeEmailDo
 
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeEmailListStructOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeEmailListStructOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeEmailListStructOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeEmailListStructOutputReference.Initializer"></a>
 
@@ -13407,6 +13495,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeEmailLi
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeEmailOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeEmailOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeEmailOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeEmailOutputReference.Initializer"></a>
 
 ```typescript
@@ -13667,6 +13757,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeEmail;
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeEveryoneOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeEveryoneOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeEveryoneOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeEveryoneOutputReference.Initializer"></a>
 
 ```typescript
@@ -13915,6 +14007,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeEveryon
 
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeExternalEvaluationOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeExternalEvaluationOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeExternalEvaluationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeExternalEvaluationOutputReference.Initializer"></a>
 
@@ -14187,6 +14281,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeExterna
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeGeoOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeGeoOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeGeoOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeGeoOutputReference.Initializer"></a>
 
 ```typescript
@@ -14446,6 +14542,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeGeo;
 
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeGithubOrganizationOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeGithubOrganizationOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeGithubOrganizationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeGithubOrganizationOutputReference.Initializer"></a>
 
@@ -14729,6 +14827,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeGithubO
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeGroupOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeGroupOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeGroupOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeGroupOutputReference.Initializer"></a>
 
 ```typescript
@@ -14988,6 +15088,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeGroup;
 
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeGsuiteOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeGsuiteOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeGsuiteOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeGsuiteOutputReference.Initializer"></a>
 
@@ -15260,6 +15362,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeGsuite;
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeIpListStructOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeIpListStructOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeIpListStructOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeIpListStructOutputReference.Initializer"></a>
 
 ```typescript
@@ -15519,6 +15623,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeIpListS
 
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeIpOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeIpOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeIpOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeIpOutputReference.Initializer"></a>
 
@@ -15780,6 +15886,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeIp;
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeLinkedAppTokenOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeLinkedAppTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeLinkedAppTokenOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeLinkedAppTokenOutputReference.Initializer"></a>
 
 ```typescript
@@ -16040,6 +16148,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeLinkedA
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeList <a name="DataCloudflareZeroTrustAccessPolicyIncludeList" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeList.Initializer"></a>
 
 ```typescript
@@ -16188,6 +16298,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeLoginMethodOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeLoginMethodOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeLoginMethodOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeLoginMethodOutputReference.Initializer"></a>
 
@@ -16448,6 +16560,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeLoginMe
 
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeOidcOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeOidcOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeOidcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeOidcOutputReference.Initializer"></a>
 
@@ -16731,6 +16845,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeOidc;
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeOktaOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeOktaOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeOktaOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeOktaOutputReference.Initializer"></a>
 
 ```typescript
@@ -17001,6 +17117,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeOkta;
 
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeOutputReference.Initializer"></a>
 
@@ -17566,6 +17684,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyInclude;
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeSamlOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeSamlOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeSamlOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeSamlOutputReference.Initializer"></a>
 
 ```typescript
@@ -17848,6 +17968,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeSaml;
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeServiceTokenOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeServiceTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeServiceTokenOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeServiceTokenOutputReference.Initializer"></a>
 
 ```typescript
@@ -18107,6 +18229,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeService
 
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeServiceTokenTagOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeServiceTokenTagOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeServiceTokenTagOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeServiceTokenTagOutputReference.Initializer"></a>
 
@@ -18379,6 +18503,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeService
 
 ### DataCloudflareZeroTrustAccessPolicyIncludeUserRiskScoreOutputReference <a name="DataCloudflareZeroTrustAccessPolicyIncludeUserRiskScoreOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeUserRiskScoreOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyIncludeUserRiskScoreOutputReference.Initializer"></a>
 
 ```typescript
@@ -18638,6 +18764,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyIncludeUserRis
 
 
 ### DataCloudflareZeroTrustAccessPolicyMfaConfigOutputReference <a name="DataCloudflareZeroTrustAccessPolicyMfaConfigOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyMfaConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyMfaConfigOutputReference.Initializer"></a>
 
@@ -18921,6 +19049,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyMfaConfig;
 
 ### DataCloudflareZeroTrustAccessPolicyRequireAnyValidServiceTokenOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireAnyValidServiceTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireAnyValidServiceTokenOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireAnyValidServiceTokenOutputReference.Initializer"></a>
 
 ```typescript
@@ -19169,6 +19299,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireAnyVali
 
 
 ### DataCloudflareZeroTrustAccessPolicyRequireAuthContextOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireAuthContextOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireAuthContextOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireAuthContextOutputReference.Initializer"></a>
 
@@ -19452,6 +19584,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireAuthCon
 
 ### DataCloudflareZeroTrustAccessPolicyRequireAuthMethodOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireAuthMethodOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireAuthMethodOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireAuthMethodOutputReference.Initializer"></a>
 
 ```typescript
@@ -19711,6 +19845,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireAuthMet
 
 
 ### DataCloudflareZeroTrustAccessPolicyRequireAzureAdOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireAzureAdOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireAzureAdOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireAzureAdOutputReference.Initializer"></a>
 
@@ -19983,6 +20119,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireAzureAd
 
 ### DataCloudflareZeroTrustAccessPolicyRequireCertificateOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireCertificateOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireCertificateOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireCertificateOutputReference.Initializer"></a>
 
 ```typescript
@@ -20231,6 +20369,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireCertifi
 
 
 ### DataCloudflareZeroTrustAccessPolicyRequireCloudflareAccountMemberOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireCloudflareAccountMemberOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireCloudflareAccountMemberOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireCloudflareAccountMemberOutputReference.Initializer"></a>
 
@@ -20492,6 +20632,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireCloudfl
 
 ### DataCloudflareZeroTrustAccessPolicyRequireCommonNameOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireCommonNameOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireCommonNameOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireCommonNameOutputReference.Initializer"></a>
 
 ```typescript
@@ -20751,6 +20893,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireCommonN
 
 
 ### DataCloudflareZeroTrustAccessPolicyRequireDevicePostureOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireDevicePostureOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireDevicePostureOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireDevicePostureOutputReference.Initializer"></a>
 
@@ -21023,6 +21167,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireDeviceP
 
 ### DataCloudflareZeroTrustAccessPolicyRequireEmailDomainOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireEmailDomainOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireEmailDomainOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireEmailDomainOutputReference.Initializer"></a>
 
 ```typescript
@@ -21282,6 +21428,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireEmailDo
 
 
 ### DataCloudflareZeroTrustAccessPolicyRequireEmailListStructOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireEmailListStructOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireEmailListStructOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireEmailListStructOutputReference.Initializer"></a>
 
@@ -21543,6 +21691,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireEmailLi
 
 ### DataCloudflareZeroTrustAccessPolicyRequireEmailOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireEmailOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireEmailOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireEmailOutputReference.Initializer"></a>
 
 ```typescript
@@ -21803,6 +21953,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireEmail;
 
 ### DataCloudflareZeroTrustAccessPolicyRequireEveryoneOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireEveryoneOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireEveryoneOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireEveryoneOutputReference.Initializer"></a>
 
 ```typescript
@@ -22051,6 +22203,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireEveryon
 
 
 ### DataCloudflareZeroTrustAccessPolicyRequireExternalEvaluationOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireExternalEvaluationOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireExternalEvaluationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireExternalEvaluationOutputReference.Initializer"></a>
 
@@ -22323,6 +22477,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireExterna
 
 ### DataCloudflareZeroTrustAccessPolicyRequireGeoOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireGeoOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireGeoOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireGeoOutputReference.Initializer"></a>
 
 ```typescript
@@ -22582,6 +22738,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireGeo;
 
 
 ### DataCloudflareZeroTrustAccessPolicyRequireGithubOrganizationOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireGithubOrganizationOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireGithubOrganizationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireGithubOrganizationOutputReference.Initializer"></a>
 
@@ -22865,6 +23023,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireGithubO
 
 ### DataCloudflareZeroTrustAccessPolicyRequireGroupOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireGroupOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireGroupOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireGroupOutputReference.Initializer"></a>
 
 ```typescript
@@ -23124,6 +23284,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireGroup;
 
 
 ### DataCloudflareZeroTrustAccessPolicyRequireGsuiteOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireGsuiteOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireGsuiteOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireGsuiteOutputReference.Initializer"></a>
 
@@ -23396,6 +23558,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireGsuite;
 
 ### DataCloudflareZeroTrustAccessPolicyRequireIpListStructOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireIpListStructOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireIpListStructOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireIpListStructOutputReference.Initializer"></a>
 
 ```typescript
@@ -23655,6 +23819,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireIpListS
 
 
 ### DataCloudflareZeroTrustAccessPolicyRequireIpOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireIpOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireIpOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireIpOutputReference.Initializer"></a>
 
@@ -23916,6 +24082,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireIp;
 
 ### DataCloudflareZeroTrustAccessPolicyRequireLinkedAppTokenOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireLinkedAppTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireLinkedAppTokenOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireLinkedAppTokenOutputReference.Initializer"></a>
 
 ```typescript
@@ -24176,6 +24344,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireLinkedA
 
 ### DataCloudflareZeroTrustAccessPolicyRequireList <a name="DataCloudflareZeroTrustAccessPolicyRequireList" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireList.Initializer"></a>
 
 ```typescript
@@ -24324,6 +24494,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflareZeroTrustAccessPolicyRequireLoginMethodOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireLoginMethodOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireLoginMethodOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireLoginMethodOutputReference.Initializer"></a>
 
@@ -24584,6 +24756,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireLoginMe
 
 
 ### DataCloudflareZeroTrustAccessPolicyRequireOidcOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireOidcOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireOidcOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireOidcOutputReference.Initializer"></a>
 
@@ -24867,6 +25041,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireOidc;
 
 ### DataCloudflareZeroTrustAccessPolicyRequireOktaOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireOktaOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireOktaOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireOktaOutputReference.Initializer"></a>
 
 ```typescript
@@ -25137,6 +25313,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireOkta;
 
 
 ### DataCloudflareZeroTrustAccessPolicyRequireOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireOutputReference.Initializer"></a>
 
@@ -25702,6 +25880,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequire;
 
 ### DataCloudflareZeroTrustAccessPolicyRequireSamlOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireSamlOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireSamlOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireSamlOutputReference.Initializer"></a>
 
 ```typescript
@@ -25984,6 +26164,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireSaml;
 
 ### DataCloudflareZeroTrustAccessPolicyRequireServiceTokenOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireServiceTokenOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireServiceTokenOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireServiceTokenOutputReference.Initializer"></a>
 
 ```typescript
@@ -26243,6 +26425,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireService
 
 
 ### DataCloudflareZeroTrustAccessPolicyRequireServiceTokenTagOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireServiceTokenTagOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireServiceTokenTagOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireServiceTokenTagOutputReference.Initializer"></a>
 
@@ -26514,6 +26698,8 @@ public readonly internalValue: DataCloudflareZeroTrustAccessPolicyRequireService
 
 
 ### DataCloudflareZeroTrustAccessPolicyRequireUserRiskScoreOutputReference <a name="DataCloudflareZeroTrustAccessPolicyRequireUserRiskScoreOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireUserRiskScoreOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustAccessPolicy.DataCloudflareZeroTrustAccessPolicyRequireUserRiskScoreOutputReference.Initializer"></a>
 

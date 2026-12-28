@@ -4,7 +4,9 @@
 
 ### UrlNormalizationSettings <a name="UrlNormalizationSettings" id="@cdktn/provider-cloudflare.urlNormalizationSettings.UrlNormalizationSettings"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/url_normalization_settings cloudflare_url_normalization_settings}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/url_normalization_settings | cloudflare_url_normalization_settings}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.urlNormalizationSettings.UrlNormalizationSettings.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the UrlNormalizationSettings t
 
 The id of the existing UrlNormalizationSettings that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/url_normalization_settings#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/url_normalization_settings#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -914,7 +916,7 @@ public string Scope { get; set; }
 
 The scope of the URL normalization. Available values: "incoming", "both", "none".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/url_normalization_settings#scope UrlNormalizationSettings#scope}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/url_normalization_settings#scope | UrlNormalizationSettings#scope}
 
 ---
 
@@ -928,7 +930,7 @@ public string Type { get; set; }
 
 The type of URL normalization performed by Cloudflare. Available values: "cloudflare", "rfc3986".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/url_normalization_settings#type UrlNormalizationSettings#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/url_normalization_settings#type | UrlNormalizationSettings#type}
 
 ---
 
@@ -942,7 +944,7 @@ public string ZoneId { get; set; }
 
 The unique ID of the zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/url_normalization_settings#zone_id UrlNormalizationSettings#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/url_normalization_settings#zone_id | UrlNormalizationSettings#zone_id}
 
 ---
 

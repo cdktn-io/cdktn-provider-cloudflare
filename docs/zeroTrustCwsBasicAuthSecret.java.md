@@ -4,7 +4,9 @@
 
 ### ZeroTrustCwsBasicAuthSecret <a name="ZeroTrustCwsBasicAuthSecret" id="@cdktn/provider-cloudflare.zeroTrustCwsBasicAuthSecret.ZeroTrustCwsBasicAuthSecret"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret cloudflare_zero_trust_cws_basic_auth_secret}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret | cloudflare_zero_trust_cws_basic_auth_secret}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustCwsBasicAuthSecret.ZeroTrustCwsBasicAuthSecret.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 Cloudflare account ID (32-character hexadecimal string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#account_id ZeroTrustCwsBasicAuthSecret#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#account_id | ZeroTrustCwsBasicAuthSecret#account_id}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 ID of the parent credential.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#credential_id ZeroTrustCwsBasicAuthSecret#credential_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#credential_id | ZeroTrustCwsBasicAuthSecret#credential_id}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Optional deactivation deadline (RFC 3339). Omit or null for no expiry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#expires_at ZeroTrustCwsBasicAuthSecret#expires_at}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#expires_at | ZeroTrustCwsBasicAuthSecret#expires_at}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Password stored only as a one-way hash and never returned. Maximum 72 UTF-8 bytes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#password ZeroTrustCwsBasicAuthSecret#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#password | ZeroTrustCwsBasicAuthSecret#password}
 
 ---
 
@@ -638,7 +640,7 @@ The construct id used in the generated config for the ZeroTrustCwsBasicAuthSecre
 
 The id of the existing ZeroTrustCwsBasicAuthSecret that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1063,7 +1065,7 @@ public java.lang.String getAccountId();
 
 Cloudflare account ID (32-character hexadecimal string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#account_id ZeroTrustCwsBasicAuthSecret#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#account_id | ZeroTrustCwsBasicAuthSecret#account_id}
 
 ---
 
@@ -1077,7 +1079,7 @@ public java.lang.String getCredentialId();
 
 ID of the parent credential.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#credential_id ZeroTrustCwsBasicAuthSecret#credential_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#credential_id | ZeroTrustCwsBasicAuthSecret#credential_id}
 
 ---
 
@@ -1091,7 +1093,7 @@ public java.lang.String getExpiresAt();
 
 Optional deactivation deadline (RFC 3339). Omit or null for no expiry.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#expires_at ZeroTrustCwsBasicAuthSecret#expires_at}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#expires_at | ZeroTrustCwsBasicAuthSecret#expires_at}
 
 ---
 
@@ -1105,7 +1107,7 @@ public java.lang.String getPassword();
 
 Password stored only as a one-way hash and never returned. Maximum 72 UTF-8 bytes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#password ZeroTrustCwsBasicAuthSecret#password}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_secret#password | ZeroTrustCwsBasicAuthSecret#password}
 
 ---
 

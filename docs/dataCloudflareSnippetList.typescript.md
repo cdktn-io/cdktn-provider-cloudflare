@@ -4,7 +4,9 @@
 
 ### DataCloudflareSnippetList <a name="DataCloudflareSnippetList" id="@cdktn/provider-cloudflare.dataCloudflareSnippetList.DataCloudflareSnippetList"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippet_list cloudflare_snippet_list}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippet_list | cloudflare_snippet_list}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareSnippetList.DataCloudflareSnippetList.Initializer"></a>
 
@@ -436,7 +438,7 @@ The construct id used in the generated config for the DataCloudflareSnippetList 
 
 The id of the existing DataCloudflareSnippetList that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippet_list#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippet_list#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -770,7 +772,7 @@ public readonly maxItems: number;
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippet_list#max_items DataCloudflareSnippetList#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippet_list#max_items | DataCloudflareSnippetList#max_items}
 
 ---
 
@@ -784,7 +786,7 @@ public readonly zoneId: string;
 
 Use this field to specify the unique ID of the zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippet_list#zone_id DataCloudflareSnippetList#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/snippet_list#zone_id | DataCloudflareSnippetList#zone_id}
 
 ---
 
@@ -802,6 +804,8 @@ const dataCloudflareSnippetListResult: dataCloudflareSnippetList.DataCloudflareS
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataCloudflareSnippetListResultList <a name="DataCloudflareSnippetListResultList" id="@cdktn/provider-cloudflare.dataCloudflareSnippetList.DataCloudflareSnippetListResultList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareSnippetList.DataCloudflareSnippetListResultList.Initializer"></a>
 
@@ -951,6 +955,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflareSnippetListResultOutputReference <a name="DataCloudflareSnippetListResultOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareSnippetList.DataCloudflareSnippetListResultOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareSnippetList.DataCloudflareSnippetListResultOutputReference.Initializer"></a>
 

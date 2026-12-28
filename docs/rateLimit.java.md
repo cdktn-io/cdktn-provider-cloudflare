@@ -4,7 +4,9 @@
 
 ### RateLimit <a name="RateLimit" id="@cdktn/provider-cloudflare.rateLimit.RateLimit"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit cloudflare_rate_limit}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit | cloudflare_rate_limit}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.rateLimit.RateLimit.Initializer"></a>
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 The action to perform when the threshold of matched traffic within the configured period is exceeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#action RateLimit#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#action | RateLimit#action}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Determines which traffic the rate limit counts towards the threshold.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#match RateLimit#match}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#match | RateLimit#match}
 
 ---
 
@@ -136,7 +138,7 @@ The time in seconds (an integer value) to count matching traffic.
 
 If the count exceeds the configured threshold within this period, Cloudflare will perform the configured action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#period RateLimit#period}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#period | RateLimit#period}
 
 ---
 
@@ -148,7 +150,7 @@ The threshold that will trigger the configured mitigation action.
 
 Configure this value along with the `period` property to establish a threshold per period.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#threshold RateLimit#threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#threshold | RateLimit#threshold}
 
 ---
 
@@ -158,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Defines an identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#zone_id RateLimit#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#zone_id | RateLimit#zone_id}
 
 ---
 
@@ -168,7 +170,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Defines the unique identifier of the rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#rate_limit_id RateLimit#rate_limit_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#rate_limit_id | RateLimit#rate_limit_id}
 
 ---
 
@@ -685,7 +687,7 @@ The construct id used in the generated config for the RateLimit to import.
 
 The id of the existing RateLimit that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1046,7 +1048,7 @@ public java.lang.String getMode();
 
 The action to perform. Available values: "simulate", "ban", "challenge", "js_challenge", "managed_challenge".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#mode RateLimit#mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#mode | RateLimit#mode}
 
 ---
 
@@ -1063,7 +1065,7 @@ A custom content type and reponse to return when the threshold is exceeded.
 The custom response configured in this object will override the custom error for the zone. This object is optional.
 Notes: If you omit this object, Cloudflare will use the default HTML error page. If "mode" is "challenge", "managed_challenge", or "js_challenge", Cloudflare will use the zone challenge pages and you should not provide the "response" object.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#response RateLimit#response}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#response | RateLimit#response}
 
 ---
 
@@ -1080,7 +1082,7 @@ The time in seconds during which Cloudflare will perform the mitigation action.
 Must be an integer value greater than or equal to the period.
 Notes: If "mode" is "challenge", "managed_challenge", or "js_challenge", Cloudflare will use the zone's Challenge Passage time and you should not provide this value.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#timeout RateLimit#timeout}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#timeout | RateLimit#timeout}
 
 ---
 
@@ -1116,7 +1118,7 @@ public java.lang.String getBody();
 
 The response body to return. The value must conform to the configured content type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#body RateLimit#body}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#body | RateLimit#body}
 
 ---
 
@@ -1130,7 +1132,7 @@ public java.lang.String getContentType();
 
 The content type of the body. Must be one of the following: `text/plain`, `text/xml`, or `application/json`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#content_type RateLimit#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#content_type | RateLimit#content_type}
 
 ---
 
@@ -1258,7 +1260,7 @@ public RateLimitAction getAction();
 
 The action to perform when the threshold of matched traffic within the configured period is exceeded.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#action RateLimit#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#action | RateLimit#action}
 
 ---
 
@@ -1272,7 +1274,7 @@ public RateLimitMatch getMatch();
 
 Determines which traffic the rate limit counts towards the threshold.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#match RateLimit#match}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#match | RateLimit#match}
 
 ---
 
@@ -1288,7 +1290,7 @@ The time in seconds (an integer value) to count matching traffic.
 
 If the count exceeds the configured threshold within this period, Cloudflare will perform the configured action.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#period RateLimit#period}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#period | RateLimit#period}
 
 ---
 
@@ -1304,7 +1306,7 @@ The threshold that will trigger the configured mitigation action.
 
 Configure this value along with the `period` property to establish a threshold per period.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#threshold RateLimit#threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#threshold | RateLimit#threshold}
 
 ---
 
@@ -1318,7 +1320,7 @@ public java.lang.String getZoneId();
 
 Defines an identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#zone_id RateLimit#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#zone_id | RateLimit#zone_id}
 
 ---
 
@@ -1332,7 +1334,7 @@ public java.lang.String getRateLimitId();
 
 Defines the unique identifier of the rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#rate_limit_id RateLimit#rate_limit_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#rate_limit_id | RateLimit#rate_limit_id}
 
 ---
 
@@ -1354,9 +1356,9 @@ RateLimitMatch.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-cloudflare.rateLimit.RateLimitMatch.property.headers">headers</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-cloudflare.rateLimit.RateLimitMatchHeaders">RateLimitMatchHeaders</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#headers RateLimit#headers}. |
-| <code><a href="#@cdktn/provider-cloudflare.rateLimit.RateLimitMatch.property.request">request</a></code> | <code><a href="#@cdktn/provider-cloudflare.rateLimit.RateLimitMatchRequest">RateLimitMatchRequest</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#request RateLimit#request}. |
-| <code><a href="#@cdktn/provider-cloudflare.rateLimit.RateLimitMatch.property.response">response</a></code> | <code><a href="#@cdktn/provider-cloudflare.rateLimit.RateLimitMatchResponse">RateLimitMatchResponse</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#response RateLimit#response}. |
+| <code><a href="#@cdktn/provider-cloudflare.rateLimit.RateLimitMatch.property.headers">headers</a></code> | <code>io.cdktn.cdktn.IResolvable\|java.util.List<<a href="#@cdktn/provider-cloudflare.rateLimit.RateLimitMatchHeaders">RateLimitMatchHeaders</a>></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#headers \| RateLimit#headers}. |
+| <code><a href="#@cdktn/provider-cloudflare.rateLimit.RateLimitMatch.property.request">request</a></code> | <code><a href="#@cdktn/provider-cloudflare.rateLimit.RateLimitMatchRequest">RateLimitMatchRequest</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#request \| RateLimit#request}. |
+| <code><a href="#@cdktn/provider-cloudflare.rateLimit.RateLimitMatch.property.response">response</a></code> | <code><a href="#@cdktn/provider-cloudflare.rateLimit.RateLimitMatchResponse">RateLimitMatchResponse</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#response \| RateLimit#response}. |
 
 ---
 
@@ -1368,7 +1370,7 @@ public IResolvable|java.util.List<RateLimitMatchHeaders> getHeaders();
 
 - *Type:* io.cdktn.cdktn.IResolvable|java.util.List<<a href="#@cdktn/provider-cloudflare.rateLimit.RateLimitMatchHeaders">RateLimitMatchHeaders</a>>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#headers RateLimit#headers}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#headers | RateLimit#headers}.
 
 ---
 
@@ -1380,7 +1382,7 @@ public RateLimitMatchRequest getRequest();
 
 - *Type:* <a href="#@cdktn/provider-cloudflare.rateLimit.RateLimitMatchRequest">RateLimitMatchRequest</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#request RateLimit#request}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#request | RateLimit#request}.
 
 ---
 
@@ -1392,7 +1394,7 @@ public RateLimitMatchResponse getResponse();
 
 - *Type:* <a href="#@cdktn/provider-cloudflare.rateLimit.RateLimitMatchResponse">RateLimitMatchResponse</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#response RateLimit#response}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#response | RateLimit#response}.
 
 ---
 
@@ -1430,7 +1432,7 @@ public java.lang.String getName();
 
 The name of the response header to match.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#name RateLimit#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#name | RateLimit#name}
 
 ---
 
@@ -1444,7 +1446,7 @@ public java.lang.String getOp();
 
 The operator used when matching: `eq` means "equal" and `ne` means "not equal". Available values: "eq", "ne".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#op RateLimit#op}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#op | RateLimit#op}
 
 ---
 
@@ -1458,7 +1460,7 @@ public java.lang.String getValue();
 
 The value of the response header, which must match exactly.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#value RateLimit#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#value | RateLimit#value}
 
 ---
 
@@ -1498,7 +1500,7 @@ The HTTP methods to match.
 
 You can specify a subset (for example, `['POST','PUT']`) or all methods (`['_ALL_']`). This field is optional when creating a rate limit.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#methods RateLimit#methods}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#methods | RateLimit#methods}
 
 ---
 
@@ -1514,7 +1516,7 @@ The HTTP schemes to match.
 
 You can specify one scheme (`['HTTPS']`), both schemes (`['HTTP','HTTPS']`), or all schemes (`['_ALL_']`). This field is optional.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#schemes RateLimit#schemes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#schemes | RateLimit#schemes}
 
 ---
 
@@ -1528,7 +1530,7 @@ public java.lang.String getUrl();
 
 The URL pattern to match, composed of a host and a path such as `example.org/path*`. Normalization is applied before the pattern is matched. `*` wildcards are expanded to match applicable traffic. Query strings are not matched. Set the value to `*` to match all traffic to your zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#url RateLimit#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#url | RateLimit#url}
 
 ---
 
@@ -1565,13 +1567,15 @@ When true, only the uncached traffic served from your origin servers will count 
 In this case, any cached traffic served by Cloudflare will not count towards rate limiting. This field is optional.
 Notes: This field is deprecated. Instead, use response headers and set "origin_traffic" to "false" to avoid legacy behaviour interacting with the "response_headers" property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#origin_traffic RateLimit#origin_traffic}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/rate_limit#origin_traffic | RateLimit#origin_traffic}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### RateLimitActionOutputReference <a name="RateLimitActionOutputReference" id="@cdktn/provider-cloudflare.rateLimit.RateLimitActionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.rateLimit.RateLimitActionOutputReference.Initializer"></a>
 
@@ -1922,6 +1926,8 @@ public IResolvable|RateLimitAction getInternalValue();
 
 ### RateLimitActionResponseOutputReference <a name="RateLimitActionResponseOutputReference" id="@cdktn/provider-cloudflare.rateLimit.RateLimitActionResponseOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.rateLimit.RateLimitActionResponseOutputReference.Initializer"></a>
 
 ```java
@@ -2229,6 +2235,8 @@ public IResolvable|RateLimitActionResponse getInternalValue();
 
 ### RateLimitMatchHeadersList <a name="RateLimitMatchHeadersList" id="@cdktn/provider-cloudflare.rateLimit.RateLimitMatchHeadersList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.rateLimit.RateLimitMatchHeadersList.Initializer"></a>
 
 ```java
@@ -2388,6 +2396,8 @@ public IResolvable|java.util.List<RateLimitMatchHeaders> getInternalValue();
 
 
 ### RateLimitMatchHeadersOutputReference <a name="RateLimitMatchHeadersOutputReference" id="@cdktn/provider-cloudflare.rateLimit.RateLimitMatchHeadersOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.rateLimit.RateLimitMatchHeadersOutputReference.Initializer"></a>
 
@@ -2742,6 +2752,8 @@ public IResolvable|RateLimitMatchHeaders getInternalValue();
 
 
 ### RateLimitMatchOutputReference <a name="RateLimitMatchOutputReference" id="@cdktn/provider-cloudflare.rateLimit.RateLimitMatchOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.rateLimit.RateLimitMatchOutputReference.Initializer"></a>
 
@@ -3118,6 +3130,8 @@ public IResolvable|RateLimitMatch getInternalValue();
 
 ### RateLimitMatchRequestOutputReference <a name="RateLimitMatchRequestOutputReference" id="@cdktn/provider-cloudflare.rateLimit.RateLimitMatchRequestOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.rateLimit.RateLimitMatchRequestOutputReference.Initializer"></a>
 
 ```java
@@ -3453,6 +3467,8 @@ public IResolvable|RateLimitMatchRequest getInternalValue();
 
 
 ### RateLimitMatchResponseOutputReference <a name="RateLimitMatchResponseOutputReference" id="@cdktn/provider-cloudflare.rateLimit.RateLimitMatchResponseOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.rateLimit.RateLimitMatchResponseOutputReference.Initializer"></a>
 

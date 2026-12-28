@@ -4,7 +4,9 @@
 
 ### DataCloudflareIpRanges <a name="DataCloudflareIpRanges" id="@cdktn/provider-cloudflare.dataCloudflareIpRanges.DataCloudflareIpRanges"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ip_ranges cloudflare_ip_ranges}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ip_ranges | cloudflare_ip_ranges}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareIpRanges.DataCloudflareIpRanges.Initializer"></a>
 
@@ -106,7 +108,7 @@ Must be unique amongst siblings in the same scope
 
 Specified as `jdcloud` to list IPs used by JD Cloud data centers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ip_ranges#networks DataCloudflareIpRanges#networks}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ip_ranges#networks | DataCloudflareIpRanges#networks}
 
 ---
 
@@ -535,7 +537,7 @@ The construct id used in the generated config for the DataCloudflareIpRanges to 
 
 The id of the existing DataCloudflareIpRanges that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ip_ranges#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ip_ranges#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -888,7 +890,7 @@ networks: str
 
 Specified as `jdcloud` to list IPs used by JD Cloud data centers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ip_ranges#networks DataCloudflareIpRanges#networks}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/ip_ranges#networks | DataCloudflareIpRanges#networks}
 
 ---
 

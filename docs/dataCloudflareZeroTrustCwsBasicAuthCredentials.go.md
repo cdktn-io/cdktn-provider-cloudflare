@@ -4,7 +4,9 @@
 
 ### DataCloudflareZeroTrustCwsBasicAuthCredentials <a name="DataCloudflareZeroTrustCwsBasicAuthCredentials" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsBasicAuthCredentials.DataCloudflareZeroTrustCwsBasicAuthCredentials"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials cloudflare_zero_trust_cws_basic_auth_credentials}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials | cloudflare_zero_trust_cws_basic_auth_credentials}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsBasicAuthCredentials.DataCloudflareZeroTrustCwsBasicAuthCredentials.Initializer"></a>
 
@@ -457,7 +459,7 @@ The construct id used in the generated config for the DataCloudflareZeroTrustCws
 
 The id of the existing DataCloudflareZeroTrustCwsBasicAuthCredentials that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -897,7 +899,7 @@ AccountId *string
 
 Cloudflare account ID (32-character hexadecimal string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials#account_id DataCloudflareZeroTrustCwsBasicAuthCredentials#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials#account_id | DataCloudflareZeroTrustCwsBasicAuthCredentials#account_id}
 
 ---
 
@@ -911,7 +913,7 @@ DeploymentId *string
 
 Filter to credentials attached to this deployment.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials#deployment_id DataCloudflareZeroTrustCwsBasicAuthCredentials#deployment_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials#deployment_id | DataCloudflareZeroTrustCwsBasicAuthCredentials#deployment_id}
 
 ---
 
@@ -925,7 +927,7 @@ Direction *string
 
 Sort direction (default: asc) Available values: "asc", "desc".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials#direction DataCloudflareZeroTrustCwsBasicAuthCredentials#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials#direction | DataCloudflareZeroTrustCwsBasicAuthCredentials#direction}
 
 ---
 
@@ -939,7 +941,7 @@ MaxItems *f64
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials#max_items DataCloudflareZeroTrustCwsBasicAuthCredentials#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials#max_items | DataCloudflareZeroTrustCwsBasicAuthCredentials#max_items}
 
 ---
 
@@ -953,7 +955,7 @@ Order *string
 
 Field to order results by (default: created_at) Available values: "username", "created_at", "updated_at".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials#order DataCloudflareZeroTrustCwsBasicAuthCredentials#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials#order | DataCloudflareZeroTrustCwsBasicAuthCredentials#order}
 
 ---
 
@@ -967,7 +969,7 @@ Username *string
 
 Filter by username (case-insensitive substring match).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials#username DataCloudflareZeroTrustCwsBasicAuthCredentials#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/zero_trust_cws_basic_auth_credentials#username | DataCloudflareZeroTrustCwsBasicAuthCredentials#username}
 
 ---
 
@@ -987,6 +989,8 @@ import "github.com/cdktn-io/cdktn-provider-cloudflare-go/cloudflare/v17/dataclou
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataCloudflareZeroTrustCwsBasicAuthCredentialsResultList <a name="DataCloudflareZeroTrustCwsBasicAuthCredentialsResultList" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsBasicAuthCredentials.DataCloudflareZeroTrustCwsBasicAuthCredentialsResultList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsBasicAuthCredentials.DataCloudflareZeroTrustCwsBasicAuthCredentialsResultList.Initializer"></a>
 
@@ -1136,6 +1140,8 @@ func Fqn() *string
 
 
 ### DataCloudflareZeroTrustCwsBasicAuthCredentialsResultOutputReference <a name="DataCloudflareZeroTrustCwsBasicAuthCredentialsResultOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsBasicAuthCredentials.DataCloudflareZeroTrustCwsBasicAuthCredentialsResultOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareZeroTrustCwsBasicAuthCredentials.DataCloudflareZeroTrustCwsBasicAuthCredentialsResultOutputReference.Initializer"></a>
 

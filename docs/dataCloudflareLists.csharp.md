@@ -4,7 +4,9 @@
 
 ### DataCloudflareLists <a name="DataCloudflareLists" id="@cdktn/provider-cloudflare.dataCloudflareLists.DataCloudflareLists"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/lists cloudflare_lists}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/lists | cloudflare_lists}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareLists.DataCloudflareLists.Initializer"></a>
 
@@ -436,7 +438,7 @@ The construct id used in the generated config for the DataCloudflareLists to imp
 
 The id of the existing DataCloudflareLists that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/lists#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/lists#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -780,7 +782,7 @@ public string AccountId { get; set; }
 
 The Account ID for this resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/lists#account_id DataCloudflareLists#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/lists#account_id | DataCloudflareLists#account_id}
 
 ---
 
@@ -794,7 +796,7 @@ public double MaxItems { get; set; }
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/lists#max_items DataCloudflareLists#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/lists#max_items | DataCloudflareLists#max_items}
 
 ---
 
@@ -814,6 +816,8 @@ new DataCloudflareListsResult {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataCloudflareListsResultList <a name="DataCloudflareListsResultList" id="@cdktn/provider-cloudflare.dataCloudflareLists.DataCloudflareListsResultList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareLists.DataCloudflareListsResultList.Initializer"></a>
 
@@ -963,6 +967,8 @@ public string Fqn { get; }
 
 
 ### DataCloudflareListsResultOutputReference <a name="DataCloudflareListsResultOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareLists.DataCloudflareListsResultOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareLists.DataCloudflareListsResultOutputReference.Initializer"></a>
 

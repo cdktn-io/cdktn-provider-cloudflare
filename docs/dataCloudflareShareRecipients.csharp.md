@@ -4,7 +4,9 @@
 
 ### DataCloudflareShareRecipients <a name="DataCloudflareShareRecipients" id="@cdktn/provider-cloudflare.dataCloudflareShareRecipients.DataCloudflareShareRecipients"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/share_recipients cloudflare_share_recipients}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/share_recipients | cloudflare_share_recipients}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareShareRecipients.DataCloudflareShareRecipients.Initializer"></a>
 
@@ -436,7 +438,7 @@ The construct id used in the generated config for the DataCloudflareShareRecipie
 
 The id of the existing DataCloudflareShareRecipients that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/share_recipients#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/share_recipients#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -828,7 +830,7 @@ public string AccountId { get; set; }
 
 Account identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/share_recipients#account_id DataCloudflareShareRecipients#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/share_recipients#account_id | DataCloudflareShareRecipients#account_id}
 
 ---
 
@@ -842,7 +844,7 @@ public string ShareId { get; set; }
 
 Share identifier tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/share_recipients#share_id DataCloudflareShareRecipients#share_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/share_recipients#share_id | DataCloudflareShareRecipients#share_id}
 
 ---
 
@@ -856,7 +858,7 @@ public bool|IResolvable IncludeResources { get; set; }
 
 Include resources in the response.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/share_recipients#include_resources DataCloudflareShareRecipients#include_resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/share_recipients#include_resources | DataCloudflareShareRecipients#include_resources}
 
 ---
 
@@ -870,7 +872,7 @@ public double MaxItems { get; set; }
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/share_recipients#max_items DataCloudflareShareRecipients#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/share_recipients#max_items | DataCloudflareShareRecipients#max_items}
 
 ---
 
@@ -903,6 +905,8 @@ new DataCloudflareShareRecipientsResultResources {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataCloudflareShareRecipientsResultList <a name="DataCloudflareShareRecipientsResultList" id="@cdktn/provider-cloudflare.dataCloudflareShareRecipients.DataCloudflareShareRecipientsResultList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareShareRecipients.DataCloudflareShareRecipientsResultList.Initializer"></a>
 
@@ -1052,6 +1056,8 @@ public string Fqn { get; }
 
 
 ### DataCloudflareShareRecipientsResultOutputReference <a name="DataCloudflareShareRecipientsResultOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareShareRecipients.DataCloudflareShareRecipientsResultOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareShareRecipients.DataCloudflareShareRecipientsResultOutputReference.Initializer"></a>
 
@@ -1386,6 +1392,8 @@ public DataCloudflareShareRecipientsResult InternalValue { get; }
 
 ### DataCloudflareShareRecipientsResultResourcesList <a name="DataCloudflareShareRecipientsResultResourcesList" id="@cdktn/provider-cloudflare.dataCloudflareShareRecipients.DataCloudflareShareRecipientsResultResourcesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareShareRecipients.DataCloudflareShareRecipientsResultResourcesList.Initializer"></a>
 
 ```csharp
@@ -1534,6 +1542,8 @@ public string Fqn { get; }
 
 
 ### DataCloudflareShareRecipientsResultResourcesOutputReference <a name="DataCloudflareShareRecipientsResultResourcesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareShareRecipients.DataCloudflareShareRecipientsResultResourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareShareRecipients.DataCloudflareShareRecipientsResultResourcesOutputReference.Initializer"></a>
 

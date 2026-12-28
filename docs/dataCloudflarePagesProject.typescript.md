@@ -4,7 +4,9 @@
 
 ### DataCloudflarePagesProject <a name="DataCloudflarePagesProject" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProject"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_project cloudflare_pages_project}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_project | cloudflare_pages_project}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProject.Initializer"></a>
 
@@ -429,7 +431,7 @@ The construct id used in the generated config for the DataCloudflarePagesProject
 
 The id of the existing DataCloudflarePagesProject that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_project#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_project#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1062,7 +1064,7 @@ Name of the Pages project.
 
 Must begin with a lowercase letter or digit and contain only lowercase letters, digits, and hyphens.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_project#project_name DataCloudflarePagesProject#project_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_project#project_name | DataCloudflarePagesProject#project_name}
 
 ---
 
@@ -1076,7 +1078,7 @@ public readonly accountId: string;
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_project#account_id DataCloudflarePagesProject#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_project#account_id | DataCloudflarePagesProject#account_id}
 
 ---
 
@@ -1568,6 +1570,8 @@ const dataCloudflarePagesProjectSourceConfig: dataCloudflarePagesProject.DataClo
 
 ### DataCloudflarePagesProjectBuildConfigOutputReference <a name="DataCloudflarePagesProjectBuildConfigOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectBuildConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectBuildConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -1883,6 +1887,8 @@ public readonly internalValue: DataCloudflarePagesProjectBuildConfig;
 
 ### DataCloudflarePagesProjectBuildImageAutoUpgradeOutputReference <a name="DataCloudflarePagesProjectBuildImageAutoUpgradeOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectBuildImageAutoUpgradeOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectBuildImageAutoUpgradeOutputReference.Initializer"></a>
 
 ```typescript
@@ -2153,6 +2159,8 @@ public readonly internalValue: DataCloudflarePagesProjectBuildImageAutoUpgrade;
 
 
 ### DataCloudflarePagesProjectCanonicalDeploymentBuildConfigOutputReference <a name="DataCloudflarePagesProjectCanonicalDeploymentBuildConfigOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentBuildConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentBuildConfigOutputReference.Initializer"></a>
 
@@ -2469,6 +2477,8 @@ public readonly internalValue: DataCloudflarePagesProjectCanonicalDeploymentBuil
 
 ### DataCloudflarePagesProjectCanonicalDeploymentDeploymentTriggerMetadataOutputReference <a name="DataCloudflarePagesProjectCanonicalDeploymentDeploymentTriggerMetadataOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentDeploymentTriggerMetadataOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentDeploymentTriggerMetadataOutputReference.Initializer"></a>
 
 ```typescript
@@ -2762,6 +2772,8 @@ public readonly internalValue: DataCloudflarePagesProjectCanonicalDeploymentDepl
 
 ### DataCloudflarePagesProjectCanonicalDeploymentDeploymentTriggerOutputReference <a name="DataCloudflarePagesProjectCanonicalDeploymentDeploymentTriggerOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentDeploymentTriggerOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentDeploymentTriggerOutputReference.Initializer"></a>
 
 ```typescript
@@ -3033,6 +3045,8 @@ public readonly internalValue: DataCloudflarePagesProjectCanonicalDeploymentDepl
 
 ### DataCloudflarePagesProjectCanonicalDeploymentEnvVarsMap <a name="DataCloudflarePagesProjectCanonicalDeploymentEnvVarsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentEnvVarsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentEnvVarsMap.Initializer"></a>
 
 ```typescript
@@ -3168,6 +3182,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectCanonicalDeploymentEnvVarsOutputReference <a name="DataCloudflarePagesProjectCanonicalDeploymentEnvVarsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentEnvVarsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentEnvVarsOutputReference.Initializer"></a>
 
@@ -3448,6 +3464,8 @@ public readonly internalValue: DataCloudflarePagesProjectCanonicalDeploymentEnvV
 
 
 ### DataCloudflarePagesProjectCanonicalDeploymentLatestStageOutputReference <a name="DataCloudflarePagesProjectCanonicalDeploymentLatestStageOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentLatestStageOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentLatestStageOutputReference.Initializer"></a>
 
@@ -3741,6 +3759,8 @@ public readonly internalValue: DataCloudflarePagesProjectCanonicalDeploymentLate
 
 
 ### DataCloudflarePagesProjectCanonicalDeploymentOutputReference <a name="DataCloudflarePagesProjectCanonicalDeploymentOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentOutputReference.Initializer"></a>
 
@@ -4189,6 +4209,8 @@ public readonly internalValue: DataCloudflarePagesProjectCanonicalDeployment;
 
 ### DataCloudflarePagesProjectCanonicalDeploymentSourceConfigOutputReference <a name="DataCloudflarePagesProjectCanonicalDeploymentSourceConfigOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentSourceConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentSourceConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -4581,6 +4603,8 @@ public readonly internalValue: DataCloudflarePagesProjectCanonicalDeploymentSour
 
 ### DataCloudflarePagesProjectCanonicalDeploymentSourceOutputReference <a name="DataCloudflarePagesProjectCanonicalDeploymentSourceOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentSourceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentSourceOutputReference.Initializer"></a>
 
 ```typescript
@@ -4852,6 +4876,8 @@ public readonly internalValue: DataCloudflarePagesProjectCanonicalDeploymentSour
 
 ### DataCloudflarePagesProjectCanonicalDeploymentStagesList <a name="DataCloudflarePagesProjectCanonicalDeploymentStagesList" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentStagesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentStagesList.Initializer"></a>
 
 ```typescript
@@ -5000,6 +5026,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectCanonicalDeploymentStagesOutputReference <a name="DataCloudflarePagesProjectCanonicalDeploymentStagesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentStagesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectCanonicalDeploymentStagesOutputReference.Initializer"></a>
 
@@ -5312,6 +5340,8 @@ public readonly internalValue: DataCloudflarePagesProjectCanonicalDeploymentStag
 
 ### DataCloudflarePagesProjectDeploymentConfigsOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsOutputReference.Initializer"></a>
 
 ```typescript
@@ -5583,6 +5613,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigs;
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewAiBindingsMap <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewAiBindingsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewAiBindingsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewAiBindingsMap.Initializer"></a>
 
 ```typescript
@@ -5718,6 +5750,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewAiBindingsOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewAiBindingsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewAiBindingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewAiBindingsOutputReference.Initializer"></a>
 
@@ -5988,6 +6022,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsMap <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsMap.Initializer"></a>
 
 ```typescript
@@ -6123,6 +6159,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewAnalyticsEngineDatasetsOutputReference.Initializer"></a>
 
@@ -6393,6 +6431,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewBrowsersMap <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewBrowsersMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewBrowsersMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewBrowsersMap.Initializer"></a>
 
 ```typescript
@@ -6528,6 +6568,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewBrowsersOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewBrowsersOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewBrowsersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewBrowsersOutputReference.Initializer"></a>
 
@@ -6787,6 +6829,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewD1DatabasesMap <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewD1DatabasesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewD1DatabasesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewD1DatabasesMap.Initializer"></a>
 
 ```typescript
@@ -6922,6 +6966,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewD1DatabasesOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewD1DatabasesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewD1DatabasesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewD1DatabasesOutputReference.Initializer"></a>
 
@@ -7192,6 +7238,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewDurableObjectNamespacesMap <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewDurableObjectNamespacesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewDurableObjectNamespacesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewDurableObjectNamespacesMap.Initializer"></a>
 
 ```typescript
@@ -7327,6 +7375,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewDurableObjectNamespacesOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewDurableObjectNamespacesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewDurableObjectNamespacesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewDurableObjectNamespacesOutputReference.Initializer"></a>
 
@@ -7597,6 +7647,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewEnvVarsMap <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewEnvVarsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewEnvVarsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewEnvVarsMap.Initializer"></a>
 
 ```typescript
@@ -7732,6 +7784,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewEnvVarsOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewEnvVarsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewEnvVarsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewEnvVarsOutputReference.Initializer"></a>
 
@@ -8013,6 +8067,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewHyperdriveBindingsMap <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewHyperdriveBindingsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewHyperdriveBindingsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewHyperdriveBindingsMap.Initializer"></a>
 
 ```typescript
@@ -8148,6 +8204,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewHyperdriveBindingsOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewHyperdriveBindingsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewHyperdriveBindingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewHyperdriveBindingsOutputReference.Initializer"></a>
 
@@ -8418,6 +8476,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewKvNamespacesMap <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewKvNamespacesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewKvNamespacesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewKvNamespacesMap.Initializer"></a>
 
 ```typescript
@@ -8553,6 +8613,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewKvNamespacesOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewKvNamespacesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewKvNamespacesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewKvNamespacesOutputReference.Initializer"></a>
 
@@ -8823,6 +8885,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewLimitsOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewLimitsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewLimitsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewLimitsOutputReference.Initializer"></a>
 
 ```typescript
@@ -9083,6 +9147,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewMtlsCertificatesMap <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewMtlsCertificatesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewMtlsCertificatesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewMtlsCertificatesMap.Initializer"></a>
 
 ```typescript
@@ -9218,6 +9284,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewMtlsCertificatesOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewMtlsCertificatesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewMtlsCertificatesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewMtlsCertificatesOutputReference.Initializer"></a>
 
@@ -9487,6 +9555,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewOutputReference.Initializer"></a>
 
@@ -9979,6 +10049,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewPlacementOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewPlacementOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewPlacementOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewPlacementOutputReference.Initializer"></a>
 
 ```typescript
@@ -10239,6 +10311,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewQueueProducersMap <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewQueueProducersMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewQueueProducersMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewQueueProducersMap.Initializer"></a>
 
 ```typescript
@@ -10374,6 +10448,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewQueueProducersOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewQueueProducersOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewQueueProducersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewQueueProducersOutputReference.Initializer"></a>
 
@@ -10644,6 +10720,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewR2BucketsMap <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewR2BucketsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewR2BucketsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewR2BucketsMap.Initializer"></a>
 
 ```typescript
@@ -10779,6 +10857,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewR2BucketsOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewR2BucketsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewR2BucketsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewR2BucketsOutputReference.Initializer"></a>
 
@@ -11060,6 +11140,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewServicesMap <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewServicesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewServicesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewServicesMap.Initializer"></a>
 
 ```typescript
@@ -11195,6 +11277,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewServicesOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewServicesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewServicesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewServicesOutputReference.Initializer"></a>
 
@@ -11487,6 +11571,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewVectorizeBindingsMap <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewVectorizeBindingsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewVectorizeBindingsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewVectorizeBindingsMap.Initializer"></a>
 
 ```typescript
@@ -11622,6 +11708,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsPreviewVectorizeBindingsOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsPreviewVectorizeBindingsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewVectorizeBindingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsPreviewVectorizeBindingsOutputReference.Initializer"></a>
 
@@ -11892,6 +11980,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsPrevie
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionAiBindingsMap <a name="DataCloudflarePagesProjectDeploymentConfigsProductionAiBindingsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionAiBindingsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionAiBindingsMap.Initializer"></a>
 
 ```typescript
@@ -12027,6 +12117,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionAiBindingsOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionAiBindingsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionAiBindingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionAiBindingsOutputReference.Initializer"></a>
 
@@ -12297,6 +12389,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsMap <a name="DataCloudflarePagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsMap.Initializer"></a>
 
 ```typescript
@@ -12432,6 +12526,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionAnalyticsEngineDatasetsOutputReference.Initializer"></a>
 
@@ -12702,6 +12798,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionBrowsersMap <a name="DataCloudflarePagesProjectDeploymentConfigsProductionBrowsersMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionBrowsersMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionBrowsersMap.Initializer"></a>
 
 ```typescript
@@ -12837,6 +12935,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionBrowsersOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionBrowsersOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionBrowsersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionBrowsersOutputReference.Initializer"></a>
 
@@ -13096,6 +13196,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionD1DatabasesMap <a name="DataCloudflarePagesProjectDeploymentConfigsProductionD1DatabasesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionD1DatabasesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionD1DatabasesMap.Initializer"></a>
 
 ```typescript
@@ -13231,6 +13333,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionD1DatabasesOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionD1DatabasesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionD1DatabasesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionD1DatabasesOutputReference.Initializer"></a>
 
@@ -13501,6 +13605,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionDurableObjectNamespacesMap <a name="DataCloudflarePagesProjectDeploymentConfigsProductionDurableObjectNamespacesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionDurableObjectNamespacesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionDurableObjectNamespacesMap.Initializer"></a>
 
 ```typescript
@@ -13636,6 +13742,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionDurableObjectNamespacesOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionDurableObjectNamespacesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionDurableObjectNamespacesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionDurableObjectNamespacesOutputReference.Initializer"></a>
 
@@ -13906,6 +14014,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionEnvVarsMap <a name="DataCloudflarePagesProjectDeploymentConfigsProductionEnvVarsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionEnvVarsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionEnvVarsMap.Initializer"></a>
 
 ```typescript
@@ -14041,6 +14151,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionEnvVarsOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionEnvVarsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionEnvVarsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionEnvVarsOutputReference.Initializer"></a>
 
@@ -14322,6 +14434,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionHyperdriveBindingsMap <a name="DataCloudflarePagesProjectDeploymentConfigsProductionHyperdriveBindingsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionHyperdriveBindingsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionHyperdriveBindingsMap.Initializer"></a>
 
 ```typescript
@@ -14457,6 +14571,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionHyperdriveBindingsOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionHyperdriveBindingsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionHyperdriveBindingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionHyperdriveBindingsOutputReference.Initializer"></a>
 
@@ -14727,6 +14843,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionKvNamespacesMap <a name="DataCloudflarePagesProjectDeploymentConfigsProductionKvNamespacesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionKvNamespacesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionKvNamespacesMap.Initializer"></a>
 
 ```typescript
@@ -14862,6 +14980,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionKvNamespacesOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionKvNamespacesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionKvNamespacesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionKvNamespacesOutputReference.Initializer"></a>
 
@@ -15132,6 +15252,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionLimitsOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionLimitsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionLimitsOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionLimitsOutputReference.Initializer"></a>
 
 ```typescript
@@ -15392,6 +15514,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionMtlsCertificatesMap <a name="DataCloudflarePagesProjectDeploymentConfigsProductionMtlsCertificatesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionMtlsCertificatesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionMtlsCertificatesMap.Initializer"></a>
 
 ```typescript
@@ -15527,6 +15651,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionMtlsCertificatesOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionMtlsCertificatesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionMtlsCertificatesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionMtlsCertificatesOutputReference.Initializer"></a>
 
@@ -15796,6 +15922,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionOutputReference.Initializer"></a>
 
@@ -16288,6 +16416,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionPlacementOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionPlacementOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionPlacementOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionPlacementOutputReference.Initializer"></a>
 
 ```typescript
@@ -16548,6 +16678,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionQueueProducersMap <a name="DataCloudflarePagesProjectDeploymentConfigsProductionQueueProducersMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionQueueProducersMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionQueueProducersMap.Initializer"></a>
 
 ```typescript
@@ -16683,6 +16815,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionQueueProducersOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionQueueProducersOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionQueueProducersOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionQueueProducersOutputReference.Initializer"></a>
 
@@ -16953,6 +17087,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionR2BucketsMap <a name="DataCloudflarePagesProjectDeploymentConfigsProductionR2BucketsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionR2BucketsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionR2BucketsMap.Initializer"></a>
 
 ```typescript
@@ -17088,6 +17224,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionR2BucketsOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionR2BucketsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionR2BucketsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionR2BucketsOutputReference.Initializer"></a>
 
@@ -17369,6 +17507,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionServicesMap <a name="DataCloudflarePagesProjectDeploymentConfigsProductionServicesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionServicesMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionServicesMap.Initializer"></a>
 
 ```typescript
@@ -17504,6 +17644,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionServicesOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionServicesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionServicesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionServicesOutputReference.Initializer"></a>
 
@@ -17796,6 +17938,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionVectorizeBindingsMap <a name="DataCloudflarePagesProjectDeploymentConfigsProductionVectorizeBindingsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionVectorizeBindingsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionVectorizeBindingsMap.Initializer"></a>
 
 ```typescript
@@ -17931,6 +18075,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectDeploymentConfigsProductionVectorizeBindingsOutputReference <a name="DataCloudflarePagesProjectDeploymentConfigsProductionVectorizeBindingsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionVectorizeBindingsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectDeploymentConfigsProductionVectorizeBindingsOutputReference.Initializer"></a>
 
@@ -18200,6 +18346,8 @@ public readonly internalValue: DataCloudflarePagesProjectDeploymentConfigsProduc
 
 
 ### DataCloudflarePagesProjectLatestDeploymentBuildConfigOutputReference <a name="DataCloudflarePagesProjectLatestDeploymentBuildConfigOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentBuildConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentBuildConfigOutputReference.Initializer"></a>
 
@@ -18516,6 +18664,8 @@ public readonly internalValue: DataCloudflarePagesProjectLatestDeploymentBuildCo
 
 ### DataCloudflarePagesProjectLatestDeploymentDeploymentTriggerMetadataOutputReference <a name="DataCloudflarePagesProjectLatestDeploymentDeploymentTriggerMetadataOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentDeploymentTriggerMetadataOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentDeploymentTriggerMetadataOutputReference.Initializer"></a>
 
 ```typescript
@@ -18809,6 +18959,8 @@ public readonly internalValue: DataCloudflarePagesProjectLatestDeploymentDeploym
 
 ### DataCloudflarePagesProjectLatestDeploymentDeploymentTriggerOutputReference <a name="DataCloudflarePagesProjectLatestDeploymentDeploymentTriggerOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentDeploymentTriggerOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentDeploymentTriggerOutputReference.Initializer"></a>
 
 ```typescript
@@ -19080,6 +19232,8 @@ public readonly internalValue: DataCloudflarePagesProjectLatestDeploymentDeploym
 
 ### DataCloudflarePagesProjectLatestDeploymentEnvVarsMap <a name="DataCloudflarePagesProjectLatestDeploymentEnvVarsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentEnvVarsMap"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentEnvVarsMap.Initializer"></a>
 
 ```typescript
@@ -19215,6 +19369,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectLatestDeploymentEnvVarsOutputReference <a name="DataCloudflarePagesProjectLatestDeploymentEnvVarsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentEnvVarsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentEnvVarsOutputReference.Initializer"></a>
 
@@ -19495,6 +19651,8 @@ public readonly internalValue: DataCloudflarePagesProjectLatestDeploymentEnvVars
 
 
 ### DataCloudflarePagesProjectLatestDeploymentLatestStageOutputReference <a name="DataCloudflarePagesProjectLatestDeploymentLatestStageOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentLatestStageOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentLatestStageOutputReference.Initializer"></a>
 
@@ -19788,6 +19946,8 @@ public readonly internalValue: DataCloudflarePagesProjectLatestDeploymentLatestS
 
 
 ### DataCloudflarePagesProjectLatestDeploymentOutputReference <a name="DataCloudflarePagesProjectLatestDeploymentOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentOutputReference.Initializer"></a>
 
@@ -20236,6 +20396,8 @@ public readonly internalValue: DataCloudflarePagesProjectLatestDeployment;
 
 ### DataCloudflarePagesProjectLatestDeploymentSourceConfigOutputReference <a name="DataCloudflarePagesProjectLatestDeploymentSourceConfigOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentSourceConfigOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentSourceConfigOutputReference.Initializer"></a>
 
 ```typescript
@@ -20628,6 +20790,8 @@ public readonly internalValue: DataCloudflarePagesProjectLatestDeploymentSourceC
 
 ### DataCloudflarePagesProjectLatestDeploymentSourceOutputReference <a name="DataCloudflarePagesProjectLatestDeploymentSourceOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentSourceOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentSourceOutputReference.Initializer"></a>
 
 ```typescript
@@ -20899,6 +21063,8 @@ public readonly internalValue: DataCloudflarePagesProjectLatestDeploymentSource;
 
 ### DataCloudflarePagesProjectLatestDeploymentStagesList <a name="DataCloudflarePagesProjectLatestDeploymentStagesList" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentStagesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentStagesList.Initializer"></a>
 
 ```typescript
@@ -21047,6 +21213,8 @@ public readonly fqn: string;
 
 
 ### DataCloudflarePagesProjectLatestDeploymentStagesOutputReference <a name="DataCloudflarePagesProjectLatestDeploymentStagesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentStagesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectLatestDeploymentStagesOutputReference.Initializer"></a>
 
@@ -21358,6 +21526,8 @@ public readonly internalValue: DataCloudflarePagesProjectLatestDeploymentStages;
 
 
 ### DataCloudflarePagesProjectSourceConfigOutputReference <a name="DataCloudflarePagesProjectSourceConfigOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectSourceConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectSourceConfigOutputReference.Initializer"></a>
 
@@ -21750,6 +21920,8 @@ public readonly internalValue: DataCloudflarePagesProjectSourceConfig;
 
 
 ### DataCloudflarePagesProjectSourceOutputReference <a name="DataCloudflarePagesProjectSourceOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectSourceOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProject.DataCloudflarePagesProjectSourceOutputReference.Initializer"></a>
 

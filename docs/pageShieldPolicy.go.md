@@ -4,7 +4,9 @@
 
 ### PageShieldPolicy <a name="PageShieldPolicy" id="@cdktn/provider-cloudflare.pageShieldPolicy.PageShieldPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy cloudflare_page_shield_policy}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy | cloudflare_page_shield_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.pageShieldPolicy.PageShieldPolicy.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the PageShieldPolicy to import
 
 The id of the existing PageShieldPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -986,7 +988,7 @@ Action *string
 
 The action to take if the expression matches Available values: "allow", "log", "add_reporting_directives".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy#action PageShieldPolicy#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy#action | PageShieldPolicy#action}
 
 ---
 
@@ -1000,7 +1002,7 @@ Description *string
 
 A description for the policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy#description PageShieldPolicy#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy#description | PageShieldPolicy#description}
 
 ---
 
@@ -1014,7 +1016,7 @@ Enabled interface{}
 
 Whether the policy is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy#enabled PageShieldPolicy#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy#enabled | PageShieldPolicy#enabled}
 
 ---
 
@@ -1028,7 +1030,7 @@ Expression *string
 
 The expression which must match for the policy to be applied, using the Cloudflare Firewall rule expression syntax.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy#expression PageShieldPolicy#expression}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy#expression | PageShieldPolicy#expression}
 
 ---
 
@@ -1042,7 +1044,7 @@ Value *string
 
 The policy which will be applied.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy#value PageShieldPolicy#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy#value | PageShieldPolicy#value}
 
 ---
 
@@ -1056,7 +1058,7 @@ ZoneId *string
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy#zone_id PageShieldPolicy#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/page_shield_policy#zone_id | PageShieldPolicy#zone_id}
 
 ---
 

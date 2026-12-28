@@ -4,7 +4,9 @@
 
 ### DataCloudflarePagesProjects <a name="DataCloudflarePagesProjects" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjects"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_projects cloudflare_pages_projects}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_projects | cloudflare_pages_projects}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjects.Initializer"></a>
 
@@ -436,7 +438,7 @@ The construct id used in the generated config for the DataCloudflarePagesProject
 
 The id of the existing DataCloudflarePagesProjects that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_projects#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_projects#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -780,7 +782,7 @@ AccountId *string
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_projects#account_id DataCloudflarePagesProjects#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_projects#account_id | DataCloudflarePagesProjects#account_id}
 
 ---
 
@@ -794,7 +796,7 @@ MaxItems *f64
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_projects#max_items DataCloudflarePagesProjects#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/pages_projects#max_items | DataCloudflarePagesProjects#max_items}
 
 ---
 
@@ -1530,6 +1532,8 @@ import "github.com/cdktn-io/cdktn-provider-cloudflare-go/cloudflare/v17/dataclou
 
 ### DataCloudflarePagesProjectsResultBuildConfigOutputReference <a name="DataCloudflarePagesProjectsResultBuildConfigOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultBuildConfigOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultBuildConfigOutputReference.Initializer"></a>
 
 ```go
@@ -1845,6 +1849,8 @@ func InternalValue() DataCloudflarePagesProjectsResultBuildConfig
 
 ### DataCloudflarePagesProjectsResultBuildImageAutoUpgradeOutputReference <a name="DataCloudflarePagesProjectsResultBuildImageAutoUpgradeOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultBuildImageAutoUpgradeOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultBuildImageAutoUpgradeOutputReference.Initializer"></a>
 
 ```go
@@ -2115,6 +2121,8 @@ func InternalValue() DataCloudflarePagesProjectsResultBuildImageAutoUpgrade
 
 
 ### DataCloudflarePagesProjectsResultCanonicalDeploymentBuildConfigOutputReference <a name="DataCloudflarePagesProjectsResultCanonicalDeploymentBuildConfigOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentBuildConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentBuildConfigOutputReference.Initializer"></a>
 
@@ -2431,6 +2439,8 @@ func InternalValue() DataCloudflarePagesProjectsResultCanonicalDeploymentBuildCo
 
 ### DataCloudflarePagesProjectsResultCanonicalDeploymentDeploymentTriggerMetadataOutputReference <a name="DataCloudflarePagesProjectsResultCanonicalDeploymentDeploymentTriggerMetadataOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentDeploymentTriggerMetadataOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentDeploymentTriggerMetadataOutputReference.Initializer"></a>
 
 ```go
@@ -2724,6 +2734,8 @@ func InternalValue() DataCloudflarePagesProjectsResultCanonicalDeploymentDeploym
 
 ### DataCloudflarePagesProjectsResultCanonicalDeploymentDeploymentTriggerOutputReference <a name="DataCloudflarePagesProjectsResultCanonicalDeploymentDeploymentTriggerOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentDeploymentTriggerOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentDeploymentTriggerOutputReference.Initializer"></a>
 
 ```go
@@ -2995,6 +3007,8 @@ func InternalValue() DataCloudflarePagesProjectsResultCanonicalDeploymentDeploym
 
 ### DataCloudflarePagesProjectsResultCanonicalDeploymentEnvVarsMap <a name="DataCloudflarePagesProjectsResultCanonicalDeploymentEnvVarsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentEnvVarsMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentEnvVarsMap.Initializer"></a>
 
 ```go
@@ -3130,6 +3144,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultCanonicalDeploymentEnvVarsOutputReference <a name="DataCloudflarePagesProjectsResultCanonicalDeploymentEnvVarsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentEnvVarsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentEnvVarsOutputReference.Initializer"></a>
 
@@ -3410,6 +3426,8 @@ func InternalValue() DataCloudflarePagesProjectsResultCanonicalDeploymentEnvVars
 
 
 ### DataCloudflarePagesProjectsResultCanonicalDeploymentLatestStageOutputReference <a name="DataCloudflarePagesProjectsResultCanonicalDeploymentLatestStageOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentLatestStageOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentLatestStageOutputReference.Initializer"></a>
 
@@ -3703,6 +3721,8 @@ func InternalValue() DataCloudflarePagesProjectsResultCanonicalDeploymentLatestS
 
 
 ### DataCloudflarePagesProjectsResultCanonicalDeploymentOutputReference <a name="DataCloudflarePagesProjectsResultCanonicalDeploymentOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentOutputReference.Initializer"></a>
 
@@ -4151,6 +4171,8 @@ func InternalValue() DataCloudflarePagesProjectsResultCanonicalDeployment
 
 ### DataCloudflarePagesProjectsResultCanonicalDeploymentSourceConfigOutputReference <a name="DataCloudflarePagesProjectsResultCanonicalDeploymentSourceConfigOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentSourceConfigOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentSourceConfigOutputReference.Initializer"></a>
 
 ```go
@@ -4543,6 +4565,8 @@ func InternalValue() DataCloudflarePagesProjectsResultCanonicalDeploymentSourceC
 
 ### DataCloudflarePagesProjectsResultCanonicalDeploymentSourceOutputReference <a name="DataCloudflarePagesProjectsResultCanonicalDeploymentSourceOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentSourceOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentSourceOutputReference.Initializer"></a>
 
 ```go
@@ -4814,6 +4838,8 @@ func InternalValue() DataCloudflarePagesProjectsResultCanonicalDeploymentSource
 
 ### DataCloudflarePagesProjectsResultCanonicalDeploymentStagesList <a name="DataCloudflarePagesProjectsResultCanonicalDeploymentStagesList" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentStagesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentStagesList.Initializer"></a>
 
 ```go
@@ -4962,6 +4988,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultCanonicalDeploymentStagesOutputReference <a name="DataCloudflarePagesProjectsResultCanonicalDeploymentStagesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentStagesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultCanonicalDeploymentStagesOutputReference.Initializer"></a>
 
@@ -5274,6 +5302,8 @@ func InternalValue() DataCloudflarePagesProjectsResultCanonicalDeploymentStages
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsOutputReference.Initializer"></a>
 
 ```go
@@ -5545,6 +5575,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigs
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAiBindingsMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAiBindingsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAiBindingsMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAiBindingsMap.Initializer"></a>
 
 ```go
@@ -5680,6 +5712,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAiBindingsOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAiBindingsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAiBindingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAiBindingsOutputReference.Initializer"></a>
 
@@ -5950,6 +5984,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAi
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAnalyticsEngineDatasetsMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAnalyticsEngineDatasetsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAnalyticsEngineDatasetsMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAnalyticsEngineDatasetsMap.Initializer"></a>
 
 ```go
@@ -6085,6 +6121,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAnalyticsEngineDatasetsOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAnalyticsEngineDatasetsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAnalyticsEngineDatasetsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAnalyticsEngineDatasetsOutputReference.Initializer"></a>
 
@@ -6355,6 +6393,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreviewAn
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewBrowsersMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewBrowsersMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewBrowsersMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewBrowsersMap.Initializer"></a>
 
 ```go
@@ -6490,6 +6530,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewBrowsersOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewBrowsersOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewBrowsersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewBrowsersOutputReference.Initializer"></a>
 
@@ -6749,6 +6791,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreviewBr
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewD1DatabasesMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewD1DatabasesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewD1DatabasesMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewD1DatabasesMap.Initializer"></a>
 
 ```go
@@ -6884,6 +6928,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewD1DatabasesOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewD1DatabasesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewD1DatabasesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewD1DatabasesOutputReference.Initializer"></a>
 
@@ -7154,6 +7200,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreviewD1
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewDurableObjectNamespacesMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewDurableObjectNamespacesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewDurableObjectNamespacesMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewDurableObjectNamespacesMap.Initializer"></a>
 
 ```go
@@ -7289,6 +7337,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewDurableObjectNamespacesOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewDurableObjectNamespacesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewDurableObjectNamespacesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewDurableObjectNamespacesOutputReference.Initializer"></a>
 
@@ -7559,6 +7609,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreviewDu
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewEnvVarsMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewEnvVarsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewEnvVarsMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewEnvVarsMap.Initializer"></a>
 
 ```go
@@ -7694,6 +7746,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewEnvVarsOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewEnvVarsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewEnvVarsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewEnvVarsOutputReference.Initializer"></a>
 
@@ -7975,6 +8029,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreviewEn
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewHyperdriveBindingsMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewHyperdriveBindingsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewHyperdriveBindingsMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewHyperdriveBindingsMap.Initializer"></a>
 
 ```go
@@ -8110,6 +8166,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewHyperdriveBindingsOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewHyperdriveBindingsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewHyperdriveBindingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewHyperdriveBindingsOutputReference.Initializer"></a>
 
@@ -8380,6 +8438,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreviewHy
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewKvNamespacesMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewKvNamespacesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewKvNamespacesMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewKvNamespacesMap.Initializer"></a>
 
 ```go
@@ -8515,6 +8575,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewKvNamespacesOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewKvNamespacesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewKvNamespacesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewKvNamespacesOutputReference.Initializer"></a>
 
@@ -8785,6 +8847,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreviewKv
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewLimitsOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewLimitsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewLimitsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewLimitsOutputReference.Initializer"></a>
 
 ```go
@@ -9045,6 +9109,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreviewLi
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewMtlsCertificatesMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewMtlsCertificatesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewMtlsCertificatesMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewMtlsCertificatesMap.Initializer"></a>
 
 ```go
@@ -9180,6 +9246,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewMtlsCertificatesOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewMtlsCertificatesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewMtlsCertificatesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewMtlsCertificatesOutputReference.Initializer"></a>
 
@@ -9449,6 +9517,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreviewMt
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewOutputReference.Initializer"></a>
 
@@ -9941,6 +10011,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreview
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewPlacementOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewPlacementOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewPlacementOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewPlacementOutputReference.Initializer"></a>
 
 ```go
@@ -10201,6 +10273,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreviewPl
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewQueueProducersMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewQueueProducersMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewQueueProducersMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewQueueProducersMap.Initializer"></a>
 
 ```go
@@ -10336,6 +10410,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewQueueProducersOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewQueueProducersOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewQueueProducersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewQueueProducersOutputReference.Initializer"></a>
 
@@ -10606,6 +10682,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreviewQu
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewR2BucketsMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewR2BucketsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewR2BucketsMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewR2BucketsMap.Initializer"></a>
 
 ```go
@@ -10741,6 +10819,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewR2BucketsOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewR2BucketsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewR2BucketsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewR2BucketsOutputReference.Initializer"></a>
 
@@ -11022,6 +11102,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreviewR2
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewServicesMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewServicesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewServicesMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewServicesMap.Initializer"></a>
 
 ```go
@@ -11157,6 +11239,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewServicesOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewServicesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewServicesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewServicesOutputReference.Initializer"></a>
 
@@ -11449,6 +11533,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreviewSe
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewVectorizeBindingsMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewVectorizeBindingsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewVectorizeBindingsMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewVectorizeBindingsMap.Initializer"></a>
 
 ```go
@@ -11584,6 +11670,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsPreviewVectorizeBindingsOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsPreviewVectorizeBindingsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewVectorizeBindingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsPreviewVectorizeBindingsOutputReference.Initializer"></a>
 
@@ -11854,6 +11942,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsPreviewVe
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionAiBindingsMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionAiBindingsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionAiBindingsMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionAiBindingsMap.Initializer"></a>
 
 ```go
@@ -11989,6 +12079,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionAiBindingsOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionAiBindingsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionAiBindingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionAiBindingsOutputReference.Initializer"></a>
 
@@ -12259,6 +12351,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionAnalyticsEngineDatasetsMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionAnalyticsEngineDatasetsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionAnalyticsEngineDatasetsMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionAnalyticsEngineDatasetsMap.Initializer"></a>
 
 ```go
@@ -12394,6 +12488,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionAnalyticsEngineDatasetsOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionAnalyticsEngineDatasetsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionAnalyticsEngineDatasetsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionAnalyticsEngineDatasetsOutputReference.Initializer"></a>
 
@@ -12664,6 +12760,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionBrowsersMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionBrowsersMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionBrowsersMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionBrowsersMap.Initializer"></a>
 
 ```go
@@ -12799,6 +12897,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionBrowsersOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionBrowsersOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionBrowsersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionBrowsersOutputReference.Initializer"></a>
 
@@ -13058,6 +13158,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionD1DatabasesMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionD1DatabasesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionD1DatabasesMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionD1DatabasesMap.Initializer"></a>
 
 ```go
@@ -13193,6 +13295,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionD1DatabasesOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionD1DatabasesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionD1DatabasesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionD1DatabasesOutputReference.Initializer"></a>
 
@@ -13463,6 +13567,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionDurableObjectNamespacesMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionDurableObjectNamespacesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionDurableObjectNamespacesMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionDurableObjectNamespacesMap.Initializer"></a>
 
 ```go
@@ -13598,6 +13704,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionDurableObjectNamespacesOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionDurableObjectNamespacesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionDurableObjectNamespacesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionDurableObjectNamespacesOutputReference.Initializer"></a>
 
@@ -13868,6 +13976,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionEnvVarsMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionEnvVarsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionEnvVarsMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionEnvVarsMap.Initializer"></a>
 
 ```go
@@ -14003,6 +14113,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionEnvVarsOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionEnvVarsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionEnvVarsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionEnvVarsOutputReference.Initializer"></a>
 
@@ -14284,6 +14396,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionHyperdriveBindingsMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionHyperdriveBindingsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionHyperdriveBindingsMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionHyperdriveBindingsMap.Initializer"></a>
 
 ```go
@@ -14419,6 +14533,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionHyperdriveBindingsOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionHyperdriveBindingsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionHyperdriveBindingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionHyperdriveBindingsOutputReference.Initializer"></a>
 
@@ -14689,6 +14805,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionKvNamespacesMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionKvNamespacesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionKvNamespacesMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionKvNamespacesMap.Initializer"></a>
 
 ```go
@@ -14824,6 +14942,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionKvNamespacesOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionKvNamespacesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionKvNamespacesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionKvNamespacesOutputReference.Initializer"></a>
 
@@ -15094,6 +15214,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionLimitsOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionLimitsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionLimitsOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionLimitsOutputReference.Initializer"></a>
 
 ```go
@@ -15354,6 +15476,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionMtlsCertificatesMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionMtlsCertificatesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionMtlsCertificatesMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionMtlsCertificatesMap.Initializer"></a>
 
 ```go
@@ -15489,6 +15613,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionMtlsCertificatesOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionMtlsCertificatesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionMtlsCertificatesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionMtlsCertificatesOutputReference.Initializer"></a>
 
@@ -15758,6 +15884,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionOutputReference.Initializer"></a>
 
@@ -16250,6 +16378,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionPlacementOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionPlacementOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionPlacementOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionPlacementOutputReference.Initializer"></a>
 
 ```go
@@ -16510,6 +16640,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionQueueProducersMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionQueueProducersMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionQueueProducersMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionQueueProducersMap.Initializer"></a>
 
 ```go
@@ -16645,6 +16777,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionQueueProducersOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionQueueProducersOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionQueueProducersOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionQueueProducersOutputReference.Initializer"></a>
 
@@ -16915,6 +17049,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionR2BucketsMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionR2BucketsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionR2BucketsMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionR2BucketsMap.Initializer"></a>
 
 ```go
@@ -17050,6 +17186,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionR2BucketsOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionR2BucketsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionR2BucketsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionR2BucketsOutputReference.Initializer"></a>
 
@@ -17331,6 +17469,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionServicesMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionServicesMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionServicesMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionServicesMap.Initializer"></a>
 
 ```go
@@ -17466,6 +17606,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionServicesOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionServicesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionServicesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionServicesOutputReference.Initializer"></a>
 
@@ -17758,6 +17900,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionVectorizeBindingsMap <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionVectorizeBindingsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionVectorizeBindingsMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionVectorizeBindingsMap.Initializer"></a>
 
 ```go
@@ -17893,6 +18037,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultDeploymentConfigsProductionVectorizeBindingsOutputReference <a name="DataCloudflarePagesProjectsResultDeploymentConfigsProductionVectorizeBindingsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionVectorizeBindingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultDeploymentConfigsProductionVectorizeBindingsOutputReference.Initializer"></a>
 
@@ -18162,6 +18308,8 @@ func InternalValue() DataCloudflarePagesProjectsResultDeploymentConfigsProductio
 
 
 ### DataCloudflarePagesProjectsResultLatestDeploymentBuildConfigOutputReference <a name="DataCloudflarePagesProjectsResultLatestDeploymentBuildConfigOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentBuildConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentBuildConfigOutputReference.Initializer"></a>
 
@@ -18478,6 +18626,8 @@ func InternalValue() DataCloudflarePagesProjectsResultLatestDeploymentBuildConfi
 
 ### DataCloudflarePagesProjectsResultLatestDeploymentDeploymentTriggerMetadataOutputReference <a name="DataCloudflarePagesProjectsResultLatestDeploymentDeploymentTriggerMetadataOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentDeploymentTriggerMetadataOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentDeploymentTriggerMetadataOutputReference.Initializer"></a>
 
 ```go
@@ -18771,6 +18921,8 @@ func InternalValue() DataCloudflarePagesProjectsResultLatestDeploymentDeployment
 
 ### DataCloudflarePagesProjectsResultLatestDeploymentDeploymentTriggerOutputReference <a name="DataCloudflarePagesProjectsResultLatestDeploymentDeploymentTriggerOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentDeploymentTriggerOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentDeploymentTriggerOutputReference.Initializer"></a>
 
 ```go
@@ -19042,6 +19194,8 @@ func InternalValue() DataCloudflarePagesProjectsResultLatestDeploymentDeployment
 
 ### DataCloudflarePagesProjectsResultLatestDeploymentEnvVarsMap <a name="DataCloudflarePagesProjectsResultLatestDeploymentEnvVarsMap" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentEnvVarsMap"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentEnvVarsMap.Initializer"></a>
 
 ```go
@@ -19177,6 +19331,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultLatestDeploymentEnvVarsOutputReference <a name="DataCloudflarePagesProjectsResultLatestDeploymentEnvVarsOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentEnvVarsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentEnvVarsOutputReference.Initializer"></a>
 
@@ -19457,6 +19613,8 @@ func InternalValue() DataCloudflarePagesProjectsResultLatestDeploymentEnvVars
 
 
 ### DataCloudflarePagesProjectsResultLatestDeploymentLatestStageOutputReference <a name="DataCloudflarePagesProjectsResultLatestDeploymentLatestStageOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentLatestStageOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentLatestStageOutputReference.Initializer"></a>
 
@@ -19750,6 +19908,8 @@ func InternalValue() DataCloudflarePagesProjectsResultLatestDeploymentLatestStag
 
 
 ### DataCloudflarePagesProjectsResultLatestDeploymentOutputReference <a name="DataCloudflarePagesProjectsResultLatestDeploymentOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentOutputReference.Initializer"></a>
 
@@ -20198,6 +20358,8 @@ func InternalValue() DataCloudflarePagesProjectsResultLatestDeployment
 
 ### DataCloudflarePagesProjectsResultLatestDeploymentSourceConfigOutputReference <a name="DataCloudflarePagesProjectsResultLatestDeploymentSourceConfigOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentSourceConfigOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentSourceConfigOutputReference.Initializer"></a>
 
 ```go
@@ -20590,6 +20752,8 @@ func InternalValue() DataCloudflarePagesProjectsResultLatestDeploymentSourceConf
 
 ### DataCloudflarePagesProjectsResultLatestDeploymentSourceOutputReference <a name="DataCloudflarePagesProjectsResultLatestDeploymentSourceOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentSourceOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentSourceOutputReference.Initializer"></a>
 
 ```go
@@ -20861,6 +21025,8 @@ func InternalValue() DataCloudflarePagesProjectsResultLatestDeploymentSource
 
 ### DataCloudflarePagesProjectsResultLatestDeploymentStagesList <a name="DataCloudflarePagesProjectsResultLatestDeploymentStagesList" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentStagesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentStagesList.Initializer"></a>
 
 ```go
@@ -21009,6 +21175,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultLatestDeploymentStagesOutputReference <a name="DataCloudflarePagesProjectsResultLatestDeploymentStagesOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentStagesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultLatestDeploymentStagesOutputReference.Initializer"></a>
 
@@ -21321,6 +21489,8 @@ func InternalValue() DataCloudflarePagesProjectsResultLatestDeploymentStages
 
 ### DataCloudflarePagesProjectsResultList <a name="DataCloudflarePagesProjectsResultList" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultList.Initializer"></a>
 
 ```go
@@ -21469,6 +21639,8 @@ func Fqn() *string
 
 
 ### DataCloudflarePagesProjectsResultOutputReference <a name="DataCloudflarePagesProjectsResultOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultOutputReference.Initializer"></a>
 
@@ -21924,6 +22096,8 @@ func InternalValue() DataCloudflarePagesProjectsResult
 
 ### DataCloudflarePagesProjectsResultSourceConfigOutputReference <a name="DataCloudflarePagesProjectsResultSourceConfigOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultSourceConfigOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultSourceConfigOutputReference.Initializer"></a>
 
 ```go
@@ -22315,6 +22489,8 @@ func InternalValue() DataCloudflarePagesProjectsResultSourceConfig
 
 
 ### DataCloudflarePagesProjectsResultSourceOutputReference <a name="DataCloudflarePagesProjectsResultSourceOutputReference" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultSourceOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflarePagesProjects.DataCloudflarePagesProjectsResultSourceOutputReference.Initializer"></a>
 

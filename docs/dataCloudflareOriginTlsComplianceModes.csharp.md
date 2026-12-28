@@ -4,7 +4,9 @@
 
 ### DataCloudflareOriginTlsComplianceModes <a name="DataCloudflareOriginTlsComplianceModes" id="@cdktn/provider-cloudflare.dataCloudflareOriginTlsComplianceModes.DataCloudflareOriginTlsComplianceModes"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/origin_tls_compliance_modes cloudflare_origin_tls_compliance_modes}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/origin_tls_compliance_modes | cloudflare_origin_tls_compliance_modes}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareOriginTlsComplianceModes.DataCloudflareOriginTlsComplianceModes.Initializer"></a>
 
@@ -422,7 +424,7 @@ The construct id used in the generated config for the DataCloudflareOriginTlsCom
 
 The id of the existing DataCloudflareOriginTlsComplianceModes that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/origin_tls_compliance_modes#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/origin_tls_compliance_modes#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -775,7 +777,7 @@ public string ZoneId { get; set; }
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/origin_tls_compliance_modes#zone_id DataCloudflareOriginTlsComplianceModes#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/origin_tls_compliance_modes#zone_id | DataCloudflareOriginTlsComplianceModes#zone_id}
 
 ---
 

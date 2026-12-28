@@ -4,7 +4,9 @@
 
 ### AccountToken <a name="AccountToken" id="@cdktn/provider-cloudflare.accountToken.AccountToken"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token cloudflare_account_token}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token | cloudflare_account_token}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.accountToken.AccountToken.Initializer"></a>
 
@@ -578,7 +580,7 @@ The construct id used in the generated config for the AccountToken to import.
 
 The id of the existing AccountToken that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1067,7 +1069,7 @@ public AccountTokenConditionRequestIp RequestIp { get; set; }
 
 Client IP restrictions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#request_ip AccountToken#request_ip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#request_ip | AccountToken#request_ip}
 
 ---
 
@@ -1103,7 +1105,7 @@ public string[] In { get; set; }
 
 List of IPv4/IPv6 CIDR addresses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#in AccountToken#in}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#in | AccountToken#in}
 
 ---
 
@@ -1117,7 +1119,7 @@ public string[] NotIn { get; set; }
 
 List of IPv4/IPv6 CIDR addresses.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#not_in AccountToken#not_in}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#not_in | AccountToken#not_in}
 
 ---
 
@@ -1160,7 +1162,7 @@ new AccountTokenConfig {
 | <code><a href="#@cdktn/provider-cloudflare.accountToken.AccountTokenConfig.property.accountId">AccountId</a></code> | <code>string</code> | Account identifier tag. |
 | <code><a href="#@cdktn/provider-cloudflare.accountToken.AccountTokenConfig.property.name">Name</a></code> | <code>string</code> | Token name. |
 | <code><a href="#@cdktn/provider-cloudflare.accountToken.AccountTokenConfig.property.policies">Policies</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-cloudflare.accountToken.AccountTokenPolicies">AccountTokenPolicies</a>[]</code> | List of access policies assigned to the token. |
-| <code><a href="#@cdktn/provider-cloudflare.accountToken.AccountTokenConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-cloudflare.accountToken.AccountTokenCondition">AccountTokenCondition</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#condition AccountToken#condition}. |
+| <code><a href="#@cdktn/provider-cloudflare.accountToken.AccountTokenConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-cloudflare.accountToken.AccountTokenCondition">AccountTokenCondition</a></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#condition \| AccountToken#condition}. |
 | <code><a href="#@cdktn/provider-cloudflare.accountToken.AccountTokenConfig.property.expiresOn">ExpiresOn</a></code> | <code>string</code> | The expiration time on or after which the JWT MUST NOT be accepted for processing. |
 | <code><a href="#@cdktn/provider-cloudflare.accountToken.AccountTokenConfig.property.notBefore">NotBefore</a></code> | <code>string</code> | The time before which the token MUST NOT be accepted for processing. |
 | <code><a href="#@cdktn/provider-cloudflare.accountToken.AccountTokenConfig.property.status">Status</a></code> | <code>string</code> | Status of the token. Available values: "active", "disabled", "expired". |
@@ -1247,7 +1249,7 @@ public string AccountId { get; set; }
 
 Account identifier tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#account_id AccountToken#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#account_id | AccountToken#account_id}
 
 ---
 
@@ -1261,7 +1263,7 @@ public string Name { get; set; }
 
 Token name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#name AccountToken#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#name | AccountToken#name}
 
 ---
 
@@ -1275,7 +1277,7 @@ public IResolvable|AccountTokenPolicies[] Policies { get; set; }
 
 List of access policies assigned to the token.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#policies AccountToken#policies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#policies | AccountToken#policies}
 
 ---
 
@@ -1287,7 +1289,7 @@ public AccountTokenCondition Condition { get; set; }
 
 - *Type:* <a href="#@cdktn/provider-cloudflare.accountToken.AccountTokenCondition">AccountTokenCondition</a>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#condition AccountToken#condition}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#condition | AccountToken#condition}.
 
 ---
 
@@ -1301,7 +1303,7 @@ public string ExpiresOn { get; set; }
 
 The expiration time on or after which the JWT MUST NOT be accepted for processing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#expires_on AccountToken#expires_on}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#expires_on | AccountToken#expires_on}
 
 ---
 
@@ -1315,7 +1317,7 @@ public string NotBefore { get; set; }
 
 The time before which the token MUST NOT be accepted for processing.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#not_before AccountToken#not_before}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#not_before | AccountToken#not_before}
 
 ---
 
@@ -1329,7 +1331,7 @@ public string Status { get; set; }
 
 Status of the token. Available values: "active", "disabled", "expired".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#status AccountToken#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#status | AccountToken#status}
 
 ---
 
@@ -1367,7 +1369,7 @@ public string Effect { get; set; }
 
 Allow or deny operations against the resources. Available values: "allow", "deny".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#effect AccountToken#effect}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#effect | AccountToken#effect}
 
 ---
 
@@ -1381,7 +1383,7 @@ public IResolvable|AccountTokenPoliciesPermissionGroups[] PermissionGroups { get
 
 A set of permission groups that are specified to the policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#permission_groups AccountToken#permission_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#permission_groups | AccountToken#permission_groups}
 
 ---
 
@@ -1395,7 +1397,7 @@ public string Resources { get; set; }
 
 A json object representing the resources that are specified to the policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#resources AccountToken#resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#resources | AccountToken#resources}
 
 ---
 
@@ -1429,7 +1431,7 @@ public string Id { get; set; }
 
 Identifier of the permission group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#id AccountToken#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/account_token#id | AccountToken#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1439,6 +1441,8 @@ If you experience problems setting this value it might not be settable. Please t
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### AccountTokenConditionOutputReference <a name="AccountTokenConditionOutputReference" id="@cdktn/provider-cloudflare.accountToken.AccountTokenConditionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.accountToken.AccountTokenConditionOutputReference.Initializer"></a>
 
@@ -1730,6 +1734,8 @@ public IResolvable|AccountTokenCondition InternalValue { get; }
 
 
 ### AccountTokenConditionRequestIpOutputReference <a name="AccountTokenConditionRequestIpOutputReference" id="@cdktn/provider-cloudflare.accountToken.AccountTokenConditionRequestIpOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.accountToken.AccountTokenConditionRequestIpOutputReference.Initializer"></a>
 
@@ -2038,6 +2044,8 @@ public IResolvable|AccountTokenConditionRequestIp InternalValue { get; }
 
 ### AccountTokenPoliciesList <a name="AccountTokenPoliciesList" id="@cdktn/provider-cloudflare.accountToken.AccountTokenPoliciesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.accountToken.AccountTokenPoliciesList.Initializer"></a>
 
 ```csharp
@@ -2197,6 +2205,8 @@ public IResolvable|AccountTokenPolicies[] InternalValue { get; }
 
 
 ### AccountTokenPoliciesOutputReference <a name="AccountTokenPoliciesOutputReference" id="@cdktn/provider-cloudflare.accountToken.AccountTokenPoliciesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.accountToken.AccountTokenPoliciesOutputReference.Initializer"></a>
 
@@ -2544,6 +2554,8 @@ public IResolvable|AccountTokenPolicies InternalValue { get; }
 
 ### AccountTokenPoliciesPermissionGroupsList <a name="AccountTokenPoliciesPermissionGroupsList" id="@cdktn/provider-cloudflare.accountToken.AccountTokenPoliciesPermissionGroupsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.accountToken.AccountTokenPoliciesPermissionGroupsList.Initializer"></a>
 
 ```csharp
@@ -2703,6 +2715,8 @@ public IResolvable|AccountTokenPoliciesPermissionGroups[] InternalValue { get; }
 
 
 ### AccountTokenPoliciesPermissionGroupsOutputReference <a name="AccountTokenPoliciesPermissionGroupsOutputReference" id="@cdktn/provider-cloudflare.accountToken.AccountTokenPoliciesPermissionGroupsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.accountToken.AccountTokenPoliciesPermissionGroupsOutputReference.Initializer"></a>
 

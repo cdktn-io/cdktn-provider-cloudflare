@@ -4,7 +4,9 @@
 
 ### DataCloudflareSecretsStores <a name="DataCloudflareSecretsStores" id="@cdktn/provider-cloudflare.dataCloudflareSecretsStores.DataCloudflareSecretsStores"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/secrets_stores cloudflare_secrets_stores}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/secrets_stores | cloudflare_secrets_stores}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareSecretsStores.DataCloudflareSecretsStores.Initializer"></a>
 
@@ -443,7 +445,7 @@ The construct id used in the generated config for the DataCloudflareSecretsStore
 
 The id of the existing DataCloudflareSecretsStores that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/secrets_stores#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/secrets_stores#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -835,7 +837,7 @@ public string AccountId { get; set; }
 
 Account Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/secrets_stores#account_id DataCloudflareSecretsStores#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/secrets_stores#account_id | DataCloudflareSecretsStores#account_id}
 
 ---
 
@@ -849,7 +851,7 @@ public string Direction { get; set; }
 
 Direction to sort objects. Available values: "asc", "desc".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/secrets_stores#direction DataCloudflareSecretsStores#direction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/secrets_stores#direction | DataCloudflareSecretsStores#direction}
 
 ---
 
@@ -863,7 +865,7 @@ public double MaxItems { get; set; }
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/secrets_stores#max_items DataCloudflareSecretsStores#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/secrets_stores#max_items | DataCloudflareSecretsStores#max_items}
 
 ---
 
@@ -877,7 +879,7 @@ public string Order { get; set; }
 
 Order stores by values in the given field. Available values: "name", "created", "modified".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/secrets_stores#order DataCloudflareSecretsStores#order}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/secrets_stores#order | DataCloudflareSecretsStores#order}
 
 ---
 
@@ -897,6 +899,8 @@ new DataCloudflareSecretsStoresResult {
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataCloudflareSecretsStoresResultList <a name="DataCloudflareSecretsStoresResultList" id="@cdktn/provider-cloudflare.dataCloudflareSecretsStores.DataCloudflareSecretsStoresResultList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareSecretsStores.DataCloudflareSecretsStoresResultList.Initializer"></a>
 
@@ -1046,6 +1050,8 @@ public string Fqn { get; }
 
 
 ### DataCloudflareSecretsStoresResultOutputReference <a name="DataCloudflareSecretsStoresResultOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareSecretsStores.DataCloudflareSecretsStoresResultOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareSecretsStores.DataCloudflareSecretsStoresResultOutputReference.Initializer"></a>
 

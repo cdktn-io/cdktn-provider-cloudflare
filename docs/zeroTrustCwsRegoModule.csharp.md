@@ -4,7 +4,9 @@
 
 ### ZeroTrustCwsRegoModule <a name="ZeroTrustCwsRegoModule" id="@cdktn/provider-cloudflare.zeroTrustCwsRegoModule.ZeroTrustCwsRegoModule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_module cloudflare_zero_trust_cws_rego_module}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_module | cloudflare_zero_trust_cws_rego_module}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustCwsRegoModule.ZeroTrustCwsRegoModule.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the ZeroTrustCwsRegoModule to 
 
 The id of the existing ZeroTrustCwsRegoModule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_module#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_module#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -947,7 +949,7 @@ public string AccountId { get; set; }
 
 Cloudflare account ID (32-character hexadecimal string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_module#account_id ZeroTrustCwsRegoModule#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_module#account_id | ZeroTrustCwsRegoModule#account_id}
 
 ---
 
@@ -961,7 +963,7 @@ public string Name { get; set; }
 
 Name of the Rego module (unique per account).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_module#name ZeroTrustCwsRegoModule#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_module#name | ZeroTrustCwsRegoModule#name}
 
 ---
 
@@ -975,7 +977,7 @@ public string RegoSource { get; set; }
 
 Library Rego source with a package beginning with "lib." Maximum 16384 UTF-8 bytes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_module#rego_source ZeroTrustCwsRegoModule#rego_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_module#rego_source | ZeroTrustCwsRegoModule#rego_source}
 
 ---
 

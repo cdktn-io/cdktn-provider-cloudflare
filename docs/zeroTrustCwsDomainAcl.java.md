@@ -4,7 +4,9 @@
 
 ### ZeroTrustCwsDomainAcl <a name="ZeroTrustCwsDomainAcl" id="@cdktn/provider-cloudflare.zeroTrustCwsDomainAcl.ZeroTrustCwsDomainAcl"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl cloudflare_zero_trust_cws_domain_acl}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl | cloudflare_zero_trust_cws_domain_acl}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustCwsDomainAcl.ZeroTrustCwsDomainAcl.Initializer"></a>
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 Cloudflare account ID (32-character hexadecimal string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#account_id ZeroTrustCwsDomainAcl#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#account_id | ZeroTrustCwsDomainAcl#account_id}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Default action when no entry matches Available values: "ALLOW", "BLOCK".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#default_action ZeroTrustCwsDomainAcl#default_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#default_action | ZeroTrustCwsDomainAcl#default_action}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Domain entries for this ACL. Each domain must appear at most once.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#entries ZeroTrustCwsDomainAcl#entries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#entries | ZeroTrustCwsDomainAcl#entries}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Name of the domain ACL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#name ZeroTrustCwsDomainAcl#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#name | ZeroTrustCwsDomainAcl#name}
 
 ---
 
@@ -637,7 +639,7 @@ The construct id used in the generated config for the ZeroTrustCwsDomainAcl to i
 
 The id of the existing ZeroTrustCwsDomainAcl that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1073,7 +1075,7 @@ public java.lang.String getAccountId();
 
 Cloudflare account ID (32-character hexadecimal string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#account_id ZeroTrustCwsDomainAcl#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#account_id | ZeroTrustCwsDomainAcl#account_id}
 
 ---
 
@@ -1087,7 +1089,7 @@ public java.lang.String getDefaultAction();
 
 Default action when no entry matches Available values: "ALLOW", "BLOCK".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#default_action ZeroTrustCwsDomainAcl#default_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#default_action | ZeroTrustCwsDomainAcl#default_action}
 
 ---
 
@@ -1101,7 +1103,7 @@ public IResolvable|java.util.List<ZeroTrustCwsDomainAclEntries> getEntries();
 
 Domain entries for this ACL. Each domain must appear at most once.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#entries ZeroTrustCwsDomainAcl#entries}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#entries | ZeroTrustCwsDomainAcl#entries}
 
 ---
 
@@ -1115,7 +1117,7 @@ public java.lang.String getName();
 
 Name of the domain ACL.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#name ZeroTrustCwsDomainAcl#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#name | ZeroTrustCwsDomainAcl#name}
 
 ---
 
@@ -1151,7 +1153,7 @@ public java.lang.String getAction();
 
 Per-domain decision overriding the parent ACL's default_action Available values: "ALLOW", "BLOCK".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#action ZeroTrustCwsDomainAcl#action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#action | ZeroTrustCwsDomainAcl#action}
 
 ---
 
@@ -1165,13 +1167,15 @@ public java.lang.String getDomain();
 
 Hostname or domain pattern, capped at 255 UTF-8 bytes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#domain ZeroTrustCwsDomainAcl#domain}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_domain_acl#domain | ZeroTrustCwsDomainAcl#domain}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ZeroTrustCwsDomainAclEntriesList <a name="ZeroTrustCwsDomainAclEntriesList" id="@cdktn/provider-cloudflare.zeroTrustCwsDomainAcl.ZeroTrustCwsDomainAclEntriesList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustCwsDomainAcl.ZeroTrustCwsDomainAclEntriesList.Initializer"></a>
 
@@ -1332,6 +1336,8 @@ public IResolvable|java.util.List<ZeroTrustCwsDomainAclEntries> getInternalValue
 
 
 ### ZeroTrustCwsDomainAclEntriesOutputReference <a name="ZeroTrustCwsDomainAclEntriesOutputReference" id="@cdktn/provider-cloudflare.zeroTrustCwsDomainAcl.ZeroTrustCwsDomainAclEntriesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustCwsDomainAcl.ZeroTrustCwsDomainAclEntriesOutputReference.Initializer"></a>
 

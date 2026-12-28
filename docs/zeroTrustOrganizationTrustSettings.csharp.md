@@ -4,7 +4,9 @@
 
 ### ZeroTrustOrganizationTrustSettings <a name="ZeroTrustOrganizationTrustSettings" id="@cdktn/provider-cloudflare.zeroTrustOrganizationTrustSettings.ZeroTrustOrganizationTrustSettings"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_organization_trust_settings cloudflare_zero_trust_organization_trust_settings}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_organization_trust_settings | cloudflare_zero_trust_organization_trust_settings}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustOrganizationTrustSettings.ZeroTrustOrganizationTrustSettings.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the ZeroTrustOrganizationTrust
 
 The id of the existing ZeroTrustOrganizationTrustSettings that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_organization_trust_settings#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_organization_trust_settings#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -921,7 +923,7 @@ public string AccountId { get; set; }
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_organization_trust_settings#account_id ZeroTrustOrganizationTrustSettings#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_organization_trust_settings#account_id | ZeroTrustOrganizationTrustSettings#account_id}
 
 ---
 
@@ -935,7 +937,7 @@ public bool|IResolvable GrantTrustToAllAccountsInOrg { get; set; }
 
 Whether all accounts in the organization are trusted to use this account's cross-account Access resources.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_organization_trust_settings#grant_trust_to_all_accounts_in_org ZeroTrustOrganizationTrustSettings#grant_trust_to_all_accounts_in_org}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_organization_trust_settings#grant_trust_to_all_accounts_in_org | ZeroTrustOrganizationTrustSettings#grant_trust_to_all_accounts_in_org}
 
 ---
 
@@ -951,7 +953,7 @@ Explicit account IDs trusted to use this account's cross-account Access resource
 
 At most 100 unique valid account IDs are accepted. Omitted from responses when empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_organization_trust_settings#trusting_accounts ZeroTrustOrganizationTrustSettings#trusting_accounts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_organization_trust_settings#trusting_accounts | ZeroTrustOrganizationTrustSettings#trusting_accounts}
 
 ---
 

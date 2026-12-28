@@ -4,7 +4,9 @@
 
 ### UserGroup <a name="UserGroup" id="@cdktn/provider-cloudflare.userGroup.UserGroup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group cloudflare_user_group}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group | cloudflare_user_group}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.userGroup.UserGroup.Initializer"></a>
 
@@ -544,7 +546,7 @@ The construct id used in the generated config for the UserGroup to import.
 
 The id of the existing UserGroup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -945,7 +947,7 @@ public readonly accountId: string;
 
 Account identifier tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#account_id UserGroup#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#account_id | UserGroup#account_id}
 
 ---
 
@@ -959,7 +961,7 @@ public readonly name: string;
 
 Name of the User group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#name UserGroup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#name | UserGroup#name}
 
 ---
 
@@ -973,7 +975,7 @@ public readonly policies: IResolvable | UserGroupPolicies[];
 
 Policies attached to the User group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#policies UserGroup#policies}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#policies | UserGroup#policies}
 
 ---
 
@@ -1007,7 +1009,7 @@ public readonly access: string;
 
 Allow or deny operations against the resources. Available values: "allow", "deny".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#access UserGroup#access}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#access | UserGroup#access}
 
 ---
 
@@ -1021,7 +1023,7 @@ public readonly permissionGroups: IResolvable | UserGroupPoliciesPermissionGroup
 
 A set of permission groups that are specified to the policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#permission_groups UserGroup#permission_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#permission_groups | UserGroup#permission_groups}
 
 ---
 
@@ -1035,7 +1037,7 @@ public readonly resourceGroups: IResolvable | UserGroupPoliciesResourceGroups[];
 
 A set of resource groups that are specified to the policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#resource_groups UserGroup#resource_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#resource_groups | UserGroup#resource_groups}
 
 ---
 
@@ -1067,7 +1069,7 @@ public readonly id: string;
 
 Permission Group identifier tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#id UserGroup#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#id | UserGroup#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1102,7 +1104,7 @@ public readonly id: string;
 
 Resource Group identifier tag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#id UserGroup#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/user_group#id | UserGroup#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1112,6 +1114,8 @@ If you experience problems setting this value it might not be settable. Please t
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### UserGroupPoliciesList <a name="UserGroupPoliciesList" id="@cdktn/provider-cloudflare.userGroup.UserGroupPoliciesList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.userGroup.UserGroupPoliciesList.Initializer"></a>
 
@@ -1272,6 +1276,8 @@ public readonly internalValue: IResolvable | UserGroupPolicies[];
 
 
 ### UserGroupPoliciesOutputReference <a name="UserGroupPoliciesOutputReference" id="@cdktn/provider-cloudflare.userGroup.UserGroupPoliciesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.userGroup.UserGroupPoliciesOutputReference.Initializer"></a>
 
@@ -1632,6 +1638,8 @@ public readonly internalValue: IResolvable | UserGroupPolicies;
 
 ### UserGroupPoliciesPermissionGroupsList <a name="UserGroupPoliciesPermissionGroupsList" id="@cdktn/provider-cloudflare.userGroup.UserGroupPoliciesPermissionGroupsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.userGroup.UserGroupPoliciesPermissionGroupsList.Initializer"></a>
 
 ```typescript
@@ -1791,6 +1799,8 @@ public readonly internalValue: IResolvable | UserGroupPoliciesPermissionGroups[]
 
 
 ### UserGroupPoliciesPermissionGroupsOutputReference <a name="UserGroupPoliciesPermissionGroupsOutputReference" id="@cdktn/provider-cloudflare.userGroup.UserGroupPoliciesPermissionGroupsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.userGroup.UserGroupPoliciesPermissionGroupsOutputReference.Initializer"></a>
 
@@ -2081,6 +2091,8 @@ public readonly internalValue: IResolvable | UserGroupPoliciesPermissionGroups;
 
 ### UserGroupPoliciesResourceGroupsList <a name="UserGroupPoliciesResourceGroupsList" id="@cdktn/provider-cloudflare.userGroup.UserGroupPoliciesResourceGroupsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.userGroup.UserGroupPoliciesResourceGroupsList.Initializer"></a>
 
 ```typescript
@@ -2240,6 +2252,8 @@ public readonly internalValue: IResolvable | UserGroupPoliciesResourceGroups[];
 
 
 ### UserGroupPoliciesResourceGroupsOutputReference <a name="UserGroupPoliciesResourceGroupsOutputReference" id="@cdktn/provider-cloudflare.userGroup.UserGroupPoliciesResourceGroupsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.userGroup.UserGroupPoliciesResourceGroupsOutputReference.Initializer"></a>
 

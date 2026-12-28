@@ -4,7 +4,9 @@
 
 ### ZeroTrustCwsBasicAuthCredential <a name="ZeroTrustCwsBasicAuthCredential" id="@cdktn/provider-cloudflare.zeroTrustCwsBasicAuthCredential.ZeroTrustCwsBasicAuthCredential"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_credential cloudflare_zero_trust_cws_basic_auth_credential}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_credential | cloudflare_zero_trust_cws_basic_auth_credential}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustCwsBasicAuthCredential.ZeroTrustCwsBasicAuthCredential.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the ZeroTrustCwsBasicAuthCrede
 
 The id of the existing ZeroTrustCwsBasicAuthCredential that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_credential#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_credential#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -912,7 +914,7 @@ public string AccountId { get; set; }
 
 Cloudflare account ID (32-character hexadecimal string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_credential#account_id ZeroTrustCwsBasicAuthCredential#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_credential#account_id | ZeroTrustCwsBasicAuthCredential#account_id}
 
 ---
 
@@ -926,7 +928,7 @@ public string Username { get; set; }
 
 Login presented by the client. Printable ASCII only, excluding space and colon.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_credential#username ZeroTrustCwsBasicAuthCredential#username}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_basic_auth_credential#username | ZeroTrustCwsBasicAuthCredential#username}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### OriginTlsComplianceModes <a name="OriginTlsComplianceModes" id="@cdktn/provider-cloudflare.originTlsComplianceModes.OriginTlsComplianceModes"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/origin_tls_compliance_modes cloudflare_origin_tls_compliance_modes}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/origin_tls_compliance_modes | cloudflare_origin_tls_compliance_modes}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.originTlsComplianceModes.OriginTlsComplianceModes.Initializer"></a>
 
@@ -524,7 +526,7 @@ The construct id used in the generated config for the OriginTlsComplianceModes t
 
 The id of the existing OriginTlsComplianceModes that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/origin_tls_compliance_modes#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/origin_tls_compliance_modes#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -914,7 +916,7 @@ List of TLS compliance modes that constrain the key-exchange algorithms Cloudfla
 
 Currently supported values are `fips` (FIPS-approved curves) and `pqh` (post-quantum hybrid). Future modes (e.g. `cnsa2`) may be added; clients should treat unknown values as opaque strings. Multiple modes are combined as the intersection of their permitted algorithm lists; selections whose intersection is empty are rejected. An empty list clears the constraint.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/origin_tls_compliance_modes#value OriginTlsComplianceModes#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/origin_tls_compliance_modes#value | OriginTlsComplianceModes#value}
 
 ---
 
@@ -928,7 +930,7 @@ ZoneId *string
 
 Identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/origin_tls_compliance_modes#zone_id OriginTlsComplianceModes#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/origin_tls_compliance_modes#zone_id | OriginTlsComplianceModes#zone_id}
 
 ---
 

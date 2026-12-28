@@ -4,7 +4,9 @@
 
 ### DataCloudflareMoqRelays <a name="DataCloudflareMoqRelays" id="@cdktn/provider-cloudflare.dataCloudflareMoqRelays.DataCloudflareMoqRelays"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays cloudflare_moq_relays}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays | cloudflare_moq_relays}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareMoqRelays.DataCloudflareMoqRelays.Initializer"></a>
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 Cloudflare account identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#account_id DataCloudflareMoqRelays#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#account_id | DataCloudflareMoqRelays#account_id}
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Sort order by `created`. When true, results are returned oldest-first (ascending); otherwise newest-first (descending, the default).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#asc DataCloudflareMoqRelays#asc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#asc | DataCloudflareMoqRelays#asc}
 
 ---
 
@@ -138,7 +140,7 @@ Returns relays created strictly after this
 RFC 3339 timestamp (typically the `created` value of the last item
 on the current page, to fetch the next page).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#created_after DataCloudflareMoqRelays#created_after}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#created_after | DataCloudflareMoqRelays#created_after}
 
 ---
 
@@ -152,7 +154,7 @@ Returns relays created strictly before this
 RFC 3339 timestamp (typically the `created` value of the first item
 on the current page, to fetch the previous page).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#created_before DataCloudflareMoqRelays#created_before}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#created_before | DataCloudflareMoqRelays#created_before}
 
 ---
 
@@ -162,7 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#max_items DataCloudflareMoqRelays#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#max_items | DataCloudflareMoqRelays#max_items}
 
 ---
 
@@ -172,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Maximum number of relays to return per page. Values above the maximum are clamped to it rather than rejected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#per_page DataCloudflareMoqRelays#per_page}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#per_page | DataCloudflareMoqRelays#per_page}
 
 ---
 
@@ -587,7 +589,7 @@ The construct id used in the generated config for the DataCloudflareMoqRelays to
 
 The id of the existing DataCloudflareMoqRelays that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1027,7 +1029,7 @@ public java.lang.String getAccountId();
 
 Cloudflare account identifier.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#account_id DataCloudflareMoqRelays#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#account_id | DataCloudflareMoqRelays#account_id}
 
 ---
 
@@ -1041,7 +1043,7 @@ public java.lang.Boolean|IResolvable getAsc();
 
 Sort order by `created`. When true, results are returned oldest-first (ascending); otherwise newest-first (descending, the default).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#asc DataCloudflareMoqRelays#asc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#asc | DataCloudflareMoqRelays#asc}
 
 ---
 
@@ -1059,7 +1061,7 @@ Returns relays created strictly after this
 RFC 3339 timestamp (typically the `created` value of the last item
 on the current page, to fetch the next page).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#created_after DataCloudflareMoqRelays#created_after}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#created_after | DataCloudflareMoqRelays#created_after}
 
 ---
 
@@ -1077,7 +1079,7 @@ Returns relays created strictly before this
 RFC 3339 timestamp (typically the `created` value of the first item
 on the current page, to fetch the previous page).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#created_before DataCloudflareMoqRelays#created_before}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#created_before | DataCloudflareMoqRelays#created_before}
 
 ---
 
@@ -1091,7 +1093,7 @@ public java.lang.Number getMaxItems();
 
 Max items to fetch, default: 1000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#max_items DataCloudflareMoqRelays#max_items}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#max_items | DataCloudflareMoqRelays#max_items}
 
 ---
 
@@ -1105,7 +1107,7 @@ public java.lang.Number getPerPage();
 
 Maximum number of relays to return per page. Values above the maximum are clamped to it rather than rejected.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#per_page DataCloudflareMoqRelays#per_page}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/data-sources/moq_relays#per_page | DataCloudflareMoqRelays#per_page}
 
 ---
 
@@ -1124,6 +1126,8 @@ DataCloudflareMoqRelaysResult.builder()
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataCloudflareMoqRelaysResultList <a name="DataCloudflareMoqRelaysResultList" id="@cdktn/provider-cloudflare.dataCloudflareMoqRelays.DataCloudflareMoqRelaysResultList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareMoqRelays.DataCloudflareMoqRelaysResultList.Initializer"></a>
 
@@ -1273,6 +1277,8 @@ public java.lang.String getFqn();
 
 
 ### DataCloudflareMoqRelaysResultOutputReference <a name="DataCloudflareMoqRelaysResultOutputReference" id="@cdktn/provider-cloudflare.dataCloudflareMoqRelays.DataCloudflareMoqRelaysResultOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.dataCloudflareMoqRelays.DataCloudflareMoqRelaysResultOutputReference.Initializer"></a>
 

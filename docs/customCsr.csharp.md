@@ -4,7 +4,9 @@
 
 ### CustomCsr <a name="CustomCsr" id="@cdktn/provider-cloudflare.customCsr.CustomCsr"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr cloudflare_custom_csr}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr | cloudflare_custom_csr}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.customCsr.CustomCsr.Initializer"></a>
 
@@ -566,7 +568,7 @@ The construct id used in the generated config for the CustomCsr to import.
 
 The id of the existing CustomCsr that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1205,7 +1207,7 @@ public string CommonName { get; set; }
 
 The common name (domain) for the CSR. Must be at most 64 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#common_name CustomCsr#common_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#common_name | CustomCsr#common_name}
 
 ---
 
@@ -1219,7 +1221,7 @@ public string Country { get; set; }
 
 Two-letter ISO 3166-1 alpha-2 country code.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#country CustomCsr#country}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#country | CustomCsr#country}
 
 ---
 
@@ -1233,7 +1235,7 @@ public string Locality { get; set; }
 
 City or locality name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#locality CustomCsr#locality}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#locality | CustomCsr#locality}
 
 ---
 
@@ -1247,7 +1249,7 @@ public string Organization { get; set; }
 
 Organization name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#organization CustomCsr#organization}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#organization | CustomCsr#organization}
 
 ---
 
@@ -1261,7 +1263,7 @@ public string[] Sans { get; set; }
 
 Subject Alternative Names for the CSR. At least one SAN is required.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#sans CustomCsr#sans}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#sans | CustomCsr#sans}
 
 ---
 
@@ -1275,7 +1277,7 @@ public string State { get; set; }
 
 State or province name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#state CustomCsr#state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#state | CustomCsr#state}
 
 ---
 
@@ -1289,7 +1291,7 @@ public string AccountId { get; set; }
 
 The Account ID to use for this endpoint. Mutually exclusive with the Zone ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#account_id CustomCsr#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#account_id | CustomCsr#account_id}
 
 ---
 
@@ -1303,7 +1305,7 @@ public string Description { get; set; }
 
 Optional description for the CSR.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#description CustomCsr#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#description | CustomCsr#description}
 
 ---
 
@@ -1317,7 +1319,7 @@ public string KeyType { get; set; }
 
 Key algorithm to use for the CSR. Defaults to rsa2048 if not specified. Available values: "rsa2048", "p256v1".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#key_type CustomCsr#key_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#key_type | CustomCsr#key_type}
 
 ---
 
@@ -1331,7 +1333,7 @@ public string Name { get; set; }
 
 Human-readable name for the CSR.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#name CustomCsr#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#name | CustomCsr#name}
 
 ---
 
@@ -1345,7 +1347,7 @@ public string OrganizationalUnit { get; set; }
 
 Organizational unit name.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#organizational_unit CustomCsr#organizational_unit}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#organizational_unit | CustomCsr#organizational_unit}
 
 ---
 
@@ -1359,7 +1361,7 @@ public string ZoneId { get; set; }
 
 The Zone ID to use for this endpoint. Mutually exclusive with the Account ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#zone_id CustomCsr#zone_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/custom_csr#zone_id | CustomCsr#zone_id}
 
 ---
 

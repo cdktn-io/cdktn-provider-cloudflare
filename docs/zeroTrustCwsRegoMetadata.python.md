@@ -4,7 +4,9 @@
 
 ### ZeroTrustCwsRegoMetadata <a name="ZeroTrustCwsRegoMetadata" id="@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadata"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata cloudflare_zero_trust_cws_rego_metadata}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata | cloudflare_zero_trust_cws_rego_metadata}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadata.Initializer"></a>
 
@@ -40,7 +42,7 @@ zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadata(
 | <code><a href="#@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadata.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadata.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadata.Initializer.parameter.accountId">account_id</a></code> | <code>str</code> | Cloudflare account ID (32-character hexadecimal string). |
-| <code><a href="#@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadata.Initializer.parameter.data">data</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#data ZeroTrustCwsRegoMetadata#data}. |
+| <code><a href="#@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadata.Initializer.parameter.data">data</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#data \| ZeroTrustCwsRegoMetadata#data}. |
 | <code><a href="#@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadata.Initializer.parameter.importPath">import_path</a></code> | <code>str</code> | Unique Rego import path in the form metadata.<segment>, with one alphanumeric or underscore segment. Reference it as data.<import_path>. |
 | <code><a href="#@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadata.Initializer.parameter.name">name</a></code> | <code>str</code> | Name of the rego metadata document (unique per account). |
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 Cloudflare account ID (32-character hexadecimal string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#account_id ZeroTrustCwsRegoMetadata#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#account_id | ZeroTrustCwsRegoMetadata#account_id}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#data ZeroTrustCwsRegoMetadata#data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#data | ZeroTrustCwsRegoMetadata#data}.
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Unique Rego import path in the form metadata.<segment>, with one alphanumeric or underscore segment. Reference it as data.<import_path>.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#import_path ZeroTrustCwsRegoMetadata#import_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#import_path | ZeroTrustCwsRegoMetadata#import_path}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloud
 
 Name of the rego metadata document (unique per account).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#name ZeroTrustCwsRegoMetadata#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#name | ZeroTrustCwsRegoMetadata#name}
 
 ---
 
@@ -676,7 +678,7 @@ The construct id used in the generated config for the ZeroTrustCwsRegoMetadata t
 
 The id of the existing ZeroTrustCwsRegoMetadata that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1026,7 +1028,7 @@ zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadataConfig(
 | <code><a href="#@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadataConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadataConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadataConfig.property.accountId">account_id</a></code> | <code>str</code> | Cloudflare account ID (32-character hexadecimal string). |
-| <code><a href="#@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadataConfig.property.data">data</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#data ZeroTrustCwsRegoMetadata#data}. |
+| <code><a href="#@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadataConfig.property.data">data</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#data \| ZeroTrustCwsRegoMetadata#data}. |
 | <code><a href="#@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadataConfig.property.importPath">import_path</a></code> | <code>str</code> | Unique Rego import path in the form metadata.<segment>, with one alphanumeric or underscore segment. Reference it as data.<import_path>. |
 | <code><a href="#@cdktn/provider-cloudflare.zeroTrustCwsRegoMetadata.ZeroTrustCwsRegoMetadataConfig.property.name">name</a></code> | <code>str</code> | Name of the rego metadata document (unique per account). |
 
@@ -1112,7 +1114,7 @@ account_id: str
 
 Cloudflare account ID (32-character hexadecimal string).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#account_id ZeroTrustCwsRegoMetadata#account_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#account_id | ZeroTrustCwsRegoMetadata#account_id}
 
 ---
 
@@ -1124,7 +1126,7 @@ data: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#data ZeroTrustCwsRegoMetadata#data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#data | ZeroTrustCwsRegoMetadata#data}.
 
 ---
 
@@ -1138,7 +1140,7 @@ import_path: str
 
 Unique Rego import path in the form metadata.<segment>, with one alphanumeric or underscore segment. Reference it as data.<import_path>.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#import_path ZeroTrustCwsRegoMetadata#import_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#import_path | ZeroTrustCwsRegoMetadata#import_path}
 
 ---
 
@@ -1152,7 +1154,7 @@ name: str
 
 Name of the rego metadata document (unique per account).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#name ZeroTrustCwsRegoMetadata#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_cws_rego_metadata#name | ZeroTrustCwsRegoMetadata#name}
 
 ---
 

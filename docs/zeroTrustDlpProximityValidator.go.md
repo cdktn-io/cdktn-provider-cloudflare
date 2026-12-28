@@ -4,7 +4,9 @@
 
 ### ZeroTrustDlpProximityValidator <a name="ZeroTrustDlpProximityValidator" id="@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidator"></a>
 
-Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator cloudflare_zero_trust_dlp_proximity_validator}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator | cloudflare_zero_trust_dlp_proximity_validator}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidator.Initializer"></a>
 
@@ -537,7 +539,7 @@ The construct id used in the generated config for the ZeroTrustDlpProximityValid
 
 The id of the existing ZeroTrustDlpProximityValidator that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -874,7 +876,7 @@ import "github.com/cdktn-io/cdktn-provider-cloudflare-go/cloudflare/v17/zerotrus
 | <code><a href="#@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorConfig.property.accountId">AccountId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#account_id ZeroTrustDlpProximityValidator#account_id}. |
+| <code><a href="#@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorConfig.property.accountId">AccountId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#account_id \| ZeroTrustDlpProximityValidator#account_id}. |
 | <code><a href="#@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorConfig.property.name">Name</a></code> | <code>*string</code> | A name for this validator, at most 50 characters. |
 | <code><a href="#@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorConfig.property.words">Words</a></code> | <code>interface{}</code> | The words that raise confidence when found near a match, at most 100 per validator. |
 
@@ -958,7 +960,7 @@ AccountId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#account_id ZeroTrustDlpProximityValidator#account_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#account_id | ZeroTrustDlpProximityValidator#account_id}.
 
 ---
 
@@ -972,7 +974,7 @@ Name *string
 
 A name for this validator, at most 50 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#name ZeroTrustDlpProximityValidator#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#name | ZeroTrustDlpProximityValidator#name}
 
 ---
 
@@ -993,7 +995,7 @@ Words are stored as sent.
 For example, a validator for medical record numbers might use
 `[{"word": "patient", "weight": "strong"}, {"word": "diagnosis", "weight": "moderate"}, {"word": "mrn", "weight": "weak"}]`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#words ZeroTrustDlpProximityValidator#words}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#words | ZeroTrustDlpProximityValidator#words}
 
 ---
 
@@ -1059,7 +1061,7 @@ Separate from a profile's high/medium/low confidence threshold: this describes h
 word is, not how confident the resulting match is.
 Available values: "strong", "moderate", "weak".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#weight ZeroTrustDlpProximityValidator#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#weight | ZeroTrustDlpProximityValidator#weight}
 
 ---
 
@@ -1073,13 +1075,15 @@ Word *string
 
 The word or phrase to look for. Must contain 1–128 characters and is matched case-insensitively.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#word ZeroTrustDlpProximityValidator#word}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/cloudflare/cloudflare/5.30.0/docs/resources/zero_trust_dlp_proximity_validator#word | ZeroTrustDlpProximityValidator#word}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ZeroTrustDlpProximityValidatorReferencedByEntriesList <a name="ZeroTrustDlpProximityValidatorReferencedByEntriesList" id="@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorReferencedByEntriesList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorReferencedByEntriesList.Initializer"></a>
 
@@ -1229,6 +1233,8 @@ func Fqn() *string
 
 
 ### ZeroTrustDlpProximityValidatorReferencedByEntriesOutputReference <a name="ZeroTrustDlpProximityValidatorReferencedByEntriesOutputReference" id="@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorReferencedByEntriesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorReferencedByEntriesOutputReference.Initializer"></a>
 
@@ -1530,6 +1536,8 @@ func InternalValue() ZeroTrustDlpProximityValidatorReferencedByEntries
 
 ### ZeroTrustDlpProximityValidatorReferencedByOutputReference <a name="ZeroTrustDlpProximityValidatorReferencedByOutputReference" id="@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorReferencedByOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorReferencedByOutputReference.Initializer"></a>
 
 ```go
@@ -1801,6 +1809,8 @@ func InternalValue() ZeroTrustDlpProximityValidatorReferencedBy
 
 ### ZeroTrustDlpProximityValidatorWordsList <a name="ZeroTrustDlpProximityValidatorWordsList" id="@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorWordsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorWordsList.Initializer"></a>
 
 ```go
@@ -1960,6 +1970,8 @@ func InternalValue() interface{}
 
 
 ### ZeroTrustDlpProximityValidatorWordsOutputReference <a name="ZeroTrustDlpProximityValidatorWordsOutputReference" id="@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorWordsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudflare.zeroTrustDlpProximityValidator.ZeroTrustDlpProximityValidatorWordsOutputReference.Initializer"></a>
 
